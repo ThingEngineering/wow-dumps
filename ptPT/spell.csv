@@ -207490,7 +207490,7 @@ Depuração de ameaça total: $w3"
 270493,,,
 270494,,"Faz a terra tremer à frente do lançador, causando dano de Natureza periodicamente.",
 270495,,$@spelldesc270497,Curando $s1% dos pontos de vida a cada $t1 s.
-270496,,,
+270496,,$@spelldesc270495,$@spellaura270495
 270497,,Evoca um totem que cura $270495s1% dos pontos de vida de todos os aliados próximos a cada $270495t1 s. O totem dura $d ou até ser destruído.,
 270498,,,
 270499,,"Congela o alvo, causando $s1 de dano de Gelo e reduzindo em $s2% a velocidade de movimento dele por $d.",Velocidade de movimento reduzida em $s2%.
@@ -414920,11 +414920,11 @@ Além disso, um $@spellname1228220 é evocado no local.][]",
 1228233,,,
 1228234,,Enfaixa uma Sentinela Ferida com bandagens ungidas.,Enfaixando os ferimentos de uma Sentinela ferida com bandagens ungidas.
 1228235,,,
-1228236,,Aumenta em $s0% os seus ganhos de reputação.,Aumenta em $s0% os seus ganhos de reputação.
+1228236,,"Ganho de reputação aumentado em $s0%, exceto para as reputações das Forças de Zul'jarra e do Capitão Tokka.","Ganho de reputação aumentado em $s0%, exceto para as reputações das Forças de Zul'jarra e do Capitão Tokka."
 1228238,,$@spelldesc1223725,
 1228239,," 
-Experiência recebida aumentada em $s1% para os níveis de 10 a 80.
- ",Experiência recebida aumentada em $s1% para os níveis de 10 a 80.
+Experiência recebida aumentada em $s1%.
+ ",Experiência recebida aumentada em $s1%.
 1228240,,,
 1228241,,,
 1228242,,,
@@ -457951,7 +457951,9 @@ Forma-se um Pináculo Elétrico na base de impacto que tenta energizar Galvazzt.
 1290514,,Este veículo está fora da área limite. Retorne à área ativa imediatamente!,Este veículo está fora da área limite. Retorne à área ativa imediatamente!
 1290516,,"Ithraz tenta consumir jogadores $s1 vezes em rápida sucessão. Cada golpe causa $1290662s1 de dano Físico dividido igualmente entre os jogadores em um raio de $1290654a1 m.
 
-Ithraz consome $s2 $Laplicação:aplicações; de $@spellname1290336 dos jogadores atingidos, aplicando $@spellname1310096 a eles$?DIFF15|DIFF16[ e repelindo-os.][.]",
+Ithraz consome $s2 $Laplicação:aplicações; de $@spellname1290336 dos jogadores atingidos, aplicando $@spellname1310096 a eles$?DIFF15|DIFF16[ e repelindo-os.][.]
+
+Se $@spellname1290516 não atingir pelo menos $s3 $Lalvo:alvos;, todos os jogadores recebem o efeito completo.",
 1290519,,,
 1290521,,,
 1290522,,,
@@ -465759,7 +465761,7 @@ Ganhos de reputação de Dragonflight por combate e missões aumentados em $s1%.
 1305989,,,
 1305993,,$@spelldesc1298698,
 1305994,,$@spelldesc280719,
-1305998,,"Sszorak arremessa toxinas das garras, causando $s1 de dano de Natureza aos jogadores em um raio de $a1 m do impacto e formando uma poça de $@spellname1296602.",
+1305998,,"Sszorak arremessa toxinas das garras, causando $s1 de dano de Natureza aos jogadores em um raio de $a1 m do impacto$?DIFF16[ e formando uma poça de $@spellname1296602.][.]",
 1306002,Conjunto de Transmogrificação,Coleta as aparências deste conjunto de armadura.,
 1306004,,,
 1306008,,"Gnok salta no alvo, causando $s1306015s1 aos jogadores próximos do local e fazendo o solo romper-se debaixo dele.",
@@ -465795,7 +465797,7 @@ Ganhos de reputação de Dragonflight por combate e missões aumentados em $s1%.
 1306083,,,Explode ao morrer e deixa $@spellname271564.
 1306084,,Explosões agitam a água sob o seu barco.,
 1306085,,,
-1306086,,"Jogadores que drenam $@spellname1288879 purgam a própria peçonha após $1312967d. Quando o efeito expira, o veneno irrompe dos jogadores afetados, causando $1305878s1 de dano de Natureza no impacto e mais $1316357s1 de dano de Natureza a cada $1316356t1 s por $1316356d aos jogadores em um raio de $1305878a1 m da purgação. Este efeito acumula.
+1306086,,"Jogadores que drenam $@spellname1288879 purgam a própria peçonha após $1312967d. Quando o efeito expira, o veneno irrompe dos jogadores afetados, causando $1305878s1 de dano de Natureza no impacto e mais $1316357s1 de dano de Natureza a cada $1316356t1 s por $1316356d aos jogadores próximos da purgação. Este efeito acumula.
 
 Além disso, $@spellname1306086 aumenta em $1312967s1% o dano recebido de $@spellname1315732.
 ",
@@ -467567,7 +467569,7 @@ Se um jogador pisar em uma caixa para quebrá-la, este efeito causa $s1 de dano 
 1311600,,"Ao remover as $@spellname1301117, a $@spellname1311600 é injetada no jogador, causando $1311602s1 de dano de Natureza a cada $t1 s por $d.",Causa $1311602s1 de dano de Natureza a cada $t1 s.
 1311602,,$@spelldesc1311600,
 1311607,,,
-1311609,,"Ao remover as $@spellname1301117, a $@spellname1311600 é injetada em todos os jogadores, causando $1311602s1 de dano de Natureza a cada $t1 s por $d. Este efeito acumula.",Causa $1311602s1 de dano de Natureza a cada $t1 s.
+1311609,,"Ao remover as $@spellname1301117, a $@spellname1311600 é injetada em todos os jogadores, causando $1317955s1 de dano de Natureza a cada $t1 s por $d. Este efeito acumula.",Causa $1317955s1 de dano de Natureza a cada $t1 s.
 1311611,,$@spelldesc1301117,"Causa $1311602s1 de dano de Natureza a cada $t1 s.
 Velocidade de movimento reduzida em $1311613s1%."
 1311612,,$@spelldesc1301117,
@@ -468051,6 +468053,7 @@ Velocidade de movimento aumentada em $s2%."
 1317188,,"Concede $s1% de $pri e $s2% de Vigor em Arenas, Campos de Batalha e Modo de Guerra.",
 1317236,,,
 1317237,,,
+1317258,,"O lançador atinge todos os jogadores com peçonha, causando $s1 de dano de Natureza imediatamente com um adicional de $s2 de dano de Natureza a cada $t2 s por $d.",$s2 de dano de Natureza causado a cada $t2 s.
 1317287,,,
 1317289,,,
 1317434,,"Reflete sobre as vitórias do passado e ganha ${$M1/100} de Dominação.
@@ -468066,9 +468069,45 @@ Velocidade de movimento aumentada em $s2%."
 1317723,,,
 1317846,,,
 1317906,,,
-1317955,,$@spelldesc1311600,
+1317955,,$@spelldesc1311609,
 1318116,,,
+1318176,,,
 1318266,,,
 1318267,,,
 1318271,,,
 1318272,,,
+1318291,,,
+1318313,,,
+1318329,,"A peçonha de Ula'tek transforma o jogador em pedra, atordoando-o e causando $1306119s2 de dano de Natureza a cada $1306119t2 s. Este efeito ignora qualquer imunidade.
+
+Além disso, $@spellname1318329 irradia toxinas, causando $s1 de dano de Natureza aos jogadores a cada $1306119t2 s.","Petrificado.
+Causa $1306119s2 de dano de Natureza a cada $1306119t2 s.
+Causa $s1 de dano de Natureza aos jogadores a cada $1306119t2 s."
+1318378,,,
+1318382,,,
+1318387,,,
+1318413,,,
+1318521,,,
+1318523,,Teleporta o lançador.,
+1318543,,,
+1318608,,$@spelldesc1298367,
+1318842,,,
+1319153,,,
+1319195,,,
+1319282,,$@spelldesc1292403,
+1319312,,,
+1319318,,$@spelldesc1290336,Atordoado.
+1319361,,,
+1319417,,,
+1319865,,,
+1319904,,,
+1320142,,$@spelldesc1234328,$s2 de dano de Natureza causado a cada $t2 s.
+1320143,,$@spelldesc1300751,
+1320150,,,
+1320151,,,
+1320152,,,
+1320159,,$@spelldesc1234328,$s2 de dano de Natureza causado a cada $t2 s.
+1320161,,$@spelldesc1300751,
+1320167,,,
+1320168,,,
+1321028,,,

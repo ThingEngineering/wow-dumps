@@ -207453,7 +207453,7 @@ Niveau de menace : $w1/$w2
 270493,,,
 270494,,Fait trembler la terre devant le lanceur de sorts et inflige périodiquement des dégâts de Nature.,
 270495,,$@spelldesc270497,Rend $s1% des points de vie toutes les $t1 s.
-270496,,,
+270496,,$@spelldesc270495,$@spellaura270495
 270497,,Invoque un totem qui rend aux alliés proches $270495s1% de leurs points de vie toutes les $270495t1 s. Dure $d ou jusqu’à sa destruction.,
 270498,,,
 270499,,"Gèle la cible, ce qui lui inflige $s1 points de dégâts de Givre et réduit sa vitesse de déplacement de $s2% pendant $d.",Vitesse de déplacement réduite de $s2%.
@@ -414811,11 +414811,11 @@ Un $@spellname1228220 est également invoqué à l’endroit de l’impact.][]",
 1228233,,,
 1228234,,Vous pansez les plaies d’une sentinelle blessée à l’aide de bandages consacrés.,Panse les plaies d’une sentinelle blessée à l’aide de bandages consacrés.
 1228235,,,
-1228236,,Gains de réputation améliorés de $s0 %.,Gains de réputation améliorés de $s0 %.
+1228236,,"Gain de réputation amélioré de $s0 %, sauf auprès des forces de Zul’jarra et du capitaine Tokka.","Gain de réputation amélioré de $s0 %, sauf auprès des forces de Zul’jarra et du capitaine Tokka."
 1228238,,$@spelldesc1223725,
 1228239,," 
-Gains d’expérience augmentés de $s1 % du niveau 10 à 80.
- ",Gain d’expérience augmenté de $s1 % du niveau 10 à 80.
+Gain d’expérience augmenté de $s1 %.
+ ",Gain d’expérience augmenté de $s1 %.
 1228240,,,
 1228241,,,
 1228242,,,
@@ -457840,7 +457840,9 @@ Une flèche de foudre se forme à l’endroit de l’impact et tend à galvanise
 1290514,,Ce véhicule est hors limites. Rapportez-le immédiatement dans la zone active !,Ce véhicule est hors limites. Il doit immédiatement être rapporté dans la zone active !
 1290516,,"Ithraz tente de dévorer les personnages-joueurs $s1 fois consécutives. Chaque frappe inflige $1290662s1 $lpoint:points; de dégâts physiques répartis équitablement entre les personnages-joueurs à moins de $1290654a1 m.
 
-Il consomme $s2 $Lapplication:applications; |2$@spellname1290336 provenant des personnages-joueurs touchés et leur applique $@spellname1310096$?DIFF15|DIFF16[ avant de les repousser.][.]",
+Il consomme $s2 $Lapplication:applications; |2$@spellname1290336 provenant des personnages-joueurs touchés et leur applique $@spellname1310096$?DIFF15|DIFF16[ avant de les repousser.][.]
+
+Si $@spellname1290516 ne touche pas au moins $s3 $Lcible:cibles;, tous les personnages-joueurs subissent l’intégralité de l’effet.",
 1290519,,,
 1290521,,,
 1290522,,,
@@ -465648,7 +465650,7 @@ Gains de réputation de Dragonflight lors des combats et quêtes augmentés de $
 1305989,,,
 1305993,,$@spelldesc1298698,
 1305994,,$@spelldesc280719,
-1305998,,"Sszorak projette de la toxine avec ses griffes, infligeant $s1 $lpoint:points; de dégâts de nature aux personnages-joueurs à moins de $a1 m de l’impact et formant une flaque |2$@spellname1296602.",
+1305998,,"Sszorak projette de la toxine avec ses griffes, infligeant $s1 $lpoint:points; de dégâts de nature aux personnages-joueurs à moins de $a1 m de l’impact$?DIFF16[ et formant une flaque |2$@spellname1296602.][.]",
 1306002,Ensemble de transmogrification,Vous collectionnez les apparences de cet ensemble d’armure.,
 1306004,,,
 1306008,,"Tok bondit vers sa cible, ce qui inflige $s1306015s1 aux personnages-joueurs à proximité de l’emplacement et fend le sol sous lui.",
@@ -465684,7 +465686,7 @@ Gains de réputation de Dragonflight lors des combats et quêtes augmentés de $
 1306083,,,Explose à la mort et laisse un $@spellname271564.
 1306084,,Des explosions agitent les eaux qui entourent votre bateau.,
 1306085,,,
-1306086,,"Les personnages-joueurs qui ponctionnent $@spellname1288879 éliminent leur venin au bout de $1312967d. À la fin de l’effet, le poison surgit des personnages-joueurs affectés, ce qui inflige $1305878s1 $lpoint:points; de dégâts de nature à l’impact et $1316357s1 $lsupplémentaire:supplémentaires; toutes les $1316356t1 s pendant $1316356d aux personnages-joueurs à moins de $1305878a1 m de l’impact. Cet effet est cumulable.
+1306086,,"Les personnages-joueurs qui ponctionnent $@spellname1288879 éliminent leur venin au bout de $1312967d. À la fin de l’effet, le poison surgit des personnages-joueurs affectés, ce qui inflige $1305878s1 $lpoint:points; de dégâts de nature à l’impact et $1316357s1 $lsupplémentaire:supplémentaires; toutes les $1316356t1 s pendant $1316356d aux personnages-joueurs à proximité de l’impact. Cet effet est cumulable.
 
 De plus, $@spellname1306086 augmente les dégâts infligés par $@spellname1315732 de $1312967s1 %.
 ",
@@ -467456,7 +467458,7 @@ Si un personnage-joueur tente de briser une caisse, l’effet inflige $s1 $lpoi
 1311600,,"Le personnage-joueur subit $@spellname1311600 lors du retrait des $@spellname1301117, ce qui lui inflige $1311602s1 $lpoint:points; de dégâts de nature toutes les $t1 s pendant $d.",Inflige $1311602s1 $lpoint:points; de dégâts de nature toutes les $t1 s.
 1311602,,$@spelldesc1311600,
 1311607,,,
-1311609,,"Tous les personnages-joueurs subissent $@spellname1311600 lors du retrait des $@spellname1301117, ce qui leur inflige $1311602s1 $lpoint:points; de dégâts de nature toutes les $t1 s pendant $d. Cet effet est cumulable.",Inflige $1311602s1 $lpoint:points; de dégâts de nature toutes les $t1 s.
+1311609,,"Tous les personnages-joueurs subissent $@spellname1311600 lors du retrait des $@spellname1301117, ce qui leur inflige $1317955s1 $lpoint:points; de dégâts de nature toutes les $t1 s pendant $d. Cet effet est cumulable.",Inflige $1317955s1 $lpoint:points; de dégâts de nature toutes les $t1 s.
 1311611,,$@spelldesc1301117,"$1311602s1 $lpoint de dégâts de nature infligé:points de dégâts de nature infligés; toutes les $t1 s.
 Vitesse de déplacement réduite de $1311613s1 %."
 1311612,,$@spelldesc1301117,
@@ -467940,6 +467942,7 @@ Vitesse de déplacement augmentée de $s2 %."
 1317188,,"Augmente votre $pri de $s1% et votre Endurance de $s2% dans les arènes, les champs de bataille et en mode Guerre.",
 1317236,,,
 1317237,,,
+1317258,,"Le lanceur ou la lanceuse projette du venin sur tous les personnages-joueurs, infligeant immédiatement $s1 $lpoint:points; de dégâts de nature, puis $s2 toutes les $t2 s pendant $d.",$s2 $lpoint:points; de dégâts de nature infligés toutes les $t2 s.
 1317287,,,
 1317289,,,
 1317434,,"Vous réfléchissez à vos victoires passées et gagnez ${$M1/100} $lpoint:points; de conquête.
@@ -467955,9 +467958,45 @@ Doit être utilisé pendant la saison $M2 de Midnight.",
 1317723,,,
 1317846,,,
 1317906,,,
-1317955,,$@spelldesc1311600,
+1317955,,$@spelldesc1311609,
 1318116,,,
+1318176,,,
 1318266,,,
 1318267,,,
 1318271,,,
 1318272,,,
+1318291,,,
+1318313,,,
+1318329,,"Le venin d’Ula’tek pétrifie le personnage-joueur, l’étourdissant et lui infligeant $1306119s2 $lpoint:points; de dégâts de nature toutes les $1306119t2 s. Cet effet ignore les immunités.
+
+De plus, le $@spellname1318329 répand des toxines qui infligent $s1 $lpoint:points; de dégâts de nature toutes les $1306119t2 s aux personnages-joueurs.","Pétrification.
+Inflige $1306119s2 $lpoint:points; de dégâts de nature toutes les $1306119t2 s.
+Inflige $s1 $lpoint:points; de dégâts de nature toutes les $1306119t2 s aux personnages-joueurs."
+1318378,,,
+1318382,,,
+1318387,,,
+1318413,,,
+1318521,,,
+1318523,,Téléporte le lanceur ou la lanceuse.,
+1318543,,,
+1318608,,$@spelldesc1298367,
+1318842,,,
+1319153,,,
+1319195,,,
+1319282,,$@spelldesc1292403,
+1319312,,,
+1319318,,$@spelldesc1290336,Étourdissement.
+1319361,,,
+1319417,,,
+1319865,,,
+1319904,,,
+1320142,,$@spelldesc1234328,$s2 $lpoint de dégâts de nature infligé:points de dégâts de nature infligés; toutes les $t2 s.
+1320143,,$@spelldesc1300751,
+1320150,,,
+1320151,,,
+1320152,,,
+1320159,,$@spelldesc1234328,$s2 $lpoint de dégâts de nature infligé:points de dégâts de nature infligés; toutes les $t2 s.
+1320161,,$@spelldesc1300751,
+1320167,,,
+1320168,,,
+1321028,,,

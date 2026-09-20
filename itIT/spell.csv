@@ -207465,7 +207465,7 @@ Rimozione minaccia totale: $w3"
 270493,,,
 270494,,"Fa tremare la terra di fronte all'incantatore, infliggendo periodicamente danni da natura.",
 270495,,$@spelldesc270497,$s1% della salute massima rigenerata ogni $t1 s.
-270496,,,
+270496,,$@spelldesc270495,$@spellaura270495
 270497,,Evoca un totem che cura tutti gli alleati vicini del $270495s1% della loro salute massima ogni $270495t1 s. Il totem dura per $d o finché non muore.,
 270498,,,
 270499,,"Congela il bersaglio, infliggendo $s1 danni da gelo e riducendone la velocità di movimento del $s2% per $d.",Velocità di movimento ridotta del $s2%.
@@ -414796,11 +414796,11 @@ Inoltre, sulla posizione viene evocata un'$@spellname1228220.][]",
 1228233,,,
 1228234,,Benda una Sentinella Ferita con dei bendaggi consacrati.,Sentinella Ferita bendata con dei bendaggi consacrati.
 1228235,,,
-1228236,,Aumenta la reputazione guadagnata del $s0%.,Reputazione guadagnata aumentata del $s0%.
+1228236,,"Aumenta la reputazione guadagnata del $s0%, tranne che per le Forze di Zul'jarra e il Capitano Tokka.","Reputazione guadagnata aumentata del $s0%, tranne che per le Forze di Zul'jarra e il Capitano Tokka."
 1228238,,$@spelldesc1223725,
-1228239,,"
-Aumenta l'esperienza guadagnata del $s1% dal livello 10 al livello 80.
-",Esperienza guadagnata aumentata del $s1% dal livello 10 al livello 80.
+1228239,," 
+Aumenta la reputazione guadagnata del $s1%.
+ ",Esperienza guadagnata aumentata del $s1%.
 1228240,,,
 1228241,,,
 1228242,,,
@@ -457820,7 +457820,9 @@ Sul punto d'impatto si forma una Spira Fulminante che tenta di dare energia a Ga
 1290514,,Il veicolo è fuori dai confini. Ritorna subito all'area attiva!,Il veicolo è fuori dai confini. Ritorna subito all'area attiva!
 1290516,,"Ithraz cerca di consumare i personaggi per $s1 volte in rapida successione. Ogni colpo infligge $1290662s1 danni fisici suddivisi equamente tra i personaggi entro $1290654a1 m.
 
-Ithraz consuma $s2 $Lapplicazione:applicazioni; di $@spellname1290336 dai personaggi colpiti, applica loro $@spellname1310096 $?DIFF15|DIFF16[ e li respinge indietro.][.]",
+Ithraz consuma $s2 $Lapplicazione:applicazioni; di $@spellname1290336 dai personaggi colpiti, applica loro $@spellname1310096$?DIFF15|DIFF16[ e li respinge indietro.][.]
+
+Se $@spellname1290516 non colpisce almeno $s3 $Lbersaglio:bersagli;, tutti i personaggi ne subiscono l'effetto completo.",
 1290519,,,
 1290521,,,
 1290522,,,
@@ -465627,7 +465629,7 @@ Reputazione di Dragonflight guadagnata in combattimento e completando le mission
 1305989,,,
 1305993,,$@spelldesc1298698,
 1305994,,$@spelldesc280719,
-1305998,,"Sszorak lancia tossine dai suoi artigli, infliggendo $s1 danni da natura ai personaggi entro $a1 m dal punto d'impatto e creando una pozza di $@spellname1296602.",
+1305998,,"Sszorak lancia tossine dai suoi artigli, infliggendo $s1 danni da natura ai personaggi entro $a1 m dal punto d'impatto$?DIFF16[ e creando una pozza di $@spellname1296602.][.]",
 1306002,Set di Trasmogrificazione,Ottieni gli aspetti dell'equipaggiamento di questo set.,
 1306004,,,
 1306008,,"Tok salta sul bersaglio, infliggendo $s1306015s1 danni ai personaggi vicino e spaccando il terreno sotto di sé.",
@@ -465663,9 +465665,9 @@ Reputazione di Dragonflight guadagnata in combattimento e completando le mission
 1306083,,,$@spellname271564 rilasciato dopo l'esplosione in punto di morte.
 1306084,,Esplosioni fanno muovere l'acqua vicino alla tua imbarcazione.,
 1306085,,,
-1306086,,"I personaggi che risucchiano $@spellname1288879 dissolvono il veleno dopo $1312967d. Al termine, il veleno erompe dai personaggi affetti, infliggendo $1305878s1 danni da natura all'impatto e $1316357s1 danni da natura aggiuntivi ogni $1316356t1 s per $1316356d ai personaggi entro $1305878a1 m dalla purificazione. Questo effetto si accumula.
+1306086,,"I personaggi che risucchiano $@spellname1288879 dissolvono il veleno dopo $1312967d. Al termine, il veleno erompe dai personaggi affetti, infliggendo $1305878s1 danni da natura all'impatto e $1316357s1 danni da natura aggiuntivi ogni $1316356t1 s per $1316356d ai personaggi vicino all'area di purificazione. Questo effetto si accumula.
 
-Inoltre, $@spellname1306086 aumenta i danni subiti da $@spellname1315732 del $1312967s1%.
+Inoltre, $@spellname1306086 aumenta i danni inflitti da $@spellname1315732 del $1312967s1%.
 ",
 1306088,,,
 1306089,,,
@@ -467435,7 +467437,7 @@ Se un personaggio salta su una cassa per romperla, l'effetto infligge invece $s1
 1311600,,"Alla rimozione di $@spellname1301117, $@spellname1311600 viene iniettata nel personaggio, infliggendo $1311602s1 danni da natura ogni $t1 s per $d.",$1311602s1 danni da natura inflitti ogni $t1 s.
 1311602,,$@spelldesc1311600,
 1311607,,,
-1311609,,"Alla rimozione di $@spellname1301117, $@spellname1311600 viene iniettata in tutti i personaggi, infliggendo $1311602s1 danni da natura ogni $t1 s per $d. Si accumula.",$1311602s1 danni da natura inflitti ogni $t1 s.
+1311609,,"Alla rimozione di $@spellname1301117, $@spellname1311600 viene iniettata in tutti i personaggi, infliggendo $1317955s1 danni da natura ogni $t1 s per $d. Si accumula.",$1317955s1 danni da natura inflitti ogni $t1 s.
 1311611,,$@spelldesc1301117,"$1311602s1 danni da natura inflitti ogni $t1 s.
 Velocità di movimento ridotta del $1311613s1%."
 1311612,,$@spelldesc1301117,
@@ -467919,6 +467921,7 @@ Velocità di movimento aumentata del $s2%."
 1317188,,"Aumenta [$pri] del $s1% e la Tempra del $s2% nelle arene, nei campi di battaglia e in modalità Guerra.",
 1317236,,"Kaztara cala i suoi artigli sul bersaglio, infliggendo $406597s1 danni fisici e $406601s1 danni da ombrofuoco. I tagli ustionati infliggono $401898s1 danni da ombrofuoco aggiuntivi ogni $404743t1 s e aumentano i danni fisici inflitti da ulteriori lanci di $@spellname404744 del $404743s2% per $404743d. ",
 1317237,,,
+1317258,,"L'incantatore travolge tutti i personaggi con il veleno, infliggendo $s1 danni da natura istantaneamente e $s2 danni da natura aggiuntivi ogni $t2 s per $d.",$s2 danni da natura inflitti ogni $t2 s.
 1317287,,,
 1317289,,,
 1317434,,"Riflettere sulle passate vittorie fornisce ${$M1/100} Punti Conquista.
@@ -467934,9 +467937,45 @@ Da usare durante la Stagione $M2 di Midnight.",
 1317723,,,
 1317846,,,
 1317906,,,
-1317955,,$@spelldesc1311600,
+1317955,,$@spelldesc1311609,
 1318116,,,
+1318176,,,
 1318266,,,
 1318267,,,
 1318271,,,
 1318272,,,
+1318291,,,
+1318313,,,
+1318329,,"Il veleno di Ula'tek trasforma il personaggio in pietra, stordendolo e infliggendo $1306119s2 danni da natura ogni $1306119t2 s. L'effetto ignora le immunità.
+
+Inoltre, $@spellname1318329 irradia tossine, infliggendo $s1 danni da natura ogni $1306119t2 s ai personaggi.","Pietrificato.
+ $1306119s2 danni da natura inflitti ogni $1306119t2 s.
+$s1 danni da natura inflitti ogni $1306119t2 s ai personaggi."
+1318378,,,
+1318382,,,
+1318387,,,
+1318413,,,
+1318521,,,
+1318523,,Teletrasporta l'incantatore.,
+1318543,,,
+1318608,,$@spelldesc1298367,
+1318842,,,
+1319153,,,
+1319195,,,
+1319282,,$@spelldesc1292403,
+1319312,,,
+1319318,,$@spelldesc1290336,Stordito.
+1319361,,,
+1319417,,,
+1319865,,,
+1319904,,,
+1320142,,$@spelldesc1234328,$s2 danni da natura inflitti ogni $t2 s.
+1320143,,$@spelldesc1300751,
+1320150,,"Kaztara cala i suoi artigli sul bersaglio, infliggendo $406597s1 danni fisici e $406601s1 danni da ombrofuoco. I tagli ustionati infliggono $401898s1 danni da ombrofuoco aggiuntivi ogni $404743t1 s e aumentano i danni fisici inflitti da ulteriori lanci di $@spellname404744 del $404743s2% per $404743d. ",
+1320151,,,
+1320152,,,
+1320159,,$@spelldesc1234328,$s2 danni da natura inflitti ogni $t2 s.
+1320161,,$@spelldesc1300751,
+1320167,,,
+1320168,,,
+1321028,,,

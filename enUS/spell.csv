@@ -207237,7 +207237,7 @@ Debug total threat: $w3"
 270493,,,
 270494,,"Causes the earth to rumble in front of the caster, periodically inflicting Nature damage.",
 270495,,$@spelldesc270497,Healing $s1% health every $t1 sec.
-270496,,,
+270496,,$@spelldesc270495,$@spellaura270495
 270497,,Summons a totem that heals all nearby allies for $270495s1% every $270495t1 sec. The totem lasts for $d or until killed.,
 270498,,,
 270499,,"Freezes the target, inflicting $s1 Frost damage and reducing their movement speed by $s2% for $d.",Movement speed slowed by $s2%.
@@ -414594,11 +414594,11 @@ Additionally an $@spellname1228220 is summoned at the location.][]",
 1228233,,,
 1228234,,Bandage an Injured Sentry with annointed bandages.,Bandaging the wounds of an injured Sentry with annointed bandages.
 1228235,,,
-1228236,,Reputation gains increased by $s0%.,Reputation gains increased by $s0%.
+1228236,,"Reputation gains increased by $s0%, except for Zul'jarra's Forces and Captain Tokka reputations.","Reputation gains increased by $s0%, except for Zul'jarra's Forces and Captain Tokka reputations."
 1228238,,$@spelldesc1223725,
 1228239,," 
-Experience gains increased by $s1% for levels 10 through 80.
- ",Experience gains increased by $s1% for levels 10 through 80.
+Experience gains increased by $s1%.
+ ",Experience gains increased by $s1%.
 1228240,,,
 1228241,,,
 1228242,,,
@@ -457606,7 +457606,9 @@ A Lightning Spire forms at the base of impact that attempts to Energize Galvazzt
 1290514,,This vehicle is out of bounds. Return to the active area at once!,This vehicle is out of bounds. Return to the active area at once!
 1290516,,"Ithraz attempts to consume players $s1 times in quick succession. Each strike inflicts $1290662s1 Physical damage split evenly among players within $1290654a1 yards.
 
-Ithraz consumes $s2 $Lapplication:applications; of $@spellname1290336 from players struck, applying $@spellname1310096 to them$?DIFF15|DIFF16[ and knocking them away.][.]",
+Ithraz consumes $s2 $Lapplication:applications; of $@spellname1290336 from players struck, applying $@spellname1310096 to them$?DIFF15|DIFF16[ and knocking them away.][.]
+
+If $@spellname1290516 fails to hit at least $s3 $Ltarget:targets; all players suffer the full effect.",
 1290519,,,
 1290521,,,
 1290522,,,
@@ -465405,7 +465407,7 @@ Dragonflight reputation gains from combat and quests increased by $s1%."
 1305989,,,
 1305993,,$@spelldesc1298698,
 1305994,,$@spelldesc280719,
-1305998,,"Sszorak flings toxin from his claws, inflicting $s1 Nature damage to players within $a1 yards of impact and forming a pool of $@spellname1296602.",
+1305998,,"Sszorak flings toxin from his claws, inflicting $s1 Nature damage to players within $a1 yards of impact$?DIFF16[ and forming a pool of $@spellname1296602.][.]",
 1306002,Transmog Set,Collect the appearances of this armor set.,
 1306004,,,
 1306008,,"Gnok jumps to his target, inflicting $s1306015s1 to players near the location, and rupturing the ground beneath him.",
@@ -465441,7 +465443,7 @@ Dragonflight reputation gains from combat and quests increased by $s1%."
 1306083,,,Explodes on death and leaves behind $@spellname271564.
 1306084,,Explosions rock the water near your boat.,
 1306085,,,
-1306086,,"Players that leech $@spellname1288879 purge their venom after $1312967d. On expiration, the poison erupts from the affected players, inflicting $1305878s1 Nature damage on impact and an additional $1316357s1  Nature damage every $1316356t1 sec for $1316356d to players within $1305878a1 yards of the purge. This effect stacks.
+1306086,,"Players that leech $@spellname1288879 purge their venom after $1312967d. On expiration, the poison erupts from the affected players, inflicting $1305878s1 Nature damage on impact and an additional $1316357s1 Nature damage every $1316356t1 sec for $1316356d to players near the purge. This effect stacks.
 
 In addition, $@spellname1306086 increases damage taken from $@spellname1315732 by $1312967s1%.
 ",
@@ -467209,7 +467211,7 @@ If a player stomps on a crate to break it, this effect inflicts $s1 Shadow damag
 1311600,,"$@spellname1311600 is injected into the player on the removal of $@spellname1301117, inflicting $1311602s1 Nature damage every $t1 sec for $d.",Inflicts $1311602s1 Nature damage every $t1 sec.
 1311602,,$@spelldesc1311600,
 1311607,,,
-1311609,,"$@spellname1311600 is injected into all players on the removal of $@spellname1301117, inflicting $1311602s1 Nature damage every $t1 sec for $d. This effect stacks.",Inflicts $1311602s1 Nature damage every $t1 sec.
+1311609,,"$@spellname1311600 is injected into all players on the removal of $@spellname1301117, inflicting $1317955s1 Nature damage every $t1 sec for $d. This effect stacks.",Inflicts $1317955s1 Nature damage every $t1 sec.
 1311611,,$@spelldesc1301117,"Inflicts $1311602s1 Nature damage every $t1 sec.
 Movement reduced by $1311613s1%."
 1311612,,$@spelldesc1301117,
@@ -467693,6 +467695,7 @@ Movement speed increased by $s2%."
 1317188,,"Increases your $pri by $s1% and your Stamina by $s2% when in Arenas, Battlegrounds, and War Mode.",
 1317236,,,
 1317237,,,
+1317258,,"The caster blasts all players with venom, inflicting $s1 Nature damage immediately with an additional $s2 Nature damage every $t2 sec for $d.",$s2 Nature damage inflicted every $t2 sec.
 1317287,,,
 1317289,,,
 1317434,,"Reflect upon your past victories and gain ${$M1/100} Conquest.
@@ -467708,9 +467711,45 @@ Must be used during Midnight Season $M2.",
 1317723,,,
 1317846,,,
 1317906,,,
-1317955,,$@spelldesc1311600,
+1317955,,$@spelldesc1311609,
 1318116,,,
+1318176,,,
 1318266,,,
 1318267,,,
 1318271,,,
 1318272,,,
+1318291,,,
+1318313,,,
+1318329,,"Ula'tek's venom turns the player to stone, stunning them and inflicting $1306119s2 Nature damage every $1306119t2 sec. This effect pierces immunities.
+
+In addition, the $@spellname1318329 radiates toxins inflicting $s1 Nature damage every $1306119t2 sec to players.","Petrified.
+Inflicts $1306119s2 Nature damage every $1306119t2 sec.
+Inflicts $s1 Nature damage every $1306119t2 sec to players."
+1318378,,,
+1318382,,,
+1318387,,,
+1318413,,,
+1318521,,,
+1318523,,Teleports the caster.,
+1318543,,,
+1318608,,$@spelldesc1298367,
+1318842,,,
+1319153,,,
+1319195,,,
+1319282,,$@spelldesc1292403,
+1319312,,,
+1319318,,$@spelldesc1290336,Stunned.
+1319361,,,
+1319417,,,
+1319865,,,
+1319904,,,
+1320142,,,
+1320143,,,
+1320150,,,
+1320151,,,
+1320152,,,
+1320159,,,
+1320161,,,
+1320167,,,
+1320168,,,
+1321028,,,

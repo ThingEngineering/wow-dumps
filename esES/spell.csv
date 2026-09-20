@@ -207423,7 +207423,7 @@ Depurar amenaza total: $w3"
 270493,,,
 270494,,"Provoca que la tierra tiemble frente al taumaturgo, lo que inflige daño de Naturaleza de forma periódica.",
 270495,,$@spelldesc270497,Sanando un $s1% de salud cada $t1 s.
-270496,,,
+270496,,$@spelldesc270495,$@spellaura270495
 270497,,Invoca un tótem que sana a todos los aliados cercanos un $270495s1% cada $270495t1 s. El tótem dura $d o hasta que muera.,
 270498,,,
 270499,,"Congela al objetivo, lo que inflige $s1 p. de daño de Escarcha y reduce su velocidad de movimiento un $s2% durante $d.",Velocidad de movimiento reducida un $s2%.
@@ -414801,11 +414801,11 @@ Además, invoca un $@spellname1228220 adicional.][]",
 1228233,,,
 1228234,,Cubres las heridas de un centinela con vendas ungidas.,Cubriendo las heridas de un centinela herido con vendas ungidas.
 1228235,,,
-1228236,,Aumenta un $s0% la ganancia de reputación.,Aumenta un $s0% la ganancia de reputación.
+1228236,,"Aumenta un $s0% la ganancia de reputación, salvo la reputación de las Fuerzas de Zul'jarra y la del capitán Tokka.","Aumenta un $s0% la ganancia de reputación, salvo la reputación de las Fuerzas de Zul'jarra y la del capitán Tokka."
 1228238,,$@spelldesc1223725,
 1228239,," 
-Experiencia obtenida aumentada un $s1% desde el nivel 10 hasta el 80.
- ",Experiencia obtenida aumentada un $s1% desde el nivel 10 hasta el 80.
+Ganancia de experiencia aumentada un $s1%.
+ ",Ganancia de experiencia aumentada un $s1%.
 1228240,,,
 1228241,,,
 1228242,,,
@@ -457833,7 +457833,9 @@ Se forma una Aguja de relámpagos en la base del impacto que intentará energiza
 1290514,,Este vehículo ha salido de la zona. ¡Regresa a la zona activa inmediatamente!,Este vehículo ha salido de la zona. ¡Regresa a la zona activa inmediatamente!
 1290516,,"Ithraz intenta consumir a los jugadores con $s1 rápidos ataques. Cada golpe inflige $1290662s1 p. de daño físico a dividir a partes iguales entre los jugadores en un radio de $1290654a1 m.
 
-Ithraz consume $s2 $Laplicación:aplicaciones; de $@spellname1290336 de los jugadores alcanzados para aplicarles $@spellname1310096$?DIFF15|DIFF16[ y repelerlos.][.]",
+Ithraz consume $s2 $Laplicación:aplicaciones; de $@spellname1290336 de los jugadores alcanzados para aplicarles $@spellname1310096$?DIFF15|DIFF16[ y repelerlos.][.]
+
+Si $@spellname1290516 no alcanza al menos a $s3 $Ljugador:jugadores;, todos los jugadores sufren el efecto al completo.",
 1290519,,,
 1290521,,,
 1290522,,,
@@ -465627,7 +465629,7 @@ La reputación obtenida en combate y en misiones de Dragonflight aumenta un $s1%
 1305989,,,
 1305993,,$@spelldesc1298698,
 1305994,,$@spelldesc280719,
-1305998,,Sszorak lanza unas toxinas con las garras que infligen $s1 p. de daño de Naturaleza a los jugadores en un radio de $a1 m del punto de impacto y forman un charco de $@spellname1296602.,
+1305998,,Sszorak lanza unas toxinas con las garras que infligen $s1 p. de daño de Naturaleza a los jugadores en un radio de $a1 m del punto de impacto$?DIFF16[ y forman un charco de $@spellname1296602.][.],
 1306002,Conjunto de transfiguración,Reúne las apariencias de este conjunto de armadura.,
 1306004,,,
 1306008,,"Gnok da un salto sobre su objetivo y, al caer, inflige $s1306015s1 p. de daño a los jugadores cercanos y fractura el suelo.",
@@ -465663,7 +465665,7 @@ La reputación obtenida en combate y en misiones de Dragonflight aumenta un $s1%
 1306083,,,Explotar al morir y deja un $@spellname271564 tras de sí.
 1306084,,Las deflagraciones sacuden el agua cercana a tu bote.,
 1306085,,,
-1306086,,"Los jugadores que parasitan la $@spellname1288879 purgan el veneno tras $1312967d. Al agotarse, el veneno estalla en los jugadores afectados e inflige $1305878s1 p. de daño de Naturaleza al impactar y $1316357s1 p. de daño de Naturaleza más cada $1316356t1 s durante $1316356d a los jugadores en un radio de $1305878a1 m de la purga. Este efecto se acumula.
+1306086,,"Los jugadores que parasitan la $@spellname1288879 purgan el veneno tras $1312967d. Al agotarse, el veneno estalla en los jugadores afectados e inflige $1305878s1 p. de daño de Naturaleza al impactar y $1316357s1 p. de daño de Naturaleza más cada $1316356t1 s durante $1316356d a los jugadores que se encuentren cerca de la purga. Este efecto se acumula.
 
 Además, $@spellname1306086 aumenta un $1312967s1% el daño recibido de $@spellname1315732.
 ",
@@ -467435,7 +467437,7 @@ Si un jugador pisa un cajón para romperlo, este efecto inflige $s1 p. de daño 
 1311600,,"Se aplica $@spellname1311600 al jugador al acabar con los $@spellname1301117, lo que inflige $1311602s1 p. de daño de Naturaleza cada $t1 s durante $d.",Inflige $1311602s1 p. de daño de Naturaleza cada $t1 s.
 1311602,,$@spelldesc1311600,
 1311607,,,
-1311609,,"Se aplica $@spellname1311600 a todos los jugadores al acabar con los $@spellname1301117, lo que inflige $1311602s1 p. de daño de Naturaleza cada $t1 s durante $d. Este efecto se acumula.",Inflige $1311602s1 p. de daño de Naturaleza cada $t1 s.
+1311609,,"Se aplica $@spellname1311600 a todos los jugadores al acabar con los $@spellname1301117, lo que inflige $1317955s1 p. de daño de Naturaleza cada $t1 s durante $d. Este efecto se acumula.",Inflige $1317955s1 p. de daño de Naturaleza cada $t1 s.
 1311611,,$@spelldesc1301117,"Inflige $1311602s1 p. de daño de Naturaleza cada $t1 s.
 Movimiento reducido un $1311613s1%."
 1311612,,$@spelldesc1301117,
@@ -467919,6 +467921,7 @@ Velocidad de movimiento aumentada un $s2%."
 1317188,,"Aumenta un $s1% tu $pri y un $s2% tu aguante en arenas, campos de batalla y el modo guerra.",
 1317236,,,
 1317237,,,
+1317258,,El taumaturgo golpea a todos los jugadores con un veneno que inflige $s1 p. de daño de Naturaleza inmediatamente y $s2 p. de daño de Naturaleza más cada $t2 s durante $d.,$s2 p. de daño de Naturaleza infligidos cada $t2 s.
 1317287,,,
 1317289,,,
 1317434,,"Reflexionas sobre tus victorias pasadas para ganar ${$M1/100} p. de conquista.
@@ -467934,9 +467937,45 @@ Debe utilizarse durante la temporada $M2 de Midnight.",
 1317723,,,
 1317846,,,
 1317906,,,
-1317955,,$@spelldesc1311600,
+1317955,,$@spelldesc1311609,
 1318116,,,
+1318176,,,
 1318266,,,
 1318267,,,
 1318271,,,
 1318272,,,
+1318291,,,
+1318313,,,
+1318329,,"El veneno de Ula'tek convierte al jugador en piedra, lo aturde y le inflige $1306119s2 p. de daño de Naturaleza cada $1306119t2 s. Este efecto atraviesa las inmunidades.
+
+Además, $@spellname1318329 irradia toxinas que infligen $s1 p. de daño de Naturaleza cada $1306119t2 s a los jugadores.","Petrificado.
+Inflige $1306119s2 p. de daño de Naturaleza cada $1306119t2 s.
+Inflige $s1 p. de daño de Naturaleza cada $1306119t2 s a los jugadores."
+1318378,,,
+1318382,,,
+1318387,,,
+1318413,,,
+1318521,,,
+1318523,,Teletransporta al taumaturgo.,
+1318543,,,
+1318608,,$@spelldesc1298367,
+1318842,,,
+1319153,,,
+1319195,,,
+1319282,,$@spelldesc1292403,
+1319312,,,
+1319318,,$@spelldesc1290336,Aturdido.
+1319361,,,
+1319417,,,
+1319865,,,
+1319904,,,
+1320142,,$@spelldesc1234328,$s2 p. de daño de Naturaleza infligidos cada $t2 s.
+1320143,,$@spelldesc1300751,
+1320150,,,
+1320151,,,
+1320152,,,
+1320159,,$@spelldesc1234328,$s2 p. de daño de Naturaleza infligidos cada $t2 s.
+1320161,,$@spelldesc1300751,
+1320167,,,
+1320168,,,
+1321028,,,

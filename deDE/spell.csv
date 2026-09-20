@@ -207446,7 +207446,7 @@ Gesamtbedrohung (Debug): $w3"
 270493,,,
 270494,,Lässt die Erde vor dem Zaubernden erbeben und verursacht regelmäßig Naturschaden.,
 270495,,$@spelldesc270497,Heilt alle $t1 Sek. $s1% Gesundheit.
-270496,,,
+270496,,$@spelldesc270495,$@spellaura270495
 270497,,"Beschwört ein Totem, das alle Verbündeten in der Nähe alle $270495t1 Sek. um $270495s1% Gesundheit heilt. Das Totem besteht für $d oder bis zu seiner Zerstörung.",
 270498,,,
 270499,,"Friert das Ziel ein, verursacht $s1 Frostschaden und verringert $d lang die Bewegungsgeschwindigkeit um $s2%.",Bewegungsgeschwindigkeit um $s2% verringert.
@@ -414835,11 +414835,11 @@ Zusätzlich wird an dieser Position '$@spellname1228220' beschworen.][]",
 1228233,,,
 1228234,,Bandagiert einen verletzten Wachposten mit gesalbten Verbänden.,Bandagiert die Wunden eines verletzten Wachpostens mit gesalbten Verbänden.
 1228235,,,
-1228236,,Erhöht den Rufzuwachs um $s0%.,Rufzuwachs um $s0% erhöht.
+1228236,,"Rufzuwachs um $s0% erhöht, außer bei Zul'jarras Streitkräften und Käpt'n Tokka.","Rufzuwachs um $s0% erhöht, außer bei Zul'jarras Streitkräften und Käpt'n Tokka."
 1228238,,$@spelldesc1223725,
 1228239,," 
-Gewonnene Erfahrung für die Stufen 10 bis 80 um $s1% erhöht.
- ",Gewonnene Erfahrung für die Stufen 10 bis 80 um $s1% erhöht.
+Gewonnene Erfahrung um $s1% erhöht.
+ ",Gewonnene Erfahrung um $s1% erhöht.
 1228240,,,
 1228241,,,
 1228242,,,
@@ -457834,7 +457834,9 @@ Eine Blitzspitze bildet sich am Einschlagspunkt, die versucht, Galvazzt aufzulad
 1290514,,Euer Fahrzeug befindet sich außerhalb der Begrenzung. Kehrt sofort in den aktiven Bereich zurück!,Euer Fahrzeug befindet sich außerhalb der Begrenzung. Kehrt sofort in den aktiven Bereich zurück!
 1290516,,"Ithraz versucht $s1-mal schnell hintereinander, Spielercharaktere zu verschlingen. Jeder Schlag verursacht $1290662s1 körperlichen Schaden, der auf Spielercharaktere innerhalb von $1290654a1 Metern gleichmäßig aufgeteilt wird.
 
-Ithraz verzehrt $s2 $LAnwendung:Anwendungen; von '$@spellname1290336' von getroffenen Spielercharakteren, belegt sie mit '$@spellname1310096'$?DIFF15|DIFF16[ und stößt sie zurück.][.]",
+Ithraz verzehrt $s2 $LAnwendung:Anwendungen; von '$@spellname1290336' von getroffenen Spielercharakteren, belegt sie mit '$@spellname1310096'$?DIFF15|DIFF16[ und stößt sie zurück.][.]
+
+Wenn '$@spellname1290516' nicht mindestens $s3 $LZiel:Ziele; trifft, erleiden alle Spielercharaktere den vollen Effekt.",
 1290519,,,
 1290521,,,
 1290522,,,
@@ -465642,7 +465644,7 @@ Erhöht den Rufzuwachs durch Kampf und Quests in Dragonflight um $s1%."
 1305989,,,
 1305993,,$@spelldesc1298698,
 1305994,,$@spelldesc280719,
-1305998,,"Sszorak schleudert Toxin von seinen Klauen, das Spielercharakteren innerhalb von $a1 Metern um den Einschlagsort $s1 Naturschaden zufügt und '$@spellname1296602' hinterlässt.",
+1305998,,"Sszorak schleudert Toxin von seinen Klauen, das Spielercharakteren innerhalb von $a1 Metern um den Einschlagsort $s1 Naturschaden zufügt$?DIFF16[ und '$@spellname1296602' hinterlässt.][.]",
 1306002,Transmogrifikationsset,Sammelt die Vorlagen dieses Rüstungssets.,
 1306004,,,
 1306008,,"Gnok springt zu seinem Ziel, fügt Spielercharakteren in dessen Nähe $s1306015s1 Schaden zu und reißt den Boden unter sich auf.",
@@ -465678,7 +465680,7 @@ Erhöht den Rufzuwachs durch Kampf und Quests in Dragonflight um $s1%."
 1306083,,,Explodiert beim Tod und hinterlässt '$@spellname271564'.
 1306084,,Explosionen bringen das Wasser um Euer Boot in Aufruhr.,
 1306085,,,
-1306086,,"Spielercharaktere, die '$@spellname1288879' absaugen, reinigen das Gift nach $1312967d. Bei Ablauf bricht das Gift aus den betroffenen Spielercharakteren hervor und fügt Spielercharakteren innerhalb von $1305878a1 Metern um die Reinigung bei Aufprall $1305878s1 Naturschaden sowie für $1316356d zusätzlich $1316357s1 Naturschaden alle $1316356t1 Sek. zu. Dieser Effekt ist stapelbar.
+1306086,,"Spielercharaktere, die '$@spellname1288879' absaugen, reinigen das Gift nach $1312967d. Bei Ablauf bricht das Gift aus den betroffenen Spielercharakteren hervor und fügt Spielercharakteren in der Nähe der Reinigung bei Aufprall $1305878s1 Naturschaden sowie für $1316356d zusätzlich $1316357s1 Naturschaden alle $1316356t1 Sek. zu. Dieser Effekt ist stapelbar.
 
 '$@spellname1306086' erhöht außerdem den durch '$@spellname1315732' erlittenen Schaden um $1312967s1%.
 ",
@@ -467450,7 +467452,7 @@ Wenn ein Spielercharakter auf eine Kiste stampft, um sie zu zerbrechen, fügt di
 1311600,,"Beim Entfernen von '$@spellname1301117' erleidet der Spielercharakter '$@spellname1311600', was diesem $d lang alle $t1 Sek. $1311602s1 Naturschaden zufügt.",Verursacht alle $t1 Sek. $1311602s1 Naturschaden.
 1311602,,$@spelldesc1311600,
 1311607,,,
-1311609,,"Beim Entfernen von '$@spellname1301117' erleidet der Spielercharakter '$@spellname1311600', was diesem $d lang alle $t1 Sek. $1311602s1 Naturschaden zufügt. Dieser Effekt ist stapelbar.",Verursacht alle $t1 Sek. $1311602s1 Naturschaden.
+1311609,,"Beim Entfernen von '$@spellname1301117' erleiden alle Spielercharaktere '$@spellname1311600', was $d lang alle $t1 Sek. $1317955s1 Naturschaden verursacht. Dieser Effekt ist stapelbar.",Verursacht alle $t1 Sek. $1317955s1 Naturschaden.
 1311611,,$@spelldesc1301117,"Verursacht alle $t1 Sek. $1311602s1 Naturschaden.
 Bewegungsgeschwindigkeit um $1311613s1% verringert."
 1311612,,$@spelldesc1301117,
@@ -467934,6 +467936,7 @@ Bewegungsgeschwindigkeit um $s2% erhöht."
 1317188,,"Erhöht in Arenen, auf Schlachtfeldern und im Kriegsmodus Eure $pri um $s1% und Eure Ausdauer um $s2%.",
 1317236,,"Kazzara schlägt ihre brennenden Klauen in das Ziel, was $406597s1 körperlichen Schaden und $406601s1 Schattenflammenschaden verursacht. Die verkohlten Wunden verursachen alle $404743t1 Sek. $401898s1 Schattenflammenschaden und erhöhen den erlittenen Schaden durch weitere Einsätze von '$@spellname404744' um $404743s2%. Hält $404743d lang an.",
 1317237,,,
+1317258,,Der Zaubernde fügt allen Spielercharakteren durch Gift sofort $s1 Naturschaden sowie zusätzlich $d lang alle $t2 Sek. $s2 Naturschaden zu.,Verursacht alle $t2 Sek. $s2 Naturschaden.
 1317287,,,
 1317289,,,
 1317434,,"Denkt über Eure vergangenen Siege nach und erhaltet ${$M1/100} Eroberungspunkt:Eroberungspunkte;.
@@ -467949,9 +467952,45 @@ Muss während Saison $M2 von Midnight verwendet werden.",
 1317723,,,
 1317846,,,
 1317906,,,
-1317955,,$@spelldesc1311600,
+1317955,,$@spelldesc1311609,
 1318116,,,
+1318176,,,
 1318266,,,
 1318267,,,
 1318271,,,
 1318272,,,
+1318291,,,
+1318313,,,
+1318329,,"Ula'teks Gift verwandelt den Spielercharakter in Stein, was ihn betäubt und alle $1306119t2 Sek. $1306119s2 Naturschaden verursacht. Dieser Effekt ignoriert Immunitätseffekte.
+
+Zusätzlich strahlt die '$@spellname1318329' Toxine aus, die Spielercharakteren alle $1306119t2 Sek. $s1 Naturschaden zufügen.","Versteinert.
+Verursacht alle $1306119t2 Sek. $1306119s2 Naturschaden.
+Fügt Spielercharakteren alle $1306119t2 Sek. $s1 Naturschaden zu."
+1318378,,,
+1318382,,,
+1318387,,,
+1318413,,,
+1318521,,,
+1318523,,Teleportiert den Zaubernden.,
+1318543,,,
+1318608,,$@spelldesc1298367,
+1318842,,,
+1319153,,,
+1319195,,,
+1319282,,$@spelldesc1292403,
+1319312,,,
+1319318,,$@spelldesc1290336,Betäubt.
+1319361,,,
+1319417,,,
+1319865,,,
+1319904,,,
+1320142,,$@spelldesc1234328,Verursacht alle $t2 Sek. $s2 Naturschaden.
+1320143,,$@spelldesc1300751,
+1320150,,"Kazzara schlägt ihre brennenden Klauen in das Ziel, was $406597s1 körperlichen Schaden und $406601s1 Schattenflammenschaden verursacht. Die verkohlten Wunden verursachen alle $404743t1 Sek. $401898s1 Schattenflammenschaden und erhöhen den erlittenen Schaden durch weitere Einsätze von '$@spellname404744' um $404743s2%. Hält $404743d lang an.",
+1320151,,,
+1320152,,,
+1320159,,$@spelldesc1234328,Verursacht alle $t2 Sek. $s2 Naturschaden.
+1320161,,$@spelldesc1300751,
+1320167,,,
+1320168,,,
+1321028,,,
