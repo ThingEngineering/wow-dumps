@@ -7100,7 +7100,7 @@ omoderador <canal> <jugador>: cambiar un jugador al estado de moderador",3
 18823,UNITNAME_TITLE_OPPONENT,Oponente de %s,1
 18825,UNITNAME_SUMMON_TITLE8,Oponente de %s,1
 18826,BINDING_HEADER_VEHICLE,Controles del vehículo,1
-18827,ERR_INVITE_IN_COMBAT,No puedes invitar a jugadores en pleno combate de banda,1
+18827,ERR_INVITE_IN_COMBAT,No puedes invitar a jugadores en pleno combate de banda o de JcJ instanciado,1
 18828,DATE_COMPLETED,Completado: %s,1
 18829,INSCRIPTION,Inscripción,1
 18830,BINDING_NAME_TOGGLEINSCRIPTION,Mostrar/ocultar glifos,1
@@ -22526,9 +22526,9 @@ para desbloquear:",1
 52192,ACCOUNT_PREVIOUSLY_COMPLETED_QUEST_REP_BONUS_TOOLTIP,Esto es un bonus de banda guerrera por haber completado previamente esta misión (reputación: %d|cnGREEN_FONT_COLOR:+%d|r),1
 52193,ACCOUNT_PREVIOUSLY_COMPLETED_QUEST_CURRENCY_BONUS_TOOLTIP,Esto es un bonus de banda guerrera por haber completado previamente esta misión (monedas: %d|cnGREEN_FONT_COLOR:+%d|r),1
 52194,RACE_INFO_EARTHENDWARF_FEMALE,"Los terráneos de Khaz Algar, recién liberados de los edictos, se adentran en Azeroth. Llegan cargados de curiosidad y con el deseo de devolver todas sus experiencias al Archivo.",3
-52195,GREAT_VAULT_REWARDS_WORLD_INCOMPLETE,"Completa %1$d |4actividad:actividades; más esta semana para desbloquear una recompensa de la gran cámara.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|n|nEl nivel de objeto de la recompensa variará en función del nivel más bajo entre las 2 actividades de mayor nivel que hayas hecho esta semana.",1
-52196,GREAT_VAULT_REWARDS_WORLD_COMPLETED_FIRST,"Completa %1$d |4actividad:actividades; más esta semana para desbloquear una segunda recompensa de la gran cámara.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|n|nEl nivel de objeto de la recompensa variará en función del nivel más bajo entre las 4 actividades de mayor nivel que hayas hecho esta semana.",1
-52197,GREAT_VAULT_REWARDS_WORLD_COMPLETED_SECOND,"Completa %1$d |4actividad:actividades; más esta semana para desbloquear una tercera recompensa de la gran cámara.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|nEl nivel de objeto de la recompensa variará en función del nivel más bajo entre las 8 actividades de mayor nivel que hayas hecho esta semana.",1
+52195,GREAT_VAULT_REWARDS_WORLD_INCOMPLETE,"Completa %1$d |4actividad:actividades; más esta semana para desbloquear una recompensa de la gran cámara.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|n- Laberinto (nivel 1-11) - Cada 3 cámaras completadas en una incursión cuentan como 1 actividad.|n|nEl nivel de objeto de la recompensa variará en función del nivel más bajo entre las 2 actividades de mayor nivel que hayas hecho esta semana.",1
+52196,GREAT_VAULT_REWARDS_WORLD_COMPLETED_FIRST,"Completa %1$d |4actividad:actividades; más esta semana para desbloquear una segunda recompensa de la gran cámara.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|n- Laberinto (nivel 1-11) - Cada 3 cámaras completadas en una incursión cuentan como 1 actividad.|n|nEl nivel de objeto de la recompensa variará en función del nivel más bajo entre las 4 actividades de mayor nivel que hayas hecho esta semana.",1
+52197,GREAT_VAULT_REWARDS_WORLD_COMPLETED_SECOND,"Completa %1$d |4actividad:actividades; más esta semana para desbloquear una tercera recompensa de la gran cámara.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|n- Laberinto (nivel 1-11) - Cada 3 cámaras completadas en una incursión cuentan como 1 actividad.|nEl nivel de objeto de la recompensa variará en función del nivel más bajo entre las 8 actividades de mayor nivel que hayas hecho esta semana.",1
 52198,WEEKLY_REWARDS_THRESHOLD_WORLD,Completa %d |4actividad:actividades; del mundo,1
 52200,ACCOUNT_WIDE_REPUTATION_TUTORIAL,|cnHIGHLIGHT_FONT_COLOR:Esta es una facción de|r |cnNORMAL_FONT_COLOR:banda guerrera|r|cnHIGHLIGHT_FONT_COLOR:. Todos tus personajes comparten la reputación que obtengas con esta facción.|r,1
 52201,ACCOUNT_TRANSFERABLE_CURRENCIES_TUTORIAL,|cnHIGHLIGHT_FONT_COLOR:Algunas monedas son |r|n|cnNORMAL_FONT_COLOR:transferibles a la banda guerrera.|r|n|cnHIGHLIGHT_FONT_COLOR:Haz clic en una moneda para iniciar una transferencia de otro personaje.|r,1
@@ -22536,7 +22536,7 @@ para desbloquear:",1
 52203,ACCOUNT_COMPLETED_QUESTS_FILTER_TUTORIAL,|cnHIGHLIGHT_FONT_COLOR:Las misiones que ya has completado con otro personaje se ocultan en el mapa y los indicadores de misión de PNJ lucen un color apagado en el mundo.|n|nPuedes cambiar este ajuste aquí.|r,1
 52204,GREAT_VAULT_WORLD_TIER,Nivel %s,1
 52205,WEEKLY_REWARDS_ITEM_LEVEL_WORLD,Nivel de objeto %1$d - (Nivel %2$d),1
-52206,WEEKLY_REWARDS_COMPLETE_WORLD,"Completa actividades de nivel %1$d o superior para mejorar el nivel de objeto de esta recompensa.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)",1
+52206,WEEKLY_REWARDS_COMPLETE_WORLD,"Completa actividades de nivel %1$d o superior para mejorar el nivel de objeto de esta recompensa.|n- Profundidades (nivel 1-11)|n- Actividades del mundo (nivel 1)|n- Presa (nivel 1, 5 u 8, en función de su dificultad)|n- Lugares de rituales (nivel 1-6)|n- Laberinto (nivel 1-11) - Cada 3 cámaras completadas en una incursión cuentan como 1 actividad.",1
 52207,SPELL_FAILED_CUSTOM_ERROR_1042,Ya tienes este bibelot en tu colección.,1
 52208,20th_ANNIVERSARY_THEME_01_01,Tema: Traje cataclísmico,1
 52209,20th_ANNIVERSARY_THEME_01_02,Tema: Comienzos humildes,1
@@ -23060,9 +23060,9 @@ para desbloquear:",1
 53071,HOUSING_LAYOUT_ROTATE_ROOM_LEFT_TOOLTIP,Rotar la habitación hacia la izquierda,1
 53072,HOUSING_LAYOUT_ROTATE_ROOM_RIGHT_TOOLTIP,Rotar la habitación hacia la derecha,1
 53073,HOUSING_LAYOUT_NUM_ROOMS,%d/%d,1
-53074,ERR_HOUSING_LAYOUT_ROTATE_RESTRICTION_BASE_ROOM,No se puede modificar la habitación base,1
-53075,ERR_HOUSING_LAYOUT_REMOVE_RESTRICTION_BASE_ROOM,No se puede modificar la habitación base,1
-53076,ERR_HOUSING_LAYOUT_MOVE_RESTRICTION_BASE_ROOM,No se puede modificar la habitación base,1
+53074,ERR_HOUSING_LAYOUT_ROTATE_RESTRICTION_BASE_ROOM,El recibidor no se puede modificar,1
+53075,ERR_HOUSING_LAYOUT_REMOVE_RESTRICTION_BASE_ROOM,El recibidor no se puede eliminar,1
+53076,ERR_HOUSING_LAYOUT_MOVE_RESTRICTION_BASE_ROOM,El recibidor no se puede modificar,1
 53077,ERR_HOUSING_LAYOUT_ROTATE_RESTRICTION_NON_LEAF,No se puede rotar la habitación. Lo impide una habitación anexa.,1
 53078,ERR_HOUSING_LAYOUT_REMOVE_RESTRICTION_NON_LEAF,No se puede eliminar una habitación que tenga más de una puerta conectada,1
 53079,ERR_HOUSING_LAYOUT_MOVE_RESTRICTION_NON_LEAF,No se puede mover una habitación que tenga más de una puerta conectada,1
@@ -23665,7 +23665,7 @@ para desbloquear:",1
 54782,VIDEO_OPTIONS_SFX_DENSITY_REDUCED_TOOLTIP,Reduce la cantidad de hechizos no esenciales mostrados.,3
 54783,VIDEO_OPTIONS_SFX_DENSITY_FULL_TOOLTIP,Muestra siempre todos los hechizos.,3
 54789,TRANSMOG_PURCHASE_OUTFIT_SLOT,Comprar ranura de atuendo,1
-54794,BCSHORTDATENOYEAR,%2$d de %1$B,1
+54794,BCSHORTDATENOYEAR,%1$s %2$02d,1
 54795,HOUSING_DECOR_CUSTOMIZATION_DOOR_TYPE_LABEL,Tipo de umbral,1
 54797,HOUSING_DECOR_CUSTOMIZATION_WALLPAPER_LABEL_WALL,Material del muro,1
 54798,HOUSING_DECOR_CUSTOMIZATION_WALLPAPER_LABEL_FLOOR,Material del suelo,1
@@ -25097,7 +25097,7 @@ para desbloquear:",1
 57731,HOUSING_MARKET_PREVIEW_DECOR_ADDED_TO_CHEST,"Se ha añadido ""%s"" al cofre de tu casa.",1
 57732,HOUSING_MARKET_PREVIEW_DECOR_ADDED_TO_WORLD,"Se ha colocado ""%s"" en tu casa.",1
 57736,ERR_CHARTER_NEIGHBORHOOD_OWNERSHIP_TRANSFER_SUCCESS,Ahora tienes la propiedad del vecindario,1
-57737,BLIZZARD_STORE_VAS_ERROR_HOUSE_NEIGHBORHOOD_OWNER,- Este servicio no se puede utilizar con un personaje que tenga una casa o un vecindario,3
+57737,BLIZZARD_STORE_VAS_ERROR_HOUSE_NEIGHBORHOOD_OWNER,- Este servicio no se puede utilizar con un personaje que tenga o administre una casa o un vecindario.,3
 57738,ENDEAVOR_TASK_COMPLETED,Tarea de proyecto completada,1
 57743,ENDEAVOR_COMPLETED,Proyecto completado,1
 57747,DAMAGE_METER_ENTRY_FORMAT_MINIMAL,%s,1
@@ -26014,6 +26014,9 @@ para desbloquear:",1
 59811,HOUSING_BLUEPRINT_COLLECTION_COUNT_SIMPLE_FMT,%d/%d,1
 59818,COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION,Animación de destello,1
 59819,OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION,Anima la capa de disipación del grupo con un color si el miembro del grupo tiene un perjuicio que se puede disipar.,1
+59820,SPELL_FAILED_CUSTOM_ERROR_2670,"Solo se puede utilizar con armas, abalorios y collares de la temporada 2 de Midnight.",1
+59821,SPELL_FAILED_CUSTOM_ERROR_2671,"Es necesario mejorar las armas, abalorios y collares de la temporada 2 de Midnight al máximo antes de aplicar piedravenenos ascendentes.",1
+59822,SPELL_FAILED_CUSTOM_ERROR_2672,Tienes que estar cerca del Catalizador en Lunargenta para canalizar el poder de las piedravenenos.,1
 59827,DISCORD_GUILD_SETTING_CHANNEL_LIST_EMPTY,No hay ningún canal válido para vincular. Asegúrate de que tu usuario tiene permisos de administración de canales en el servidor de Discord.,1
 59828,NARRATION_VAS_AVAILABLE_COUNT,%d disponible,3
 59829,ERR_HOUSING_RESULT_MAX_STORAGE_DECOR_REACHED,Tu almacenamiento de adornos ha alcanzado el máximo de adornos permitidos,1
@@ -26035,6 +26038,7 @@ para desbloquear:",1
 59848,UNKNOWN_WOW_FRIEND,Amigo de WoW desconocido,3
 59851,ADD_NEW_FRIEND,Añadir nuevo amigo,3
 59852,BATTLETAG_OR_REAL_ID_LABEL,BattleTag | ID Real,3
+59853,SPELL_FAILED_CUSTOM_ERROR_1337,Debes tener una especialización de tanque para utilizar este objeto.,1
 59854,BATTLETAG_AND_REAL_ID_DESCRIPTION,"Introduce su BattleTag para enviar una invitación y podréis usar el chat en partida y en todos los títulos de Blizzard. Si usa Real ID, puedes utilizar su dirección de correo para enviar la invitación. El receptor deberá aceptar la solicitud de amistad.",3
 59855,WOW_FRIEND_DESCRIPTION,"Introduce su nombre de personaje para enviar una invitación. Si el personaje está en un reino distinto, tendrás que incluir también el nombre del reino de la siguiente manera: 'personaje-reino'. Las amistades están limitadas al personaje y al juego en cuestión. El receptor deberá aceptar la solicitud de amistad.",3
 59857,SOCIAL_UI_RECENT_ALLIES_VIEW_HEADER_LEGACY_FRIENDS,Amigos de legado: %d/%d,3
@@ -26050,7 +26054,10 @@ para desbloquear:",1
 59883,SOCIAL_UI_FRIENDS_LIST_AVAILABLE_FOR_QUEUE_FILTER_LABEL,Disponible para cola,1
 59885,PING_SUBJECT_TYPE_ACTION_NOT_READY_ITEM,¡%s no está disponible!,1
 59886,PING_SUBJECT_TYPE_ACTION_NOT_READY_SPELL,¡%s no está disponible!,1
+59897,COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_ANIMATED_BORDER,Borde animado,1
+59898,OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_ANIMATED_BORDER,Reproduce un efecto animado alrededor del marco de banda de los miembros del grupo con un perjuicio que se puede disipar.,1
 59899,ALL_ASSIST_LABEL_SHORT,Todo,1
+59900,HOUSING_DECOR_CUSTOMIZATION_PET_ASSIGNED_MESSAGE,Mascota asignada. Las mascotas aparecerán al abandonar el editor de casas.,1
 59915,UNIT_NAMEPLATES_CLASS_COLOR_FRIENDLY,Jugadores aliados,1
 59916,UNIT_NAMEPLATES_CLASS_COLOR_FRIENDLY_TOOLTIP,Colorea las placas de nombre de los jugadores amistosos con los colores de las clases.,1
 59917,UNIT_NAMEPLATES_CLASS_COLOR_ENEMY,Jugadores enemigos,1
@@ -26059,6 +26066,7 @@ para desbloquear:",1
 59920,UNIT_NAMEPLATES_CLASS_COLOR_TOOLTIP,"Para las unidades de jugadores, la barra de salud de la placa de nombre se coloreará con el color de la clase del jugador.",1
 59921,UNIT_NAMEPLATES_CLASS_COLOR_NONE,Ninguno,1
 59923,GREAT_VAULT_REWARDS_CONCESSION_THRESHOLD,"Desbloquea %d o más recompensas de banda, de mazmorra o del mundo en la gran cámara para obtener la recompensa %s.",1
+59924,ENDEAVOR_TOOLTIP_CURRENCY_TOTAL_NO_MAX,Total: %s,1
 59931,WORLD_MAP_PLAYER_COORDS,"Jugador: %.1f, %.1f",1
 59932,WORLD_MAP_CURSOR_COORDS,"Cursor: %.1f, %.1f",1
 59933,SETTINGS_MAP_COORDS_SECTION,Coordenadas en el mapa,1
@@ -26073,7 +26081,66 @@ para desbloquear:",1
 59954,ERR_HOUSING_RESULT_BLUEPRINT_TYPE_LOCATION_INVALID,No puedes guardar o importar planos de ese tipo desde esta ubicación.,1
 59955,COOLDOWN_VIEWER_TRINKET_NO_AURA_TOOLTIP_LABEL,Sin beneficio que registrar | Beneficio de abalorio %d,1
 59961,COOLDOWN_VIEWER_TRINKET_EMPTY_AURA_TOOLTIP_LABEL,Ranura de abalorio vacía %d | Sin beneficio que registrar,1
+59962,SPELL_ID,ID de hechizo: %d,3
 59963,COOLDOWN_VIEWER_TOOLTIP_POTION_DEMONIC_HEALTHSTONE_TITLE,Piedra de salud demoníaca,1
-59996,HOUSING_BLUEPRINT_EXPORT_STAIRWELL_WARNING,Aviso: Estás a punto de guardar una habitación de hueco de escalera. Solo se guardará el diseño actual del hueco de escalera.,1
+59964,HOUSING_CUSTOMIZE_UNAVAILABLE_HOVER_TOOLTIP,Esto no tiene personalizaciones disponibles,1
+59970,SETTINGS_MINIMAP_PLAYER_COORDS,Coordenadas del jugador en el minimapa,1
+59971,SETTINGS_MINIMAP_PLAYER_COORDS_TOOLTIP,Muestra tus coordenadas actuales en el minimapa.,1
+59972,SETTINGS_COORDS_BY_TENTHS,Coordenadas en décimas,1
+59973,SETTINGS_COORDS_BY_TENTHS_TOOLTIP,Muestra las coordenadas en décimas.,1
+59974,MINIMAP_PLAYER_COORDS,"%.1f, %.1f",1
+59975,MINIMAP_PLAYER_COORDS_INTEGER,"%d, %d",1
+59976,WORLD_MAP_PLAYER_COORDS_INTEGER,"Jugador: %d, %d",1
+59977,WORLD_MAP_CURSOR_COORDS_INTEGER,"Cursor: %d, %d",1
+59978,WORLD_MAP_PLAYER_COORDS_MAP_NAME_INTEGER,"Jugador (%3$s): %1$d, %2$d",1
+59979,HUD_EDIT_MODE_SETTING_MINIMAP_PLAYER_COORDS,Mostrar coordenadas del jugador,3
+59996,HOUSING_BLUEPRINT_EXPORT_STAIRWELL_WARNING,"Si guardas una habitación de hueco de escalera, se guardará el hueco de escalera completo.",1
+60006,ARE_YOU_SURE_GLOBAL,¿Seguro?,1
+60031,SPELL_FAILED_CUSTOM_ERROR_2710,Nalorakk no te permite el paso. Primero debes ganarte su favor progresando en la aventura del laberinto de Kindo'jan.,1
+60032,SPELL_FAILED_CUSTOM_ERROR_2713,Akil'zon no te permite el paso. Primero debes ganarte su favor progresando en la aventura del laberinto de Kindo'jan.,1
+60033,SPELL_FAILED_CUSTOM_ERROR_2712,Jan'alai no te permite el paso. Primero debes ganarte su favor progresando en la aventura del laberinto de Kindo'jan.,1
+60034,SPELL_FAILED_CUSTOM_ERROR_2711,Halazzi no te permite el paso. Primero debes ganarte su favor progresando en la aventura del laberinto de Kindo'jan.,1
 60076,LAIR,Guarida,1
+60081,SPELL_FAILED_CUSTOM_ERROR_2714,No se te considera $gdigno:digna; de desafiar a Kindo'jan. Debes completar todas las cámaras.,1
+60082,SPELL_FAILED_CUSTOM_ERROR_2715,Uno o más miembros del grupo no se consideran dignos de desafiar a Kindo'jan. Hay que completar todas las cámaras.,1
+60089,AURA_CAST_BY,Lanzado por: %s,1
+60132,ERR_HOUSING_RESULT_BLUEPRINT_BASE_ROOM,El vestíbulo no se puede importar ni exportar,1
+60133,HOUSING_BLUEPRINT_CHATLINK_INSTRUCTION,<Mayús+clic para publicar un enlace en el chat>,1
+60136,HOUSING_BLUEPRINT_EXPORT_CLIPBOARD_TOOLTIP,Copiar al portapapeles |cnNORMAL_FONT_COLOR:(para compartir en línea)|r,1
+60139,HOUSING_BLUEPRINT_COLLECTION_COPY_VERBOSE,Copiar código |cnNORMAL_FONT_COLOR:(para compartir en línea)|r,1
+60165,HOUSING_BLUEPRINT_COLLECTION_BACKUP_COUNT_TOOLTIP,Las copias de seguridad más recientes reemplazarán a las más antiguas.,1
+60166,HOUSING_BLUEPRINT_COLLECTION_CONTENT_PLACEHOLDER,Selecciona una casa y un plano para ver más información.,1
+60208,HOUSING_CONTROLS_BLUEPRINT_COLLECTION,Mis planos,1
+60233,CAA_PULSE_PLAYER_HEALTH_LABEL,Aviso de salud,1
+60234,CAA_PULSE_PLAYER_HEALTH_TOOLTIP,Reproduce un sonido repetitivo que se acelera a medida que disminuye tu salud,1
+60235,CAA_PULSE_PLAYER_HEALTH_VOLUME_TOOLTIP,Ajusta el volumen del aviso de salud,1
+60236,SLASH_CAA_PULSE_YOUR_HEALTH,avisodesalud,1
+60237,SLASH_CAA_PULSE_YOUR_HEALTH_VOLUME,volumenavisodesalud,1
+60238,SLASH_CAA_HELP_PULSE_YOUR_HEALTH,[%d - %d] - Se activa un aviso cuando tu salud baja de este umbral,1
+60239,SLASH_CAA_PULSE_YOUR_HEALTH_NARRATED,aviso de salud,1
+60240,SLASH_CAA_PULSE_YOUR_HEALTH_VOLUME_NARRATED,Volumen del aviso de salud,1
+60241,SLASH_CAA_HELP_PULSE_YOUR_HEALTH_VOLUME,[%d - %d] - Elige el volumen del aviso de salud,1
+60243,CAA_SECONDARY_RESOURCE_SOUND_LABEL,%s: sonidos,1
+60244,CAA_SECONDARY_RESOURCE_SOUND_TOOLTIP,Reproduce gradiente de tonos al obtener y gastar este recurso. Este ajuste se guarda para cada especialización de talentos.,1
+60245,CAA_SECONDARY_RESOURCE_SOUND_MAX_ONLY_LABEL,Solo al máximo,1
+60246,CAA_SECONDARY_RESOURCE_SOUND_MAX_ONLY_TOOLTIP,Solo reproduce un tono cuando el recurso está al máximo.,1
+60264,SPELL_FAILED_CUSTOM_ERROR_2716,Requiere célula de maná sobrecargada,1
+60289,RECENT_ALLIES_CATEGORIES_FILTER_LABEL,Categorías,1
+60295,SPELL_FAILED_CUSTOM_ERROR_2725,Solo se puede entrar en el Descanso del Imperio y desafiar a Kindo'jan en el nivel 8 o superior.,1
 60296,CATALOG_SHOP_WOW_FLAVOR_FOREVER,World of Warcraft: Forever,3
+60364,SOCIAL_FEATURES_UNAVAILABLE,Funciones sociales no disponibles,3
+60365,SOCIAL_FEATURES_UNAVAILABLE_DESCRIPTION,"World of Warcraft incluye funciones sociales que permiten a los jugadores comunicarse e interactuar entre sí.|n|nEsta cuenta pertenece a un menor. El chat, el chat de voz y otras funciones de comunicación están restringidas de conformidad con las regulaciones de tu país. Tu padre, madre o tutor legal puede cambiar ciertos ajustes mediante el control parental.",3
+60368,AGE_RESTRICTED_CHAT_MINOR,"No podrás enviar ni recibir mensajes en el chat porque esta función está restringida de conformidad con las regulaciones de tu país. Tu padre, madre o tutor legal puede cambiar ciertos ajustes mediante el control parental.",1
+60369,AGE_RESTRICTED_CHAT_UNVERIFIED,No podrás enviar ni recibir mensajes en el chat porque esta función está restringida de conformidad con las regulaciones de tu país. Puedes verificar tu edad en los |cnVISITABLE_URL_DEFAULT_CHAT_LINK_COLOR:|HurlIndex:68|hajustes de tu cuenta de Battle.net|h|r.,1
+60370,OPTION_TOOLTIP_DISABLE_CHAT_AGE_RESTRICTED_MINOR,"El chat y otras funciones sociales están restringidos de conformidad con las regulaciones de tu país. Tu padre, madre o tutor legal puede cambiar ciertos ajustes mediante el control parental.",1
+60371,OPTION_TOOLTIP_DISABLE_CHAT_AGE_RESTRICTED_UNVERIFIED,El chat y otras funciones sociales están restringidos de conformidad con las regulaciones de tu país. Puedes verificar tu edad en los ajustes de tu cuenta de Battle.net.,1
+60372,AGE_RESTRICTED_CHAT_MINOR_TOOLTIP,"El chat y otras funciones sociales están restringidos de conformidad con las regulaciones de tu país. Tu padre, madre o tutor legal puede cambiar ciertos ajustes mediante el control parental.",1
+60373,AGE_RESTRICTED_CHAT_UNVERIFIED_TOOLTIP,El chat y otras funciones sociales están restringidos de conformidad con las regulaciones de tu país. Puedes verificar tu edad en los ajustes de tu cuenta de Battle.net.,1
+60374,ERR_AGE_RESTRICTED_MAIL_MINOR,"El correo no está disponible porque las funciones sociales están restringidas. Tu padre, madre o tutor legal puede cambiar ciertos ajustes mediante el control parental.",1
+60375,ERR_AGE_RESTRICTED_MAIL_UNVERIFIED,El correo está restringido de conformidad con las regulaciones de tu país. Puedes verificar tu edad en los ajustes de tu cuenta de Battle.net.,1
+60378,AGE_VERIFICATION_REQUIRED,Es necesaria la verificación de edad,3
+60379,AGE_VERIFICATION_REQUIRED_DESCRIPTION,"World of Warcraft incluye funciones sociales que permiten a los jugadores comunicarse e interactuar entre sí. El chat, el chat de voz y otras funciones de comunicación están restringidos de conformidad con las regulaciones de tu país.|n|nPuedes verificar tu edad en los ajustes de tu cuenta de Battle.net para restablecer el acceso a las funciones sociales.",3
+60381,AGE_RESTRICTED_VOICE_CHAT_UNVERIFIED_TOOLTIP,El chat de voz y otras funciones sociales están restringidos de conformidad con las regulaciones de tu país. Puedes verificar tu edad en los ajustes de tu cuenta de Battle.net.,1
+60382,AGE_RESTRICTED_VOICE_CHAT_MINOR_TOOLTIP,"El chat de voz y otras funciones sociales están restringidos de conformidad con las regulaciones de tu país. Tu padre, madre o tutor legal puede cambiar ciertos ajustes mediante el control parental.",1
+60383,SPELL_FAILED_CUSTOM_ERROR_667,Ahora mismo estás en una campaña de Paseo en el tiempo. Habla con Cromi para salir.,1
+60392,VISITABLE_URL68,https://account.battle.net/overview,3
