@@ -839,7 +839,7 @@ omoderador <canal> <jugador>: cambiar un jugador al estado de moderador",3
 10613,OUT_OF_ENERGY,No tienes suficiente energía,1
 10614,TAXINODEYOUAREHERE,Estás aquí,1
 10615,FOCUS_COST_PER_TIME,"%s enfoque, más %s por s",1
-10616,ENERGY_COST_PER_TIME,"%s energía, más %s por s",1
+10616,ENERGY_COST_PER_TIME,"%s de energía, más %s por s",1
 10618,SPELL_FAILED_TARGET_AFFECTING_COMBAT,El objetivo está combatiendo,1
 10619,SPELL_FAILED_TARGET_AURASTATE,Aún no puedes hacer eso,1
 10623,CHANCE_TO_BLOCK,Probabilidad de bloquear: %.2f%%,1
@@ -11508,7 +11508,7 @@ Encontrarás instructores en los asentamientos y ciudades.",1
 23609,BATTLETAG,BattleTag,1
 23610,REALID_BATTLETAG_FRIEND_LABEL,Escribe el BattleTag o la dirección de correo electrónico,1
 23611,BATTLETAG_FRIEND_LABEL,Escribe el BattleTag,1
-23612,ENTER_NAME_OR_BATTLETAG_OR_EMAIL,"Escribe el nombre del personaje, la dirección de correo electrónico o el BattleTag",1
+23612,ENTER_NAME_OR_BATTLETAG_OR_EMAIL,"Busca por nombre de personaje, email o BattleTag",1
 23613,ENTER_NAME_OR_BATTLETAG,"Escribe: BattleTag, nombre del personaje",1
 23614,PET_BATTLE_TRAP_ERR_7,No puedes capturar la mascota de un PNJ.,1
 23615,PET_BATTLE_TRAP_ERR_8,No puedes usar una trampa dos veces durante el mismo duelo,1
@@ -19564,11 +19564,11 @@ Encontrarás instructores en los asentamientos y ciudades.",1
 43967,DUNGEON_SCORE_DUNGEON_RATING,%s: %s |cffffffff(nivel %d)|r,1
 43968,COMPUTE_EFFECTS,Efectos computados,3
 43969,OPTION_TOOLTIP_COMPUTE_EFFECTS,"Controla la calidad de los efectos computados, como la niebla volumétrica y otros efectos de partículas. Los efectos computados pueden suponer una carga mayor para las tarjetas gráficas viejas.",3
-43970,VIDEO_OPTIONS_COMPUTE_EFFECTS_DISABLED,Niebla volumétrica desactivada. Colisión de partículas computada desactivada.,3
+43970,VIDEO_OPTIONS_COMPUTE_EFFECTS_DISABLED,Niebla volumétrica de baja resolución sin ubicaciones. Colisión de partículas computada desactivada.,3
 43971,VIDEO_OPTIONS_COMPUTE_EFFECTS_ULTRA,Niebla volumétrica de ultrarresolución en más ubicaciones.,3
 43972,VIDEO_OPTIONS_COMPUTE_EFFECTS_HIGH,Niebla volumétrica de alta resolución.,3
 43973,VIDEO_OPTIONS_COMPUTE_EFFECTS_MEDIUM,Niebla volumétrica de resolución media.,3
-43974,VIDEO_OPTIONS_COMPUTE_EFFECTS_LOW,Niebla volumétrica de baja resolución de una sola pasada en menos ubicaciones.,3
+43974,VIDEO_OPTIONS_COMPUTE_EFFECTS_LOW,Niebla volumétrica de baja resolución en pocas ubicaciones.,3
 43975,TORGHAST_EARN_TOWER_KNOWLEDGE_TUTORIAL_TEXT,Consigue %s por tu buen desempeño en Torghast,1
 43976,TORGHAST_SPEND_TOWER_KNOWLEDGE_TUTORIAL_TEXT,Gasta %s en los talentos disponibles. Sigue gastando para que haya más talentos disponibles.,1
 43977,GARRISON_TALENT_TREE_REQUIRED_CURRENCY_SPENT_FORMAT,Debes gastar %i %s más,1
@@ -21578,17 +21578,24 @@ Se produjo un error al cargar la API, volverá a cargarse tras reiniciar el jueg
 50393,RAF_LATEST_REWARDS_HELP_TEXT,Reclutas activos en la actualidad: |cnHIGHLIGHT_FONT_COLOR:%d|r|nRecompensas no reclamadas: |cnHIGHLIGHT_FONT_COLOR:%d|r,1
 50394,BASE_SETTINGS_TAB,Base,3
 50395,BASE_GRAPHICS_QUALITY,Calidad base del juego,3
+50396,HARDCORE_RECOVER_CORPSE,La muerte es permanente y no puedes resucitar.,1
+50397,HARDCORE_DEATH,Has muerto. Tu heroísmo y hazañas serán recordadas.,1
+50398,HARDCORE_GO_AGAIN,¡Vuelve a intentarlo!,1
 50399,RAF_NEXT_EARN_DATE,Fecha de próxima recompensa: %s,1
-50400,HUD_EDIT_MODE_SETTING_MICRO_MENU_EYE_SIZE,Tamaño de ojos,1
+50400,HUD_EDIT_MODE_SETTING_GROUP_FINDER_SIZE,Tamaño,1
 50401,EXPANSION_TRIAL_THANKS_TEXT_FINISHED_CAMPAIGN,Has llegado al final de la campaña de las Costas del Despertar.|n|n¡Sigue explorando las Islas Dragón por tu cuenta o compra Dragonflight para continuar con la campaña!,1
 50402,EXPANSION_TRIAL_GAINED_LEVEL_HEADER,Compra la expansión para desbloquear,1
 50403,EXPANSION_TRIAL_GAINED_LEVEL_TEXT,Nivel %d,1
 50404,EXPANSION_TRIAL_THANKS_TEXT_GAINED_BANKED_LEVEL,"No puedes pasar el nivel 60 durante esta prueba, pero toda la experiencia que ganes quedará almacenada.|n|nCompra Dragonflight para aplicar tu experiencia almacenada y continuar en el camino para llegar a nivel 70.",1
 50405,SPELL_FAILED_CUSTOM_ERROR_831,Requiere un fragmento de pilar djaradin.,1
+50406,HARDCORE_WARNING,"|cffffffffLa muerte es permanente|r|n|n|cffffd200Un momento, aventurero. El reino que estás seleccionando es EXTREMO. Si eliges jugar en este reino, la muerte del personaje es permanente.|r|n|n|cffffffffEl servicio al cliente no restaurará de ninguna manera a personajes del modo Extremo que hayan muerto",2
+50407,HARDCORE_CHARACTER_CREATE_WARNING,"Te damos la bienvenida a los reinos Extremos de WoW Classic. Todo personaje que muera en un reino Extremo no podrá resucitar en ese reino por NINGÚN motivo. El servicio al cliente no puede resucitar un personaje del modo Extremo que haya muerto.|n|nSi accedes a jugar en estos reinos, aceptas que la muerte de tu personaje es permanente sea cual sea la razón. Esto incluye desconexiones, retraso, caída del servidor, errores en la jugabilidad o cualquier otra razón. Morir por incurrir en actividad JcJ consensuada como un duelo a muerte o un combate JcJ deliberado es parte del juego.|n|n",2
 50409,VISITABLE_URL58,https://support-api.battlenet.com.cn/auth/home/index,2
 50410,VISITABLE_URL59,https://support-api.battlenet.com.cn/auth/home/service,2
 50411,VISITABLE_URL60,https://support-api.battlenet.com.cn/auth/home/question,2
+50420,HARDCORE_REALM_NAME,Extremo,2
 50422,HUD_EDIT_MODE_ENABLE_ADVANCED_OPTIONS,Opciones avanzadas,1
+50424,HARDCORE_REALM_TOOLTIP,"En los reinos Extremos, los personajes mueren de forma permanente.",2
 50425,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_FRAMES,Marcos,1
 50426,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_COMBAT,Combate,1
 50427,HUD_EDIT_MODE_SETTINGS_CATEGORY_TITLE_MISC,Varios,1
@@ -21596,6 +21603,7 @@ Se produjo un error al cargar la API, volverá a cargarse tras reiniciar el jueg
 50429,EDIT_MODE_HELPTIPS_ADVANCED_OPTIONS,Usa las opciones avanzadas para ver más elementos de la IU,1
 50430,HUD_EDIT_MODE_BUFFS_AND_DEBUFFS_LABEL,Beneficios y perjuicios,1
 50431,SPELL_FAILED_CUSTOM_ERROR_833,No estás montado en una montura rodante.,1
+50432,HARDCORE_GUILDLEADER_DEATH,Has muerto. Debes entregarle el manto de liderazgo de %s a otro. Escribe debajo el nombre del jugador.,1
 50433,SPELL_FAILED_CUSTOM_ERROR_834,No estás rodando.,1
 50434,10_1_5_TIME_RIFTS_MINIGAME_01_WRONG_ELEMENT,¡Encuentra a la criatura de la línea temporal incorrecta!,1
 50435,HUD_EDIT_MODE_PET_FRAME_LABEL,Marco de mascota,1
@@ -21637,6 +21645,7 @@ Se produjo un error al cargar la API, volverá a cargarse tras reiniciar el jueg
 50475,RATING_CHANGE_TOOLTIP_SOLO_SHUFFLE,"Se gana o se pierde índice personal según el rendimiento contra oponentes con el mismo rol
 ",1
 50476,SEARCH_RESULTS_SHOW_COUNT,Mostrar los %d resultados,1
+50477,DUEL_TO_DEATH,Duelo a muerte,1
 50478,ITEM_UPGRADE_PROGRESS_LEVEL_FORMAT,Nivel %d/%d  %d |cnDISABLED_FONT_COLOR:(%d-%d)|r,1
 50479,ITEM_UPGRADE_PROGRESS_LEVEL_FORMAT_STRING,%s %d/%d  %d |cnDISABLED_FONT_COLOR:(%d-%d)|r,1
 50480,ITEM_UPGRADE_PROGRESS_ITEM_LEVEL_FORMAT,%d |cnDISABLED_FONT_COLOR:(%d-%d)|r,1
@@ -21674,6 +21683,8 @@ Con este personaje no puedes hacer contenido de exteriores ni que requieran hace
 50511,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_TWO,2c2,1
 50512,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_THREE,3c3,1
 50513,HUD_EDIT_MODE_SETTING_UNIT_FRAME_VIEW_ARENA_SIZE_FIVE,5c5,1
+50514,DUEL_TO_THE_DEATH_REQUESTED,|Hplayer:%s|h[%s]|h te ha desafiado a un duelo a muerte.,1
+50515,DUEL_TO_THE_DEATH_REQUEST_CONFIRM,"¿Confirmas que quieres aceptar este duelo a muerte?\n\nTu oponente puede matarte y en los reinos Extremos la muerte es permanente.\n\nEscribe ""Acepto"" para aceptar el desafío.",1
 50516,ITEM_UPGRADE_DISCOUNT_TOOLTIP_CURRENT_CHARACTER,Esta mejora cuesta menos %s porque ya has adquirido un objeto con mayor nivel de objeto (%d) en esta ranura.,1
 50517,ITEM_UPGRADE_DISCOUNT_TOOLTIP_OTHER_CHARACTER,Esta mejora cuesta menos %s porque un personaje de tu tropa ya ha adquirido un objeto con mayor nivel de objeto (%d) en esta ranura.,1
 50518,ITEM_UPGRADE_DISCOUNT_TOOLTIP_TWO_SLOT_CURRENT_CHARACTER,Esta mejora cuesta menos %s porque ya has adquirido dos %s con mayor nivel de objeto (%d).,1
@@ -21686,6 +21697,10 @@ Con este personaje no puedes hacer contenido de exteriores ni que requieran hace
 50525,ITEM_UPGRADE_DISCOUNT_ITEM_TYPE_FINGER,Anillos,1
 50526,ITEM_UPGRADE_DISCOUNT_ITEM_TYPE_ONE_HANDED_WEAPON,Armas de una mano,1
 50527,HUD_EDIT_MODE_PVP_FRAME_SETTINGS,Opciones para marcos enemigos de Arena,1
+50528,HARDCORE_DUEL_CONFIRMATION,ACEPTO,1
+50529,DUEL_TO_THE_DEATH_CHALLENGE_CONFIRM,"¿Confirmas que quieres desafiar a %s a un duelo a muerte?\n\nTu oponente puede matarte y en los reinos Extremos la muerte es permanente.\n\nEscribe ""Acepto"" para enviar el desafío.",1
+50530,SLASH_DUEL_TO_THE_DEATH1,/makgora,1
+50531,SLASH_DUEL_TO_THE_DEATH2,/makgora,1
 50532,101_CutsceneName_Ref2,El Legado Desatado,1
 50533,LOOT_HISTORY_CURRENT_WINNER,%s (%d),1
 50534,LOOT_HISTORY_PASSED,Superado,1
@@ -21742,6 +21757,7 @@ Con este personaje no puedes hacer contenido de exteriores ni que requieran hace
 51204,RPE_GEAR_UPDATE_GREEN,|cffaaffaaActualización de equipo|r,3
 51205,BATTLE_PET_SOURCE_12,Puesto de venta,1
 51206,SPELL_FAILED_CUSTOM_ERROR_660,Ya has aprendido eso.,1
+51207,ERR_DUEL_TO_THE_DEATH_FORFEIT,"¡En un duelo a muerte no hay concesiones, cobarde!",1
 51208,CONTAINER_CAMPAIGN_PROGRESS,Campaña,1
 51209,SPELL_FAILED_CUSTOM_ERROR_856,No tienes ningún Resplandor de Luz activo.,1
 51210,RPE_GEAR_UPDATE,Actualización de equipo,3
@@ -21838,8 +21854,10 @@ Con este personaje no puedes hacer contenido de exteriores ni que requieran hace
 51322,RPE_UPGRADE_QUEST_CLEAR_CONFIRMATION,|cnHIGHLIGHT_FONT_COLOR:¿Te gustaría limpiar tu |rregistro de misiones|cnHIGHLIGHT_FONT_COLOR: \npara empezar desde cero?|r,3
 51323,RPE_CLEAR_QUESTS,Eliminar misiones,3
 51324,RPE_KEEP_QUESTS,Conservar misiones,3
+51325,HARDCORE_CHARACTER_CREATE_WARNING_TWO,"Si aceptas jugar en estos reinos, aceptas comportarte de forma positiva, no participar en acoso, discursos de odio ni abuso contra ningún otro jugador o grupo. Azeroth es peligroso, pero recuerda que es un juego en el que debes divertirte. Sé amable con los demás.|n|nBlizzard Entertainment se reserva el derecho de tomar acciones severas en respuesta a comportamientos negativos deliberados en estos reinos. Las cuentas que deliberadamente y a consciencia provoquen la muerte de un jugador fuera del JcJ consensuado o que alteren el entorno de juego podrían ser sujetas a acciones disciplinarias.|n|nPresiona ""Acepto"" para aceptar estas condiciones.",2
 51326,CONFIRM_AZEROTHIANARCHIVES_PUBLICEVENT_CONTRIBUTION,Esto consumirá el recurso elegido. ¿Continuar?,1
 51327,PROFESSIONS_ORDER_FAILED_NO_CLAIMS,No te quedan pedidos públicos diarios y por ahora solo puedes llenar pedidos que están por caducar.,1
+51328,SPELL_FAILED_NO_HEARTH_WHILE_DIVINE_SHIELD,No puedes usar la piedra de hogar durante Escudo divino en Extremo.,1
 51332,RAID_MANAGER_RESTRICT_PINGS,Limitar marcas a los asistentes,1
 51337,PING,Marcar,1
 51338,ERR_PERKS_PROGRAM_COMMUNICATION_ERROR,"El puesto de venta está teniendo dificultades para comunicarse con el servidor.
@@ -21900,6 +21918,13 @@ Con este personaje no puedes hacer contenido de exteriores ni que requieran hace
 51396,TALENT_FRAME_TAB_LABEL_SPELLBOOK,Libro de hechizos,1
 51398,BLIZZARD_STORE_CLICK_TO_OPEN_FAQ,|cnPURE_GREEN_COLOR:<Mayús+clic para ver las preguntas frecuentes en tu navegador>|r,3
 51399,BLIZZARD_STORE_DISCLAIMER_GUILD_TRANSFER,Este proceso puede demorar %s en completarse.|n|HurlIndex:44|h|cff006995Preguntas frecuentes|r|h,3
+51400,HARDCORE_ANNOUNCE_DEATH,Anuncios de muertes en el modo Extremo,1
+51401,HARDCORE_ANNOUNCE_DEATH_GUILD,Muertes en la hermandad,1
+51402,HARDCORE_DEATHS,Muertes del modo Extremo,1
+51404,HARDCORE_CAUSEOFDEATH_SLIME,¡|Hplayer:%s|h[%s]|h ha muerto cubierto de baba en %s! Era de,1
+51405,CHAT_HARDCORE_DEATHS_GET,\21,1
+51406,HARDCORE_CAUSEOFDEATH_PVP,¡|Hplayer:%s|h[%s]|h ha muerto a manos de %s en %s! Era de nivel %d,1
+51407,HARDCORE_CAUSEOFDEATH_NONE,|Hplayer:%s|h[%s]|h ha muerto al nivel %d,1
 51408,SELL_ALL_JUNK_ITEMS_EXCLUDE_FLAG,Vender basura,1
 51409,SELL_ALL_JUNK_ITEMS_EXCLUDE_HEADER,Chatarra de vendedor,1
 51414,PING_MODE_KEY_DOWN,Marca rápida,1
@@ -21960,15 +21985,20 @@ Con este personaje no puedes hacer contenido de exteriores ni que requieran hace
 51478,ACCOUNT_BANK_TAB_PURCHASE_PROMPT,El banco de tropa ofrece almacenamiento que se comparte con todos los miembros de tu tropa.|n|n¿Quieres comprar esta pestaña?,1
 51479,ACCOUNT_BANK_DEPOSIT_BUTTON_LABEL,Depositar todos los objetos de tropa,1
 51480,PERSONALTABARDVENDORGREETING,¡Saludos! Elige el símbolo y los colores de tu tabardo personal.,1
+51481,HARDCORE_CAUSEOFDEATH_CREATURE,¡|Hplayer:%s|h[%s]|h ha muerto a manos de %s en %s! Era de nivel %d,1
+51482,HARDCORE_CAUSEOFDEATH_DROWNING,¡|Hplayer:%s|h[%s]|hse ha ahogado en %s! Era de nivel %d,1
+51483,HARDCORE_CAUSEOFDEATH_DUEL,¡|Hplayer:%s|h[%s]|h ha muerto en un duelo a manos de %s en $s! Era de nivel %d,1
 51484,RAID_MANAGER_RESTRICT_PINGS_PARTY,Limitar marcas al líder,1
 51490,REPUTATION_SORT_TYPE_SHOW_ALL,Todo,1
 51491,REPUTATION_SORT_TYPE_ACCOUNT,Tropa,1
 51492,REPUTATION_CHECKBOX_SHOW_LEGACY_REPUTATIONS,Mostrar reputaciones legadas,1
 51495,SPELL_FAILED_CUSTOM_ERROR_1007,Ya le han arrancado algunas plumas al objetivo. Sería descortés quitarle más.,1
 51496,WEEKLY_REWARDS_THRESHOLD_DUNGEONS,"Completa %d |4calabozo heroico, mítico o de cronoviaje:calabozos heroicos, míticos o de cronoviaje",1
+51497,HARDCORE_CAUSEOFDEATH_FALLING,¡|Hplayer:%s|h[%s]|h ha muerto por una caída en %s! Era de nivel %d,1
 51498,SPELL_FAILED_CUSTOM_ERROR_859,Solo puedes abrir este cofre en tus sueños.,1
 51499,PING_CHAT_SETTINGS,Configuración del chat,1
 51500,DELVES_DIFFICULTY_PICKER_ENTER,Entrar,1
+51502,HARDCORE_CAUSEOFDEATH_FATIGUE,¡|Hplayer:%s|h[%s]|h ha muerto por la fatiga en %s! Era de nivel %d,1
 51503,ADV_FLY_PITCH_CONTROL,Asistencia para dracoequitación,1
 51504,ADV_FLY_PITCH_CONTROL_FORWARD_UP,Adelante/Arriba,1
 51505,ADV_FLY_PITCH_CONTROL_BACKWARD_UP,Atrás/Arriba,1
@@ -22270,6 +22300,8 @@ Y propagar su llama por todo Azeroth.",1
 51849,WOW_LABS_VIEW_REWARDS,Ver recompensas,1
 51850,EXPANSION_SEASON_NAME,%s Temporada %d,1
 51851,ACCOUNT_LEVEL_TOY,Juguete de tropa,1
+51852,HARDCORE_CAUSEOFDEATH_LAVA,¡|Hplayer:%s|h[%s]|h ha muerto por las quemaduras de la lava en %s! Era de nivel %d,1
+51853,HARDCORE_CAUSEOFDEATH_FIRE,¡|Hplayer:%s|h[%s]|h ha muerto por las quemaduras del fuego en %s! Era de nivel %d,1
 51854,SPELL_FAILED_CUSTOM_ERROR_873,Este abismo no está disponible para probar. ¡Vuelve más tarde!,1
 51855,ITEM_BIND_TO_ACCOUNT_UNTIL_EQUIP,Se liga a la tropa hasta equiparse,1
 51856,WOW_LABS_PARTY_RESURRECTABLE_INDICATOR,Resucitable,1
@@ -22283,6 +22315,13 @@ Y propagar su llama por todo Azeroth.",1
 51867,LIMITED_TIME_EVENT,EVENTO POR TIEMPO LIMITADO,3
 51868,WOW_LABS_PRESENCE_GAME_MODE_BATTLE_ROYAL,Plunderstorm,1
 51870,PLUNDERSTORM_INTERACT_REMINDER_TEXT,Interactuar,1
+51871,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY1,Solo mostrar muertes de la hermandad en el chat,1
+51872,HARDCORE_ANNOUNCE_DEATH_ALL,Todas las muertes,1
+51873,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_DISPLAY2,Anunciar todas las muertes del reino,1
+51874,HARDCORE_ANNOUNCE_DEATH_ALERT,Alertas de muerte del modo Extremo,1
+51875,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY1,No mostrar nunca alertas con estilo de banda para ninguna muerte,1
+51876,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY2,Solo mostrar alertas con estilo de banda para las muertes de miembros de la hermandad,1
+51877,OPTION_TOOLTIP_HARDCORE_ANNOUNCE_DEATH_ALERT_DISPLAY3,Mostrar alertas con estilo de banda para todas las muertes del reino,1
 51878,SPELL_FAILED_CUSTOM_ERROR_1026,No puedes cambiar los hechizos que se estén recargando mientras estás en combate.,1
 51880,TRACKER_ALL_OBJECTIVES,Todos los objetivos,1
 51881,GROUPMANAGER_GROUND_MARKER,Suelo,1
@@ -23215,6 +23254,7 @@ de misiones:",1
 53239,ACCESSIBILITY_DRIVE_LABEL,M.O.T.O.R.,1
 53240,EVENT_SCHEDULER_ONGOING_HEADER,Eventos en curso,1
 53241,EVENT_SCHEDULER_SCHEDULED_HEADER,Cronograma de eventos,1
+53244,CLASSIC_PRESENCE_PREFIX_HC,WoW Classic Extremo,0
 53247,SPELL_FAILED_CUSTOM_ERROR_1068,Sólo un pícaro podría abrir esta cerradura.,1
 53248,CHARACTER_SELECT_ADD_GROUP_HELPTIP,Crea un nuevo campamento. Cada uno puede tener su propio sitio de acampado asignado.,2
 53249,CHARACTER_SELECT_NAV_BAR_CAMPS_HELPTIP,Usa esta opción para designar qué sitio de acampado usarán tus personajes.,2
@@ -23669,6 +23709,10 @@ de misiones:",1
 54782,VIDEO_OPTIONS_SFX_DENSITY_REDUCED_TOOLTIP,Reduce los hechizos no esenciales que se muestran.,3
 54783,VIDEO_OPTIONS_SFX_DENSITY_FULL_TOOLTIP,Siempre muestra todos los hechizos.,3
 54789,TRANSMOG_PURCHASE_OUTFIT_SLOT,Comprar ranura de atuendo,1
+54790,OUTFITTER_ARMOR_HEADER,Atributos de armadura,1
+54791,OUTFITTER_GEM_HEADER,Mejoras de gemas,1
+54792,OUTFITTER_FRAME_TITLE,El proveedor,1
+54793,OUTFITTER_EQUIP_ARMOR,Equipar armadura,1
 54794,BCSHORTDATENOYEAR,%2$02d de %1$s,1
 54795,HOUSING_DECOR_CUSTOMIZATION_DOOR_TYPE_LABEL,Tipo de puerta,1
 54797,HOUSING_DECOR_CUSTOMIZATION_WALLPAPER_LABEL_WALL,Material de la pared,1
@@ -23688,6 +23732,9 @@ de misiones:",1
 54827,HOUSING_DECOR_CUSTOMIZATION_LABEL_CEILING,Techo,1
 54828,HOUSING_DECOR_CUSTOMIZATION_LABEL_WALL,Pared,1
 54829,HOUSING_DECOR_CUSTOMIZATION_LABEL_FLOOR,Piso,1
+54832,WOW_LABS_PRESENCE_GM3,Relatos,3
+54833,WOW_LABS_PRESENCE_GM3_STATE_HUB,Tumbapluma,3
+54834,WOW_LABS_PRESENCE_GM3_STATE_RUN,Relatos del narrador,3
 54835,NOTIFY_ASSIST_ACTION_PLACED_VO,%1$s escuchó tu mensaje en %2$s.,1
 54836,NOTIFY_ASSIST_ACTION_PLAYER_SLAYER,%1$s vengó tu derrota ante %2$s en %3$s.,1
 54838,NOTIFY_ASSIST_ACTION_CAPTURED_BUFF,%1$s recibió tu %2$s en %3$s.,1
@@ -23731,6 +23778,8 @@ de misiones:",1
 54915,TEXT_SCALE_PREVIEW_TITLE,Ejemplo,3
 54916,TEXT_SCALE_PREVIEW_BODY,"Esta es una vista previa del tamaño del texto. Ajusta esta configuración para cambiar el tamaño del texto en la mayoría de los diálogos, algunos menús sociales y las opciones de texto a voz.",3
 54925,TRANSMOG_SITUATION_CATEGORY_LIST_SEPARATOR,", ",1
+54944,GENERIC_TRAIT_FRAME_WOWHACK_ALCHEMIST_TITLE,Arcanista,1
+54945,GENERIC_TRAIT_FRAME_WOWHACK_JEWELER_TITLE,Curiosidades,1
 54949,ACCESSIBILITY_INTERFACE_LABEL,Interfaz,3
 54950,ACCESSIBILITY_FONT_SIZE_LABEL,Tamaño de texto,3
 54951,OPTION_TOOLTIP_ACCESSIBILITY_FONT_SIZE,"Ajusta el tamaño de visualización del texto en la mayoría de los diálogos y en algunos menús sociales, como ¿Quién?, Ingreso rápido y Añadir amigo, además de las opciones de texto a voz.",3
@@ -23765,6 +23814,11 @@ de misiones:",1
 55018,HOUSING_CATALOG_FILTERS_INDOORS,Para interiores,1
 55019,HOUSING_CATALOG_FILTERS_OUTDOORS,Para exteriores,1
 55022,TRANSMOG_SHOW_EQUIPPED_GEAR,Quitar transfiguraciones actuales,1
+55024,WOWHACK_SPELLS_FRAME_TITLE,El escriba,1
+55025,WOWHACK_SPELLS_FRAME_CLASS_HEADER,Clases,1
+55026,WOWHACK_SPELLS_FRAME_ABILITIES_HEADER,Habilidades,1
+55027,WOWHACK_SPELLS_FRAME_ACTIVE_ABILITIES_HEADER,Habilidades activas,1
+55028,WOW_HACK_SPELLS_FRAME_ABILITY_HINT,Arrastra y suelta habilidades aquí para activarlas.,1
 55029,REMIX_EARLY_CHARACTER_CONVERSION_NOTICE,Tus personajes cronoaventureros han sido transportados a la línea de tiempo principal.|n|nSe han eliminado los objetos del evento Remix.,1
 55032,CONVERT_TIMERUNNER_EARLY_DIALOG_TEXT,"¿Quieres convertir este personaje cronoaventurero en un personaje estándar?|n|nEl personaje podrá acceder al juego principal, pero perderá el acceso al contenido de Remix. Para jugar con los cronoaventureros convertidos de nivel mayor a 70 se necesita The War Within.|n|n|cffff2020No puedes deshacer esta acción.|r",2
 55033,TIMERUNNING_CONVERSION_ENABLED_TOOLTIP,Convertir cronoaventurero en estándar,2
@@ -23823,9 +23877,17 @@ de misiones:",1
 55129,UNIT_NAMEPLATES_SHOW_OFFSCREEN_TOOLTIP,Controla si las placas de nombre de unidades que están fuera de la pantalla se visualizan.,1
 55130,TRANSMOG_SITUATIONS_NO_VALID_OPTIONS,No se seleccionó ninguna opción válida,1
 55132,SPELL_FAILED_CUSTOM_ERROR_2002,Solo se puede usar un poder de pergamino etéreo a la vez.,1
+55134,WOWHACK_ARMOR_EFFECT_HEADER_TITLE,Efectos de armadura,1
 55135,JOURNEYS_GREAT_VAULT_TOOLTIP,Completa desafíos de Travesías para obtener recompensas.,1
+55137,WOWHACK_STAT_LINE_HEALTH,Salud,1
+55138,WOWHACK_STAT_LINE_ENERGY,Energía,1
+55139,WOWHACK_STAT_LINE_MANA,Enfoque,1
+55140,WOWHACK_STAT_LINE_ABILITY_POWER,Poder,1
+55141,WOWHACK_STAT_LINE_SPELL_POWER,Unused Stat,1
 55142,ERR_HOUSING_LAYOUT_ROTATE_RESTRICTION_SINGLE_DOOR,No se puede rotar esta habitación,1
 55143,ERR_HOUSING_LAYOUT_RESTRICTION_SINGLE_DOOR,No puedes cambiar la puerta que se usa si la habitación cuenta solo con una.,1
+55144,WOWHACK_WEAPON_ABILITIES_HEADER_TITLE,Habilidades de armas,1
+55145,WOWHACK_SLOT_EFFECTS_HEADER_TITLE,Singularidad,1
 55146,KIOSK_HOUSING_RESET_IN_PROGRESS,"La casa se está restableciendo. Por favor, espera un momento.",1
 55147,KIOSK_HOUSING_RESET_FAILED,"El restablecimiento de la casa ha fracasado. Por favor, notifica a un asistente.",1
 55151,HOUSEFINDER_SEARCH_DEFAULT_TEXT,Busca amigos de Battle.net,1
@@ -23845,6 +23907,12 @@ de misiones:",1
 55174,ERR_HOUSE_MOVED,La casa en la que estabas se ha trasladado a una ubicación nueva.,1
 55176,JOURNEYS_RENOWN_LABEL,Reconocimiento,1
 55177,JOURNEYS_LEVEL_LABEL,Nivel %d/%d,1
+55183,BINDING_NAME_WOWHACKITEM1,Ranura de objeto 1,1
+55184,BINDING_NAME_WOWHACKITEM2,Ranura de objeto 2,1
+55185,BINDING_NAME_WOWHACKITEM3,Ranura de objeto 3,1
+55186,BINDING_NAME_WOWHACKITEM4,Ranura de objeto 4,1
+55192,WOWHACK_ACCOUNT_STORE_TITLE,Catálogo de recompensas,3
+55195,OUTFITTER_EQUIPPED_ARMOR,Equipado,1
 55197,ACCOUNT_STORE_INCOMPLETE_TRANSACTION,La transacción no se pudo completar.,3
 55198,SPELL_FAILED_CUSTOM_ERROR_2431,Esta montura no puede ingresar al Espacio Desatado.,1
 55199,TRANSMOG_SITUATIONS_APPLY,Aplicar cambios,1
@@ -23859,6 +23927,9 @@ de misiones:",1
 55209,COOLDOWN_VIEWER_SETTINGS_SHOW_OPTIONS,Opciones,1
 55210,BINDING_NAME_TOGGLECOOLDOWNVIEWERSETTINGS,Activar/Desactivar ajustes de habilidades,1
 55211,TRANSMOG_SITUATIONS_APPLY_DISABLED_TOOLTIP,Debes seleccionar una opción válida para aplicar los cambios.,1
+55212,OUTFITTER_UPGRADE_BUTTON_TEXT_FORMAT,Mejorar armadura %d/%d %s,1
+55213,OUTFITTER_UPGRADE_INDICATOR_TEXT_FORMAT,|A:plunderstorm-icon-upgrade:16:14:2|a|cnGREEN_FONT_COLOR:+%d|r,1
+55215,OUTFITTER_UPGRADE_TOOLTIP_SUBTEXT,Mejorar al próximo rango,1
 55218,HOUSING_DASHBOARD_ENDEAVOR,Retos,1
 55219,JOURNEYS_TOOLTIP_VIEW_JOURNEY,<Haz clic para ver la travesía>,1
 55220,HOUSING_DASHBOARD_TELEPORT_TO_PLOT,Teletransporte a lote,1
@@ -24006,6 +24077,10 @@ de misiones:",1
 55423,RECENT_ALLY_RAID_NAME_STRING_FORMAT,%s (%s),1
 55424,RECENT_ALLY_DELVE_NAME_STRING_FORMAT,%s (%s),1
 55425,RECENT_ALLY_MYTHIC_PLUS_DUNGEON_NAME_STRING_FORMAT,%s (%s),1
+55429,QUEUE_STATUS_WOWHACK_TITLE,Relatos del narrador,1
+55430,QUEUE_STATUS_WOWHACK_TELEPORT_OUT,Teletransporte a Tumbapluma,1
+55431,QUEUE_STATUS_WOWHACK_TELEPORT_IN,Regresar a la historia,1
+55432,QUEUE_STATUS_WOWHACK_LEAVE,Abandonar historia,1
 55433,UNIT_NAMEPLATES_TARGET_NAME_PREVIEW,Nombre de objetivo,1
 55434,UNIT_NAMEPLATES_SPELL_NAME_PREVIEW,Nombre de hechizo,1
 55435,JOURNEYS_MAX_LEVEL_LABEL,Reconocimiento máximo,1
@@ -24023,8 +24098,8 @@ de misiones:",1
 55476,HOUSING_EXTERIOR_CUSTOMIZATION_HOOKPOINT_EMPTY_TOOLTIP,Colocar elemento fijo,1
 55477,HOUSING_EXTERIOR_CUSTOMIZATION_HOOKPOINT_OCCUPIED_TOOLTIP,Cambiar elemento fijo,1
 55487,GAME_MENU_SHOW_REWARDS,Recompensas,1
-55488,CHARACTER_SELECT_SHOW_REWARDS,[PH] Rewards,2
-55489,CHARACTER_SELECT_INFO_BUTTON,[PH] Info,2
+55488,CHARACTER_SELECT_SHOW_REWARDS,Recompensas de Relatos,2
+55489,CHARACTER_SELECT_INFO_BUTTON,Información de Relatos,2
 55490,JOURNEYS_COMPANION_CONFIG_LABEL,Configurar,1
 55493,REPORTING_MAJOR_CATEGORY_INAPPROPRIATE_DECOR,Posición de decoración no adecuada,1
 55494,HOUSING_DASHBOARD_REWARD_INTERIOR_TOOLTIP,Aumenta tu presupuesto de decoraciones colocadas,1
@@ -24774,6 +24849,11 @@ de misiones:",1
 57070,CATALOG_SHOP_WOW_FLAVOR_TRR,Reino Titan Reforged,3
 57077,UNIT_NAMEPLATES_THREAT_DISPLAY_HEALTHBAR_COLOR,Color de barra de salud,1
 57078,UNIT_NAMEPLATES_THREAT_DISPLAY_HEALTHBAR_COLOR_TOOLTIP,La barra de salud de la placa de nombre cambiará de color para reflejar el estado actual de amenaza sobre una unidad.,1
+57079,WOWHACK_SPELLS_TREE_TITLE_CLASS1,Ocultista,1
+57080,WOWHACK_SPELLS_TREE_TITLE_CLASS2,Presagista,1
+57081,WOWHACK_SPELLS_TREE_TITLE_CLASS3,$gResucitado:Resucitada;,1
+57082,WOWHACK_SPELLS_TREE_TITLE_CLASS4,$gDestripador:Destripadora;,1
+57083,WOWHACK_SPELLS_TREE_TITLE_CLASS5,$gInquisidor:Inquisidora;,1
 57084,RAID_CHAT_BUBBLES_TEXT,Bocadillos de chat de banda e instancia,1
 57088,CAA_INTERRUPTIBLE_CAST_TEXT,Lanzamiento interrumpible,1
 57089,CAA_INTERRUPTED_CAST_TEXT,Objetivo interrumpido,1
@@ -25400,6 +25480,138 @@ de misiones:",1
 58259,SLASH_COOLDOWNMANAGER4,/administradordehabilidades,1
 58261,SLASH_CLICKCASTING2,/clickcasting,1
 58262,SLASH_CLICKCASTING4,/cc,1
+58265,FRAME_ACTION_EXIT,Salir,3
+58266,FRAME_ACTION_MENU,Menú,3
+58267,FRAME_ACTION_ROTATE_CHARACTER,Rotar personaje,3
+58268,FRAME_ACTION_BACK,Atrás,3
+58269,FRAME_ACTION_QUICK_SELECT,Selección rápida,3
+58270,FRAME_ACTION_CANCEL,Cancelar,3
+58271,FRAME_ACTION_CLOSE,Cerrar,3
+58272,FRAME_ACTION_INFO,Información,3
+58273,FRAME_ACTION_CHANGE_PAGE,Cambiar página,3
+58274,FRAME_ACTION_ZOOM,Acercar,3
+58275,FRAME_ACTION_ACCEPT,Aceptar,3
+58276,FRAME_ACTION_CONTINUE,Continuar,3
+58277,FRAME_ACTION_COMPLETE,Completar,3
+58278,FRAME_ACTION_RELOAD_UI,Recargar interfaz,3
+58279,FRAME_ACTION_PREVIOUS_ERROR,Error anterior,3
+58280,FRAME_ACTION_NEXT_ERROR,Siguiente error,3
+58281,FRAME_ACTION_CONFIRM,Confirmar,3
+58282,FRAME_ACTION_FILTER,Filtrar,3
+58283,FRAME_ACTION_SIGNAL,Señal,3
+58284,FRAME_LABEL_MAIN_MENU,Menú principal,3
+58285,FRAME_LABEL_CUSTOM_RADIAL,Radial personalizado,3
+58286,CONTEXT_ACTION_LABEL_MORE_ACTIONS,Más,3
+58287,CONTEXT_ACTION_LABEL_OPTIONS,Opciones,3
+58288,CONTEXT_ACTION_LABEL_RESET_FILTERS,Restablecer filtros,3
+58289,CONTEXT_ACTION_LABEL_OPEN,Abrir,3
+58290,CONTEXT_ACTION_LABEL_DETAILS,Detalles,3
+58291,CONTEXT_ACTION_LABEL_MOVE,Mover,3
+58292,CONTEXT_ACTION_LABEL_DELETE,Eliminar,3
+58293,CONTEXT_ACTION_LABEL_EXPAND,Expandir,3
+58294,ACTION_LABEL_SELECT,Seleccionar,3
+58295,ACTION_LABEL_ROTATE,Rotar,3
+58296,ACTION_LABEL_MORE_INFO,Ver más,3
+58297,ACTION_LABEL_LESS_INFO,Ver menos,3
+58298,ACTION_LABEL_RESET_VIEW,Restablecer vista,3
+58299,ACTION_LABEL_ZOOM_SLASH_ROTATE,Acercar/rotar,3
+58300,ACTION_LABEL_RANDOMIZE_NAME,Nombre aleatorio,3
+58301,ACTION_LABEL_RANDOMIZE_APPEARANCE,Apariencia aleatoria,3
+58302,ACTION_LABEL_TOGGLE_UI,Mostrar/ocultar interfaz,3
+58303,ACTION_LABEL_CYCLE_ERRORS,Cambiar errores,3
+58304,ACTION_LABEL_ADJUST_COLOR,Ajustar color,3
+58305,ACTION_LABEL_ADJUST_BRIGHTNESS,Ajustar brillo,3
+58306,ENABLE_GAMEPAD_UI,Activar interfaz de control,3
+58307,OPTION_TOOLTIP_ENABLE_GAMEPAD_UI,Cuando está seleccionado se activa la interfaz de control,3
+58308,CONFIRM_CHAR_DELETE_INSTRUCTIONS_GAMEPAD,Presiona la secuencia de botones para confirmar.,3
+58310,FRAME_ACTION_TOGGLE_ITEM_COMPARE,Mostrar/ocultar comparación de objetos,1
+58311,FRAME_ACTION_HIDE_QUESTS,Ocultar misiones,1
+58312,FRAME_ACTION_SHOW_QUESTS,Mostrar misiones,1
+58313,FRAME_ACTION_OPEN_FULLMAP,Mapa en pantalla completa,1
+58314,FRAME_ACTION_OPEN_MAP_AND_QUESTS,Mapa y registro de misiones,1
+58315,FRAME_ACTION_MAP_MARKER,Marcador,1
+58316,FRAME_ACTION_MAP_LEVEL_CONTINENT,Continente,1
+58317,FRAME_ACTION_LOOT,Despojar,1
+58318,FRAME_ACTION_GIVE,Dar,1
+58319,CHARACTER_FRAME_FOCUS_ATTRIBUTES,Atributos,1
+58320,CONTEXT_ACTION_LABEL_BIND_TO_GAMEPAD_ACTION_BAR,Vincular,1
+58321,CONTEXT_ACTION_LABEL_SELL,Vender,1
+58322,CONTEXT_ACTION_LABEL_USE,Usar,1
+58323,CONTEXT_ACTION_LABEL_DESTROY_ITEM,Destruir,1
+58324,CONTEXT_ACTION_LABEL_EQUIP,Equipar,1
+58325,CONTEXT_ACTION_LABEL_READ,Leer,1
+58326,CONTEXT_ACTION_LABEL_SPLIT_ITEM_STACK,Dividir,1
+58327,CONTEXT_ACTION_LABEL_UNEQUIP_BAG,Desequipar,1
+58328,CONTEXT_ACTION_LABEL_CLOSE_BAG,Cerrar bolsa,1
+58329,CONTEXT_ACTION_LABEL_MOVE_RAID_UNIT,Mover,1
+58330,CONTEXT_ACTION_LABEL_MANAGE_BAG,Gestionar bolsa,1
+58331,CONTEXT_ACTION_LABEL_BUY,Comprar,1
+58332,CONTEXT_ACTION_LABEL_MULTI_BUY,Compra múltiple,1
+58333,CONTEXT_ACTION_LABEL_INSPECT,Inspeccionar,1
+58334,CONTEXT_ACTION_LABEL_PLACE_RAID_UNIT,Colocar,1
+58335,CONTEXT_ACTION_LABEL_CANCEL_MOVE_RAID_UNIT,Cancelar,1
+58336,CONTEXT_ACTION_LABEL_CAST,Lanzar,1
+58337,CONTEXT_ACTION_LABEL_AUTO_CAST,Mostrar/ocultar lanzamiento automático,1
+58338,CONTEXT_ACTION_LABEL_TRACK,Rastrear,1
+58339,CONTEXT_ACTION_LABEL_FOCUS,Enfoque,1
+58340,CONTEXT_ACTION_LABEL_BUFFS,Beneficios,1
+58341,CONTEXT_ACTION_LABEL_CANCEL_BUFF,Cancelar beneficio,1
+58342,CONTEXT_ACTION_LABEL_REPAIR,Reparar,1
+58343,CONTEXT_ACTION_LABEL_CHARACTER_VIEWER,Vista de personajes,1
+58344,CONTEXT_ACTION_LABEL_CHOOSE_REWARD,Elegir recompensa,1
+58345,ACTION_LABEL_CHANGE_NAME_AND_ICON_FOR_SET,Cambiar nombre/ícono,1
+58346,ACTION_LABEL_EQUIP_SET,Equipar conjunto,1
+58347,ACTION_LABEL_SAVE_SET,Guardar conjunto,1
+58348,ACTION_LABEL_BIND_SET,Vincular conjunto,1
+58349,ACTION_LABEL_DELETE_SET,Eliminar conjunto,1
+58350,ACTION_LABEL_CHAT_CHANNELS,Canales de chat,1
+58351,ACTION_LABEL_TAB_SETTINGS,Configuración de pestaña,1
+58352,ACTION_LABEL_SEND,Enviar,1
+58353,RADIAL_LABEL_BAGS,Bolsas,1
+58354,RADIAL_LABEL_HUD_MODE,Modo HUD,1
+58355,RADIAL_LABEL_CHARACTER,Personaje,1
+58356,RADIAL_LABEL_TALENTS,Talentos,1
+58357,RADIAL_LABEL_QUEST_MAPS,Misión y mapas,1
+58358,RADIAL_LABEL_GAME_MENU,Menú de juego,1
+58359,RADIAL_LABEL_SPELLBOOK,Libro de hechizos,1
+58360,RADIAL_LABEL_EDIT_CROSSBARS,Editar barra de cruz,1
+58361,RADIAL_LABEL_MACROS,Macros,1
+58362,RADIAL_LABEL_SOCIAL,Social,1
+58363,RADIAL_LABEL_COMMUNITIES,Comunidades,1
+58364,RADIAL_LABEL_EDIT_RADIALS,Editar radiales,1
+58365,RADIAL_LABEL_FULL_MAP,Mapa completo,1
+58366,RADIAL_LABEL_SHOP,Tienda,1
+58367,RADIAL_LABEL_CLOCK,Reloj,1
+58368,RADIAL_LABEL_PROFESSIONS,Profesiones,1
+58369,RADIAL_LABEL_LOOT_ROLLS,Lanzamiento de dados,1
+58370,RADIAL_LABEL_INSPECT,Inspeccionar,1
+58371,RADIAL_LABEL_INVITE_UNINVITE,Invitar/cancelar invitación,1
+58372,RADIAL_LABEL_TRADE,Comerciar,1
+58373,RADIAL_LABEL_FOLLOW,Seguir,1
+58374,RADIAL_LABEL_LEAVE_PARTY,Abandonar grupo,1
+58375,RADIAL_LABEL_READY_CHECK,Todo listo,1
+58376,RADIAL_LABEL_DANCE,Bailar,1
+58377,RADIAL_LABEL_POINT,Señalar,1
+58378,RADIAL_LABEL_WAVE,Saludar,1
+58379,RADIAL_LABEL_KNEEL,Arrodillar,1
+58380,RADIAL_LABEL_TRAIN,Aprender,1
+58381,RADIAL_LABEL_CHICKEN,Gallina,1
+58382,RADIAL_LABEL_ANGRY,Enfadado,1
+58383,RADIAL_LABEL_CHEER,Animar,1
+58384,RADIAL_LABEL_TARGET_MENU,Menú de objetivo,1
+58385,RADIAL_LABEL_TARGET_REPORT,Denunciar objetivo,1
+58386,RADIAL_LABEL_NO_TARGET,No hay objetivo,1
+58387,RADIAL_LABEL_NO_PLAYER_TARGET,No hay jugador objetivo,1
+58388,RADIAL_LABEL_NO_PARTY,Sin grupo,1
+58389,RADIAL_LABEL_TALENTS_LOCKED,Talentos bloqueados,1
+58390,RADIAL_LABEL_NO_PERMISSIONS,No tienes permisos de grupo,1
+58391,RADIAL_LABEL_TARGET_ACTIONS,Acciones de objetivo,1
+58392,RADIAL_LABEL_TARGET_EMOTES,Emociones,1
+58393,RADIAL_LABEL_GENERAL_CHAT,Chat general,1
+58394,RADIAL_LABEL_TARGET_CHAT,Chat de objetivo,1
+58395,DELETE_GOOD_ITEM_GAMEPAD,¿Quieres destruir %s?\n\nPulsa la secuencia de botones para confirmar.,1
+58396,DELETE_GOOD_QUEST_ITEM_GAMEPAD,¿Quieres destruir %s?\n|cffff2020Destruir este objeto también hará que abandones cualquier misión relacionada.|r\n\nPulsa la secuencia de botones para confirmar.,1
+58397,GROUP_TARGETING_CLOSE,Cerrar,1
 58398,TRANSMOG_SETS_NONE,No tienes apariencias de conjunto.,1
 58399,TRANSMOG_CUSTOM_SETS_NONE,No tienes conjuntos personalizados.,1
 58401,SPELL_FAILED_CUSTOM_ERROR_2525,No tienes estadísticas secundarias.,1
@@ -25421,6 +25633,164 @@ de misiones:",1
 58420,OPTION_TOOLTIP_DECOR_LIGHT_RADIUS_INDICATOR_ENABLED,Permite que los indicadores de radio de luz aparezcan mientras estás decorando.,1
 58423,HOUSING_SETTINGS_LABEL,Viviendas,1
 58424,SPELL_FAILED_CUSTOM_ERROR_2526,Debes estar cerca de un templo loa importante en Zul'Aman para tocar este tambor.,1
+58425,OPTIONS_LABEL,Opciones del control (en partida),3
+58426,SKIP,Mantén presionado para omitir,3
+58427,TARGETING_HEADER,Fijación de objetivo,1
+58428,PHRASES_DUNGEON,Calabozo,1
+58429,PHRASES_TARGET,Objetivo,1
+58430,PHRASES_PRIMARY,Principal,1
+58431,PHRASES_SECONDARY,Secundario,1
+58432,PHRASES_DUNGEON_EVERY_ONE_READY,¿Todo el mundo preparado?,1
+58433,PHRASES_DUNGEON_READY,Todo listo,1
+58434,PHRASES_DUNGEON_NOT_READY,"Esperen, no ataquen",1
+58435,PHRASES_DUNGEON_THIS_WAY,Por aquí,1
+58436,PHRASES_DUNGEON_WIPE,¡Corran o moriremos!,1
+58437,PHRASES_DUNGEON_ON_MY_WAY,¡Estoy de camino!,1
+58438,PHRASES_DUNGEON_INCOMING,¡Aquí viene!,1
+58439,PHRASES_DUNGEON_NEED_BUFF,Necesito beneficios,1
+58440,PHRASES_DUNGEON_HELP,¡Necesito ayuda!,1
+58441,PHRASES_DUNGEON_OOM,Sin maná,1
+58442,PHRASES_DUNGEON_BRB,Ya vuelvo,1
+58443,PHRASES_TARGET_ATTACK,Ataca a %s,1
+58444,PHRASES_TARGET_INTERRUPT,Interrumpe a %s,1
+58445,PHRASES_TARGET_CROWD_CONTROL,Aplica control de masas a %s,1
+58446,PHRASES_TARGET_ATTACK_LAST,Ataca a %s al último,1
+58447,PHRASES_TARGET_GET_AGGRO,Genera amenaza sobre %s,1
+58448,PHRASES_TARGET_HEAL,Sana a %s,1
+58449,PHRASES_TARGET_CLEANSE,Purifica a %s,1
+58450,PHRASES_TARGET_RESURRECT,Revive a %s,1
+58451,PHRASES_GENERAL_NEED_BUFF,Necesito beneficio,1
+58452,PHRASES_GENERAL_WAIT,¡Espera!,1
+58453,PHRASES_GENERAL_SUMMON,Necesito una invocación,1
+58454,PHRASES_GENERAL_OK,OK,1
+58455,PHRASES_GENERAL_LOOK_HERE,Mira por aquí,1
+58456,PHRASES_GENERAL_LOOK_OUT,¡Cuidado!,1
+58457,PHRASES_GENERAL_REGROUP,Reagrúpense aquí,1
+58458,PHRASES_GENERAL_NEED_GROUP,¡Busco grupo!,1
+58459,PHRASES_GENERAL_HURT,¡Necesito sanación!,1
+58460,PHRASES_GENERAL_NO,No,1
+58461,PHRASES_GENERAL_YES,Sí,1
+58462,PHRASES_GENERAL_THANKS,¡Gracias!,1
+58463,PHRASES_GENERAL_NICE,¡Buen trabajo!,1
+58464,EDIT_SLOT,|cFF7F7F7FRanura%i|r,1
+58465,ASSIGN_TEXT,Asignar texto,1
+58466,DELETE_TEXT,Eliminar texto,1
+58467,CUSTOM_TAG,[Texto personalizado],1
+58468,EDIT_RADIAL_ENTRY,Entrada,1
+58469,CLEAR_SLOT,Vaciar ranura,1
+58470,ERROR_NO_INTERACT_TARGET,¡No hay nada con lo que interactuar!,1
+58471,ERROR_NO_FRAME_TO_FOCUS,¡No hay una casilla de interfaz para enfocarse!,1
+58472,TAB_LABEL_MAIN,Principal,1
+58473,TAB_LABEL_EMOTE,Emoción,1
+58474,TAB_LABEL_CHAT,Chat,1
+58475,TAB_LABEL_TARGET,Objetivo,1
+58476,TAB_LABEL_PARTY,Grupo,1
+58477,TAB_LABEL_RAID,Banda,1
+58478,PAGE_LABEL_MAIN,Menú principal,1
+58479,PAGE_LABEL_MAIN_EXTRAS,Extras del menú principal,1
+58480,PAGE_LABEL_EMOTES,Emociones,1
+58481,PAGE_LABEL_CHAT_DUNGEON,Chat: Calabozo,1
+58482,PAGE_LABEL_CHAT_TARGET,Chat: Objetivo,1
+58483,PAGE_LABEL_CHAT_PRIMARY,Chat: Principal,1
+58484,PAGE_LABEL_CHAT_SECONDARY,Chat: Secundario,1
+58485,PAGE_LABEL_TARGET_SOCIAL,Objetivo: Social,1
+58486,PAGE_LABEL_TARGET_PARTY,Objetivo: Grupo,1
+58487,PAGE_LABEL_TARGET_MARKERS,Objetivo: Marcadores,1
+58488,PAGE_LABEL_PARTY_OPTIONS,Grupo: Opciones,1
+58489,PAGE_LABEL_RAID_OPTIONS,Banda: Opciones,1
+58490,PROMPT_SHORTCUTS,(Mantener) Atajos,1
+58491,PROMPT_TARGETING,"(Pulsar) Fijar enemigo, (Mantener) Fijación de objetivo",1
+58492,PROMPT_PING,"Marcar, (Mantener) Menú de marcar",1
+58493,PROMPT_AUTO_RUN,Correr automáticamente,1
+58494,PROMPT_SHORTCUT_ACTIONS,Acciones de atajo,1
+58495,PROMPT_TARGETING_ACTIONS,Acciones de fijación de objetivo,1
+58496,PROMPT_INSPECT_HUD,Inspeccionar HUD,1
+58497,PROMPT_PARTY_TARGETING_ACTIONS,Fijación de objetivo en grupo,1
+58498,PROMPT_TARGET_ENEMY,Fijar enemigo,1
+58499,PROMPT_NEXT_ACTION_PAGE,Página de acción siguiente,1
+58500,PROMPT_PREVIOUS_ACTION_PAGE,Página de acción anterior,1
+58501,PROMPT_CLEAR_TARGET_MARKER,Despejar marcador de objetivo,1
+58502,PROMPT_CLEAR_ALL_MARKERS,Despejar todos los marcadores,1
+58503,PROMPT_APPLY_TARGET_MARKER,Marcar objetivo,1
+58504,PROMPT_SAY_IM_READY,"Decir: ""¡Todo listo!""",1
+58505,PROMPT_OPEN_QUESTS,Abrir misiones,1
+58506,PROMPT_OPEN_BAGS,Abrir bolsas,1
+58507,PROMPT_VIEW_QUEST_TRACKER,Ver rastreador de misiones,1
+58508,PROMPT_VIEW_BUFFS,Ver beneficios,1
+58509,PROMPT_VIEW_CHAT,Ver chat,1
+58510,PROMPT_INTERACT_TARGET,Interacciones de objetivo,1
+58511,PROMPT_SIT_DESCEND,Sentarse/descender,1
+58512,PROMPT_FLIP_CAMERA,(Mantener) Voltear cámara,1
+58513,PROMPT_CENTER_CAMERA,Centrar cámara,1
+58514,PROMPT_ZOOM_OUT_CAMERA,Alejar cámara,1
+58515,PROMPT_ZOOM_IN_CAMERA,Acercar cámara,1
+58516,PROMPT_TARGET_PREVIOUS_ENEMY,Objetivo enemigo anterior,1
+58517,PROMPT_TARGET_NEXT_ENEMY,Objetivo enemigo siguiente,1
+58518,PROMPT_TARGET_PREVIOUS_FRIEND,Objetivo aliado anterior,1
+58519,PROMPT_TARGET_NEXT_FRIEND,Objetivo aliado siguiente,1
+58520,PROMPT_TARGET_SELF,Seleccionar a uno mismo,1
+58521,PROMPT_GROUP_TARGETING,Fijación de objetivo de banda/grupo,1
+58522,PROMPT_CLEAR_TARGET,Despejar objetivo,1
+58523,PROMPT_TARGET_FOCUS,Enfoque de objetivo,1
+58524,PROMPT_TARGET_OF_TARGET,Objetivo de objetivo,1
+58525,PROMPT_TARGET_PREVIOUS,Objetivo anterior,1
+58526,PROMPT_NAVIGATE_PARTY_FRAMES,Navegar casillas de grupo,1
+58527,PROMPT_EXIT_PARTY_TARGETING,Salir de fijación de objetivo de grupo,1
+58528,PROMPT_FOCUS_UI,Interfaz de enfoque/desenfoque,1
+58529,PROMPT_SET_FOCUS,Fijar enfoque,1
+58530,PROMPT_CLEAR_FOCUS,Despejar enfoque,1
+58531,PROMPT_RETICLE_TARGETING_MODE,Fijación de objetivo con retícula,1
+58532,PROMPT_ANALOG_TARGETING_MODE,Fijación de objetivo analógica,1
+58533,PROMPT_SWAP_RETICLE_TARGETING,Cambiar: Fijación de objetivo con retícula,1
+58534,PROMPT_SWAP_ANALOG_TARGETING,Cambiar: Fijación de objetivo analógica,1
+58535,PROMPT_FILTER_HOSTILE,Filtro: Hostil,1
+58536,PROMPT_FILTER_FRIENDLY,Filtro: Aliado,1
+58537,PROMPT_FILTER_ALL,Filtro: Todos,1
+58538,PROMPT_NEXT_FRAME,Casilla siguiente,1
+58539,PROMPT_PREVIOUS_FRAME,Casilla anterior,1
+58540,PROMPT_TOGGLE_TOOLTIPS,Mostrar/ocultar descripciones emergentes,1
+58541,PROMPT_EXIT,Salir,1
+58542,TARGET_FILTER_ALL,Filtro de objetivos: Todos,1
+58543,TARGET_FILTER_FRIENDLY,Filtro de objetivos: Solo aliados,1
+58544,TARGET_FILTER_ENEMY,Filtro de objetivos: Solo enemigos,1
+58545,TARGET_MODE_RETICLE,Modo de objetivo: Retícula en HUD,1
+58546,TARGET_MODE_ANALOG,Modo de objetivo: Joystick analógico,1
+58547,GAMEPAD_ACTION_BAR_TOP_DISPLAY_NAME,Barra superior del control,1
+58548,GAMEPAD_ACTION_BAR_LEFT_DISPLAY_NAME,Barra izquierda del control,1
+58549,GAMEPAD_ACTION_BAR_RIGHT_DISPLAY_NAME,Barra derecha del control,1
+58550,GAMEPAD_ACTION_BAR_BOTTOM_DISPLAY_NAME,Barra inferior del control,1
+58551,GAMEPAD_ACTION_BAR_POSSESS_DISPLAY_NAME,Barra de posesión del control,1
+58552,GAMEPAD_ACTION_BAR_STANCE_DISPLAY_NAME,Barra de posturas del control,1
+58553,GAMEPAD_EDIT_FRAME_ATTEMPTED_MOVE_EMPTY_SLOT,La entrada seleccionada no tenía una acción de movimiento.,1
+58554,GAMEPAD_EDIT_FRAME_ABORT_BIND_PET_NOT_ACTIVE,La acción de vinculación se canceló porque la mascota ya no está activa.,1
+58555,GAMEPAD_EDIT_FRAME_ABORT_MOVE_PET_NOT_ACTIVE,La acción de movimiento se canceló porque la mascota ya no está activa.,1
+58556,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_TITLE,Vinculación,1
+58557,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_BIND_INSTRUCTION,Presiona cualquier comando de la barra de cruz para vincularlo,1
+58558,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_CLOSE_WARNING,vinculará la habilidad y esta ventana no se cerrará.,1
+58559,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_EDIT_CROSSBARS_PROMPT,Editar barras de cruz,1
+58560,GAMEPAD_EDIT_FRAME_BIND_INFO_FRAME_CLOSE_PROMPT,Cerrar,1
+58561,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_TITLE,Editar barras de cruz,1
+58562,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_PICKUP_INSTRUCTION,Presiona un comando de la barra de cruz para seleccionar una acción y moverla.,1
+58563,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_PLACE_INSTRUCTION,Selecciona una nueva entrada para,1
+58564,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLOSE_WARNING_PICKUP,seleccionará la habilidad y esta ventana no se cerrará.,1
+58565,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLOSE_WARNING_PLACE,vinculará la habilidad y esta ventana no se cerrará.,1
+58566,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_UNDO_PROMPT,Deshacer,1
+58567,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLEAR_ACTION_PROMPT,Borrar acción,1
+58568,GAMEPAD_EDIT_FRAME_EDIT_CROSSBARS_INFO_FRAME_CLOSE_PROMPT,Cerrar,1
+58569,GAMEPAD_BIND_FAILURE_INVALID_STANDARD_SLOT,Se intentó asignar una entrada de control estándar no válida.,1
+58570,GAMEPAD_BIND_FAILURE_HARCODED_INTERACT_JUMP,Los controles de Interactuar y Saltar no se pueden reemplazar con otras acciones.,1
+58571,GAMEPAD_BIND_FAILURE_NO_ACTION_ON_CURSOR,No se pudo registrar una acción para vincular con la entrada del control.,1
+58572,GAMEPAD_BIND_FAILURE_GENERIC_FAIL,No se pudo vincular una acción a la entrada del control.,1
+58573,GAMEPAD_BIND_FAILURE_NO_ACTIVE_PET,La acción no se puede asignar porque no hay una mascota activa.,1
+58574,GAMEPAD_BIND_FAILURE_INVALID_POSSESS_SLOT,Se intentó vincular una entrada de barra de posesión del control no válida.,1
+58575,GAMEPAD_BIND_FAILURE_NON_PET_ACTION,Solo se pueden asignar acciones de mascota a esta entrada.,1
+58576,GAMEPAD_BIND_FAILURE_FAILED_REBIND_OLD_ACTION,No se pudo revincular una acción anterior a la entrada seleccionada.,1
+58577,GAMEPAD_MOVE_ACTION_FAILURE_INTERACT_JUMP,Las acciones de Interactuar y Saltar del control no se pueden mover.,1
+58578,GAMEPAD_MOVE_ACTION_FAILURE_NO_PICK_UP,La acción vinculada a la entrada seleccionada del control no se pudo mover.,1
+58579,GAMEPAD_MOVE_ACTION_FAILURE_UNKNOWN_PET_ACTION,La acción vinculada a la entrada seleccionada del control no se pudo mover porque la mascota activa no conoce la acción.,1
+58580,GAMEPAD_MOVE_ACTION_FAILURE_PLACEMENT_NO_LONGER_AVAILABLE,La acción ya no se puede asignar a una entrada del control.,1
+58581,GAMEPAD_POSSESS_BAR_MODIFICATION_NOT_POSSIBLE,No es posible modificar las acciones de esta mascota.,1
+58582,GAMEPAD_CLEAR_ACTION_FAILURE_INTERACT_JUMP,Las acciones de Interactuar y Saltar no se pueden borrar de la barra de acciones del control.,1
 58583,QUEST_HEADER_MISSING_UNSORTED,Sin clasificar,1
 58584,HOUSING_CORNERSTONE_GAMETIME_PERMISSION,Debes tener tiempo de juego activo para hacer esta compra.,1
 58585,TRADE_WARNING_CHANGED_OFFER,%s ha cambiado su oferta. Asegúrate de recibir los objetos y el oro correctos.,1
@@ -25434,8 +25804,68 @@ de misiones:",1
 58597,CENSORED_LFG_CREATE_GROUP_EDIT,Editar,1
 58598,CENSORED_LFG_EDIT_GROUP,Puede que los detalles sigan teniendo contenido inapropiado.\n\n|cffffd200El título o la descripción actualizados se consideran potencialmente inapropiados. ¿Quieres editar la información?|h,1
 58599,CENSORED_LFG_GROUP_HEADER_WARNNG,El título o la descripción se consideran inapropiados,1
+58600,GAMEPAD_LABEL,Control,3
+58601,INVERT_GAMEPAD_PITCH,Invertir orientación de control,1
+58602,OPTION_TOOLTIP_INVERT_GAMEPAD_PITCH,Invierte la manera en la que el joystick derecho del control orienta la cámara de forma vertical.,1
+58603,INVERT_GAMEPAD_YAW,Invertir rotación de control,1
+58604,OPTION_TOOLTIP_INVERT_GAMEPAD_YAW,Invierte la manera en la que el joystick derecho del control rota la cámara de forma horizontal.,1
+58605,GAMEPAD_SHOW_LEGEND,Mostrar leyenda de entrada,1
+58606,OPTION_TOOLTIP_GAMEPAD_SHOW_LEGEND,Mostrar siempre la lista de acciones del control en pantalla,1
+58607,GAMEPAD_SHOW_EMPTY_ACTIONBARS,Mostrar barras de acción vacías,1
+58608,OPTION_TOOLTIP_GAMEPAD_SHOW_EMPTY_ACTIONBARS,Mostrar todas las barras de acción del control aunque no tengan habilidades vinculadas,1
+58609,GAMEPAD_MODIFIER_LABEL,Modificador de HUD,1
+58610,GAMEPAD_MODIFIER_TOGGLE,Pulsar para mostrar/ocultar,1
+58611,OPTIONS_TOOLTIP_GAMEPAD_MODIFIER_TOGGLE,Muestra u oculta el modificador de HUD al pulsar el botón en lugar de mantenerlo pulsado y soltarlo.,1
+58612,TARGETING_MODE,Modo de fijación de objetivo,1
+58613,TARGETING_MODE_DESCRIPTION,"Apuntado con retícula: Mientras el modificador de fijación de objetivo está activo, mueve la retícula del HUD que está en el centro de la pantalla sobre una unidad para fijarla como objetivo.\n\nApuntado con joystick analógico: Mientras el modificador de fijación de objetivo está activo, inclina el joystick derecho hacia una unidad para marcarla como objetivo.",1
+58614,TARGETING_MODE_RETICLE,Apuntado con retícula,1
+58615,TARGETING_MODE_ANALOG,Apuntado con joystick analógico,1
+58616,FOCUS_MODIFICATIONS_HEADER,Estilo de enfoque de casilla,1
+58617,COLOR_GOLD,Dorada,1
+58618,COLOR_BLACK,Negra,1
+58619,COLOR_BLUE,Azul,1
+58620,FOCUS_GLOW_COLOR,Color de brillo de enfoque,1
+58621,OPTION_TOOLTIP_FOCUS_GLOW_COLOR,Cambia el color del brillo alrededor de las casillas enfocadas.,1
+58622,FOCUS_OPACITY,Opacidad de enfoque,1
+58623,OPTION_TOOLTIP_FOCUS_OPACITY,Cambia la opacidad del brillo. Ajusta el valor a 0 para hacer que el brillo desaparezca.,1
+58624,FOCUS_PROMPT_LEGEND_OPACITY,Opacidad del fondo de barra inferior,1
+58625,OPTIONS_TOOLTIP_FOCUS_PROMPT_LEGEND_OPACITY,Cambia la opacidad de todas las texturas del fondo de la barra inferior de las leyendas de controles.,1
+58626,RAID_TARGETING_OPTIONS,Opciones de fijación de banda,1
+58627,RAID_TARGETING_OPTIONS_HOVER_MODE,Modo sobrevolar,1
+58628,OPTIONS_TOOLTIP_RAID_TARGETING_OPTIONS_HOVER_MODE,"Al fijar objetivos en una banda, los hechizos fijarán al jugador indicado sin cambiar al objetivo actual del jugador.",1
+58629,RAID_TARGETING_OPTIONS_RIGHT_STICK,Usar joystick derecho,1
+58630,OPTIONS_TOOLTIP_RAID_TARGETING_OPTIONS_RIGHT_STICK,"Al fijar objetivos en una banda, se usará el joystick derecho para mover el cursor en lugar de la cruceta direccional.",1
+58631,GAMEPAD_POSSESS_BAR_OVERRIDE,Anulación de barra de posesión,1
+58632,OPTIONS_TOOLTIP_GAMEPAD_POSSESS_BAR_OVERRIDE,"Cuando se muestra la barra de acción de posesión, esta reemplazará a la barra de acción seleccionada temporalmente.",1
+58633,GAMEPAD_STANCE_BAR_OVERRIDE,Anulación de barra de posturas,1
+58634,OPTIONS_TOOLTIP_GAMEPAD_STANCE_BAR_OVERRIDE,"Cuando se muestra la barra de acción de posturas, esta reemplazará a la barra de acción seleccionada temporalmente.",1
+58635,GAMEPAD_POSSESS_BAR_SPECIAL_PAGE,Página especial,1
+58636,GAMEPAD_STANCE_BAR_NONE,Ninguna,1
+58637,GAMEPAD_BAR_PAGE1_LEFT,Página 1 de barra izquierda,1
+58638,GAMEPAD_BAR_PAGE1_RIGHT,Página 1 de barra derecha,1
+58639,GAMEPAD_BAR_PAGE1_BOTTOM,Página 1 de barra inferior,1
+58640,GAMEPAD_BAR_PAGE2_TOP,Página 2 de barra superior,1
+58641,GAMEPAD_BAR_PAGE2_LEFT,Página 2 de barra izquierda,1
+58642,GAMEPAD_BAR_PAGE2_RIGHT,Página 2 de barra derecha,1
+58643,GAMEPAD_BAR_PAGE2_BOTTOM,Página 2 de barra inferior,1
+58644,GAMEPAD_BAR_PAGE3_TOP,Página 3 de barra superior,1
+58645,GAMEPAD_BAR_PAGE3_LEFT,Página 3 de barra izquierda,1
+58646,GAMEPAD_BAR_PAGE3_RIGHT,Página 3 de barra derecha,1
+58647,GAMEPAD_BAR_PAGE3_BOTTOM,Página 3 de barra inferior,1
+58648,GAMEPAD_ACTION_BAR_INPUT_PROMPT_TOGGLE,Mostrar indicaciones de entradas,1
+58649,OPTIONS_TOOLTIP_GAMEPAD_ACTION_BAR_INPUT_PROMPT_TOGGLE,Muestra las indicaciones de entradas en los botones de la barra de acción activa del control.,1
+58650,MAP_USE_SOFT_CURSOR_LABEL,Usar cursor libre,1
+58651,MAP_USE_SOFT_CURSOR_TOOLTIP,Si el mapa usa un cursor que se mueve libremente o si se desplaza alrededor de un punto fijo,1
+58652,LAYOUT_STYLE_GAMEPAD,Control,1
 58653,HUD_EDIT_MODE_RAID_WARNING_LABEL,Advertencias de banda,1
-58668,HUD_EDIT_MODE_SETTING_STATUS_TACKING_BAR_SIZE,Tamaño,1
+58663,LIGHTING_MODE,Iluminación secundaria,3
+58664,OPTION_TOOLTIP_LIGHTING_MODE,Controla el nivel de detalle de los efectos de iluminación secundarios,3
+58668,HUD_EDIT_MODE_SETTING_STATUS_TACKING_BAR_SIZE,Ancho,1
+58672,VIDEO_OPTIONS_ADVANCEDLIGHT_DISABLED,Los efectos de iluminación secundarios están desactivados.,3
+58673,VIDEO_OPTIONS_ADVANCEDLIGHT_LOW,Los efectos de iluminación secundarios se procesan con una resolución de cuadrícula más baja. No se usan las luces del mundo.,3
+58674,VIDEO_OPTIONS_ADVANCEDLIGHT_MEDIUM,Los efectos de iluminación secundarios se procesan con una resolución de cuadrícula moderada. Las luces de mundo proyectan una iluminación secundaria.,3
+58676,VIDEO_OPTIONS_ADVANCEDLIGHT_HIGH,Los efectos de iluminación secundarios se procesan con una resolución de cuadrícula moderada. Las luces de mundo proyectan una iluminación secundaria. Se usan más muestras de luz.,3
+58678,VIDEO_OPTIONS_ADVANCEDLIGHT_ULTRA,Los efectos de iluminación secundarios se procesan con una resolución de cuadrícula moderada. Las luces de mundo proyectan una iluminación secundaria. Se usa el máximo de muestras de luz.,3
 58679,CENSORED_LFG_CREATE_GROUP_DECLINE_EDIT,No,1
 58688,CENSORED_LFG_EDIT_UNCHANGED,El título o la descripción potencialmente inapropiados no se han cambiado.,1
 58689,ENDEAVOR_XP_TOOLTIP_TITLE,PE de casa disponibles,1
@@ -25610,6 +26040,8 @@ de misiones:",1
 58940,SPELL_FAILED_CUSTOM_ERROR_2610,Esta mecha sigue ligada al alma de quien la encontró. Prueba de nuevo en un momento.,1
 58941,WORLD_TIER_HEROIC,Heroica,1
 58942,WORLD_TIER_MYTHIC,Mítica,1
+58943,SPELL_FAILED_CUSTOM_ERROR_2611,No hay enemigos en el radio de alcance.,1
+58944,ERR_ACTION_BUTTON_SPELL_NOT_ALLOWED,Esta habilidad no se puede colocar aquí.,1
 58957,PING_TARGET_OPTION,Marcar objetivo,1
 58959,PING_TARGET_OPTION_ENVIRONMENT,Entorno,1
 58960,OPTION_TOOLTIP_PING_TARGET_ENVIRONMENT,Las marcas solo tocarán objetos del entorno o ubicaciones del mundo e ignorarán a todas las unidades.,1
@@ -25661,6 +26093,9 @@ de misiones:",1
 59084,HOUSING_DECOR_CUSTOMIZATION_PET_ASSIGN,Asignar mascota,1
 59085,HOUSING_DECOR_CUSTOMIZATION_PET_BEHAVIOR,Comportamiento,1
 59089,CHAT_PING_GET,%s:\32,1
+59110,HUD_EDIT_MODE_SETTING_END_CAP_HIDDEN,Ocultos,1
+59111,HUD_EDIT_MODE_END_CAP_LEFT_LABEL,Grifo (izquierdo),1
+59112,HUD_EDIT_MODE_END_CAP_RIGHT_LABEL,Grifo (derecho),1
 59113,ERR_HOUSING_BLUEPRINT_REQUIREMENT_LOCATION,Debes estar en tu casa para importar un plano,1
 59114,ERR_HOUSING_BLUEPRINT_REQUIREMENT_BUDGETS,No puedes importar este plano porque no tienes suficiente presupuesto para colocación.,1
 59115,ERR_HOUSING_BLUEPRINT_REQUIREMENT_BUDGET_DECOR,No puedes importar este plano porque no tienes suficiente presupuesto para colocación de decoraciones.,1
@@ -25685,6 +26120,10 @@ de misiones:",1
 59138,ITEM_MOD_ARCANE_PENETRATION_SHORT,Penetración de daño arcano,1
 59140,SHOW_PINGS_ON_RAID_FRAMES,Mostrar marcas en marcos de banda,1
 59141,OPTION_TOOLTIP_SHOW_PINGS_ON_RAID_FRAMES,Mostrar indicadores de marcas en los marcos de banda cuando un jugador recibe una marca.,1
+59146,HUD_EDIT_MODE_GROUP_FINDER_LABEL,Buscador de grupos,1
+59147,SHOW_ITEM_TOASTS,Mostrar avisos de objetos,1
+59151,SHOW_COLLECTION_TOASTS,Mostrar avisos de colección,1
+59153,TOAST_SETTINGS_LABEL,Avisos,1
 59154,NAME_DELIMITER,-,3
 59156,HUD_EDIT_MODE_SETTING_PERSONAL_RESOURCE_DISPLAY_HIDE_ALT_POWER_BAR,Ocultar barra de poder alternativa,1
 59157,HUD_EDIT_MODE_PERSONAL_RESOURCE_DISPLAY_NO_ALT_POWER_BAR_TOOLTIP,La Interfaz de recursos personales no muestra una barra de poder alternativa para tu clase y especialización actual.,1
@@ -25698,6 +26137,58 @@ de misiones:",1
 59353,PING_TARGET_ENVIRONMENT,Entorno,1
 59354,PING_TARGET_UNITS,Unidades,1
 59356,FULL_PLAYER_NAME_WITH_SEPARATOR,%s%s%s,1
+59358,TOOLTIP_ITEM_STAT_SPELL_RESISTANCE_ALL_SCHOOLS_INCREASE,Aumenta %1$d p. todas las resistencias,1
+59359,TOOLTIP_ITEM_STAT_SPELL_RESISTANCE_ALL_SCHOOLS_DECREASE,Reduce %1$d p. todas las resistencias,1
+59360,ITEM_MOD_SPELL_RESISTANCE_ALL_SCHOOLS_SHORT,Resistencia a los hechizos,1
+59361,ITEM_MOD_SPELL_RESISTANCE_ALL_SCHOOLS,Aumenta %s p. la resistencia a los hechizos.,1
+59369,ITEM_MOD_ATTACK_POWER_VS_HUMANOID_SHORT,Poder de ataque contra humanoides,1
+59370,ITEM_MOD_ATTACK_POWER_VS_ELEMENTAL_SHORT,Poder de ataque contra elementales,1
+59371,ITEM_MOD_ATTACK_POWER_VS_DEMON_SHORT,Poder de ataque contra demonios,1
+59372,ITEM_MOD_ATTACK_POWER_VS_UNDEAD_SHORT,Poder de ataque contra no-muertos,1
+59373,ITEM_MOD_ATTACK_POWER_VS_DRAGONKIN_SHORT,Poder de ataque contra dragonantes,1
+59374,ITEM_MOD_ATTACK_POWER_VS_GIANT_SHORT,Poder de ataque contra gigantes,1
+59375,ITEM_MOD_ATTACK_POWER_VS_BEAST_SHORT,Poder de ataque contra bestias,1
+59376,ITEM_MOD_ATTACK_POWER_VS_MECHANICAL_SHORT,Poder de ataque contra seres mecánicos,1
+59377,ITEM_MOD_SPELL_DAMAGE_VS_HUMANOID_SHORT,Daño con hechizos contra humanoides,1
+59378,ITEM_MOD_SPELL_DAMAGE_VS_ELEMENTAL_SHORT,Daño con hechizos contra elementales,1
+59379,ITEM_MOD_SPELL_DAMAGE_VS_DEMON_SHORT,Daño con hechizos contra demonios,1
+59380,ITEM_MOD_SPELL_DAMAGE_VS_UNDEAD_SHORT,Daño con hechizos contra no-muertos,1
+59381,ITEM_MOD_SPELL_DAMAGE_VS_DRAGONKIN_SHORT,Daño con hechizos contra dragonantes,1
+59382,ITEM_MOD_SPELL_DAMAGE_VS_GIANT_SHORT,Daño con hechizos contra gigantes,1
+59383,ITEM_MOD_SPELL_DAMAGE_VS_BEAST_SHORT,Daño con hechizos contra bestias,1
+59384,ITEM_MOD_SPELL_DAMAGE_VS_MECHANICAL_SHORT,Daño con hechizos contra seres mecánicos,1
+59385,TOOLTIP_ITEM_STAT_AP_VS_HUMANOID_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra humanoides.,1
+59386,TOOLTIP_ITEM_STAT_AP_VS_HUMANOID_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra humanoides.,1
+59387,TOOLTIP_ITEM_STAT_AP_VS_ELEMENTAL_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra elementales.,1
+59388,TOOLTIP_ITEM_STAT_AP_VS_ELEMENTAL_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra elementales.,1
+59389,TOOLTIP_ITEM_STAT_AP_VS_DEMON_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra demonios.,1
+59390,TOOLTIP_ITEM_STAT_AP_VS_DEMON_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra demonios.,1
+59391,TOOLTIP_ITEM_STAT_AP_VS_UNDEAD_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra no-muertos.,1
+59392,TOOLTIP_ITEM_STAT_AP_VS_UNDEAD_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra no-muertos.,1
+59393,TOOLTIP_ITEM_STAT_AP_VS_DRAGONKIN_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra dragonantes.,1
+59394,TOOLTIP_ITEM_STAT_AP_VS_DRAGONKIN_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra dragonantes.,1
+59395,TOOLTIP_ITEM_STAT_AP_VS_GIANT_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra gigantes.,1
+59396,TOOLTIP_ITEM_STAT_AP_VS_GIANT_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra gigantes.,1
+59397,TOOLTIP_ITEM_STAT_AP_VS_BEAST_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra bestias.,1
+59398,TOOLTIP_ITEM_STAT_AP_VS_BEAST_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra bestias.,1
+59399,TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_INCREASE,Equipar: Aumenta %1$d p. el poder de ataque contra seres mecánicos.,1
+59400,TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_DECREASE,Equipar: Reduce %1$d p. el poder de ataque contra seres mecánicos.,1
+59401,TOOLTIP_ITEM_STAT_SD_VS_HUMANOID_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a humanoides con hechizos y efectos mágicos.,1
+59402,TOOLTIP_ITEM_STAT_SD_VS_HUMANOID_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a humanoides con hechizos y efectos mágicos.,1
+59403,TOOLTIP_ITEM_STAT_SD_VS_ELEMENTAL_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a elementales con hechizos y efectos mágicos.,1
+59404,TOOLTIP_ITEM_STAT_SD_VS_ELEMENTAL_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a elementales con hechizos y efectos mágicos.,1
+59405,TOOLTIP_ITEM_STAT_SD_VS_DEMON_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a demonios con hechizos y efectos mágicos.,1
+59406,TOOLTIP_ITEM_STAT_SD_VS_DEMON_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a demonios con hechizos y efectos mágicos.,1
+59407,TOOLTIP_ITEM_STAT_SD_VS_UNDEAD_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a no-muertos con hechizos y efectos mágicos.,1
+59408,TOOLTIP_ITEM_STAT_SD_VS_UNDEAD_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a no-muertos con hechizos y efectos mágicos.,1
+59409,TOOLTIP_ITEM_STAT_SD_VS_DRAGONKIN_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a dragonantes con hechizos y efectos mágicos.,1
+59410,TOOLTIP_ITEM_STAT_SD_VS_DRAGONKIN_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a dragonantes con hechizos y efectos mágicos.,1
+59411,TOOLTIP_ITEM_STAT_SD_VS_GIANT_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a gigantes con hechizos y efectos mágicos.,1
+59412,TOOLTIP_ITEM_STAT_SD_VS_GIANT_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a gigantes con hechizos y efectos mágicos.,1
+59413,TOOLTIP_ITEM_STAT_SD_VS_BEAST_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a bestias con hechizos y efectos mágicos.,1
+59414,TOOLTIP_ITEM_STAT_SD_VS_BEAST_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a bestias con hechizos y efectos mágicos.,1
+59415,TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_INCREASE,Equipar: Aumenta hasta %1$d p. el daño infligido a seres mecánicos con hechizos y efectos mágicos.,1
+59416,TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_DECREASE,Equipar: Reduce hasta %1$d p. el daño infligido a seres mecánicos con hechizos y efectos mágicos.,1
 59417,CDMSND_SHORT_BELL_TREE,Carillón,1
 59418,CDMSND_SHORT_BIG_POT,Gran olla,1
 59419,CDMSND_SHORT_BLADES,Hojas,1
@@ -25730,6 +26221,10 @@ de misiones:",1
 59448,SOCIAL_TAB_UNAVAILABLE,"La función ""%s"" no está disponible debido a la configuración de privacidad de tu cuenta. Algunas funciones sociales están restringidas.",3
 59449,VISITABLE_URL67,https://support.blizzard.com/help/article/000384713,3
 59450,GAMEMENU_EXTERNALEVENT_FAILURE,"Se produjo un error. Intenta reiniciar el juego desde la aplicación de escritorio Battle.net. Si el problema persiste, lee nuestro artículo de asistencia: |HurlIndex:67|h|cnVISITABLE_URL_DEFAULT_CHAT_LINK_COLOR:https://support.blizzard.com/help/article/000384713|r|h.",1
+59451,TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_INCREASE,Equipar: Aumenta hasta %1$d p. la sanación realizada y hasta %2$d p. el daño que infligen todos los efectos y hechizos mágicos.,1
+59452,TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_DECREASE,Equipar: Aumenta hasta %1$d p. la sanación realizada y reduce hasta %2$d p. el daño que infligen todos los efectos y hechizos mágicos.,1
+59453,TOOLTIP_ITEM_STAT_SPELL_HEALING_DECREASE_DAMAGE_INCREASE,Equipar: Reduce hasta %1$d p. la sanación realizada y aumenta hasta %2$d p. el daño que infligen todos los efectos y hechizos mágicos.,1
+59454,TOOLTIP_ITEM_STAT_SPELL_HEALING_DECREASE_DAMAGE_DECREASE,Equipar: Reduce hasta %1$d p. la sanación realizada y hasta %2$d p. el daño que infligen todos los efectos y hechizos mágicos.,1
 59455,ERR_HOUSING_BLUEPRINT_REQUIREMENT_ROOM_UNCOLLECTED,No has desbloqueado esta habitación.,1
 59456,SPELL_FAILED_CUSTOM_ERROR_2669,Debes ser la víctima de la Condena del señor aojador para usar este objeto.,1
 59457,ADDING_FRIENDS_DISABLED,No puedes agregar amigos debido a tu configuración de privacidad.,3
@@ -25749,6 +26244,7 @@ de misiones:",1
 59477,UNIT_NAMEPLATES_SHOW_FRIENDLY_REALM_NAME,Nombre del reino,1
 59478,OPTION_TOOLTIP_UNIT_NAMEPLATES_SHOW_FRIENDLY_REALM_NAME,Mostrar el nombre del reino de los jugadores aliados en las placas de nombre,1
 59479,CHAR_CREATE_NO_AVAILABLE_CLASSES,Esta raza no tiene clases disponibles,3
+59482,TOOLTIP_EXPAND_HINT,|cffBCBCBCMantén %s para obtener más información.|r,1
 59483,SLASH_CAA_PLAY_SOUND,reproducirsonido,1
 59484,SLASH_CAA_HELP_PLAY_SOUND,[%d - %d] - Reproduce un sonido de alerta en combate,1
 59485,SLASH_CAA_PLAY_SOUND_NARRATED,reproducir sonido,1
@@ -25837,7 +26333,7 @@ de misiones:",1
 59604,SOCIAL_QUEUE_QUEUED_FOR_STANDALONE,En cola para,3
 59605,SOCIAL_UI_FRIENDS_LIST_PARTY_BUTTON_OFFLINE_TOOLTIP,Jugador desconectado,3
 59606,SOCIAL_UI_FRIENDS_LIST_PARTY_DROPDOWN_ICON_NAME_FORMAT,%s %s,3
-59607,SOCIAL_UI_BATTLE_NET_FRIEND_TAGS_LABEL,Agregar etiquetas [%d],3
+59607,SOCIAL_UI_BATTLE_NET_FRIEND_TAGS_LABEL,Agregar etiquetas,3
 59608,SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_PROFESSIONS,Profesiones,3
 59609,SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_PVP,JcJ,3
 59610,SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_RAIDING,Bandas,3
@@ -25974,12 +26470,18 @@ de misiones:",1
 59752,RANDOM_TRAINING_GROUNDS_BATTLEGROUNDS_LABEL,Campos de batalla aleatorios,1
 59753,DECOR_INSTANCE_TOOLTIP_PET_BED,Mascota actual: %s,1
 59754,DECOR_INSTANCE_TOOLTIP_PET_BED_UNASSIGNED,Sin asignar,1
+59755,SCENARIO_ACTIVE_POWERS,Poderes activos (%d),1
 59756,HOUSING_DECOR_CUSTOMIZATION_PET_UNAVAILABLE_OUTSIDE,No disponible en el exterior,1
 59757,RANDOM_TRAINING_GROUNDS_ARENAS_LABEL,Arenas aleatorias,1
 59758,RANDOM_TRAINING_GROUNDS_ARENA_DESC,Practica en una arena 3c3 contra adversarios controlados por el juego.,1
 59759,BONUS_TRAINING_GROUNDS,Campos de batalla con bonus,1
 59760,SPECIFIC_TRAINING_GROUNDS,Campos de batalla específicos,1
 59761,HOUSING_BLUEPRINT_HYPERLINK_TEXT,Plano de vivienda,1
+59765,SCRIBE_UNSPENT_TALENTS,Talentos|nsin usar,1
+59766,SCRIBE_FRAME_TITLE,El escriba,1
+59767,BINDING_NAME_TOGGLESCRIBE,Mostrar/ocultar escriba,1
+59768,SCRIBE_BUTTON,Talentos del escriba,1
+59769,SCRIBE_PROGRESS_BAR_FORMAT,%d / %d,1
 59770,REPORTING_MAJOR_CATEGORY_INAPPROPRIATE_BLUEPRINT,Plano inadecuado,1
 59771,REPORTING_MINOR_CATEGORY_HOUSING_BLUEPRINT,Plano de vivienda,5
 59772,HOUSING_BLUEPRINT_REPORT,Denunciar plano,1
@@ -25998,6 +26500,7 @@ de misiones:",1
 59787,HUD_EDIT_MODE_LOSS_OF_CONTROL_LABEL,Pérdida de control,1
 59788,HUD_EDIT_MODE_SETTING_LOSS_OF_CONTROL_SIZE,Tamaño,1
 59789,JOURNEYS_HIGHLIGHT_LEVEL_LABEL,Nivel %d,1
+59790,TRANSMOG_SLOT_WARNING_WRONG_ARMOR_TYPE_EQUIPPED,No tienes equipado este tipo de armadura en este momento.,1
 59791,TIERED_ENTRANCE_LOCKED_DEFAULT_TOOLTIP_LAIRS,La guarida está bloqueada.,1
 59792,LAIRS_PARTY_MEMBER_INELIGIBLE_FOR_TIER_TOOLTIP,%s no ha desbloqueado este nivel,1
 59793,HOUSE_RESET_SUCCESS_MESSAGE,¡Se ha restablecido la casa con éxito!,1
@@ -26015,7 +26518,11 @@ de misiones:",1
 59806,PLAYER_DIFFICULTY_WORLD_RAID,Mundo,1
 59807,LOCALE_DISPLAY_NAME_ZHTW,Chino (tradicional),3
 59808,LOCALE_DISPLAY_NAME_ZHCN,Chino (simplificado),3
+59810,TRANSMOG_ACTIVE_SLOT_TITLE_FORMAT,$slot ($option),1
 59811,HOUSING_BLUEPRINT_COLLECTION_COUNT_SIMPLE_FMT,%d/%d,1
+59812,SCRIBE_SELECT_BUTTON_TEXT,Activar,1
+59813,SCRIBE_TALE_IN_PROGRESS_WARNING,Regresa con el escriba para realizar cambios.,1
+59814,SCRIBE_TALENT_FRAME_LOCKED_TALE_IN_PROGRESS,Se activa al completar el relato,1
 59818,COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION,Brillos de animación,1
 59819,OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION,Anima los indicadores gráficos de disipación visibles si el miembro del grupo tiene un perjuicio disipable.,1
 59820,SPELL_FAILED_CUSTOM_ERROR_2670,"Solo puede usarse con armas, abalorios y collares de la temporada 2 de Midnight.",1
@@ -26071,6 +26578,12 @@ de misiones:",1
 59921,UNIT_NAMEPLATES_CLASS_COLOR_NONE,Ninguno,1
 59923,GREAT_VAULT_REWARDS_CONCESSION_THRESHOLD,"Desbloquea %d o más recompensas de bandas, calabozos o del mundo en la Gran Bóveda para desbloquear la recompensa de %s.",1
 59924,ENDEAVOR_TOOLTIP_CURRENCY_TOTAL_NO_MAX,Total: %s,1
+59925,HUD_EDIT_MODE_SETTING_BOSS_FRAME_USE_HORIZONTAL_LAYOUT,Usar disposición horizontal,1
+59926,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION,Origen del crecimiento,1
+59927,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION_LEFT,Izquierda,1
+59928,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION_CENTER,Centro,1
+59929,HUD_EDIT_MODE_SETTING_BOSS_FRAME_GROW_DIRECTION_RIGHT,Derecha,1
+59930,COLLECTED_APPEARANCE,Colección de aspectos,1
 59931,WORLD_MAP_PLAYER_COORDS,"Player: %.1f, %.1f",1
 59932,WORLD_MAP_CURSOR_COORDS,"Cursor: %.1f, %.1f",1
 59933,SETTINGS_MAP_COORDS_SECTION,Coordenadas del mapa,1
@@ -26081,6 +26594,8 @@ de misiones:",1
 59938,SLASH_MAPPIN1,/mappin,1
 59944,DISCORD_MESSAGE_FAILED_TO_SEND,Error en entrega de mensaje. Ver mensaje en Discord.,1
 59945,WORLD_MAP_PLAYER_COORDS_MAP_NAME,"Jugador: %.1f, %.1f (%s)",1
+59947,WOWHACK_ATTACH_PARTY_FRAMES_TO_CHAT,Adjuntar al chat las casillas del grupo,1
+59948,WOWHACK_DETACH_PARTY_FRAMES_TO_CHAT,Separar del chat las casillas del grupo,1
 59953,LAIRS_CAN_ENTER,El líder del grupo ha seleccionado la dificultad %s. Ya puedes entrar.,1
 59954,ERR_HOUSING_RESULT_BLUEPRINT_TYPE_LOCATION_INVALID,No puedes guardar o importar este tipo de planos de esta ubicación.,1
 59955,COOLDOWN_VIEWER_TRINKET_NO_AURA_TOOLTIP_LABEL,Sin potenciación que rastrear | Potenciación de abalorio %d,1
@@ -26098,23 +26613,64 @@ de misiones:",1
 59977,WORLD_MAP_CURSOR_COORDS_INTEGER,"Cursor: %d, %d",1
 59978,WORLD_MAP_PLAYER_COORDS_MAP_NAME_INTEGER,"Jugador (%3$s): %1$d, %2$d",1
 59979,HUD_EDIT_MODE_SETTING_MINIMAP_PLAYER_COORDS,Mostrar coordenadas del jugador,3
+59984,BINDING_NAME_WOWHACKULTIMATE,Habilidad máxima,1
 59996,HOUSING_BLUEPRINT_EXPORT_STAIRWELL_WARNING,"Si salvas una habitación con caja de escalera, se salvará toda la escalera.",1
+60003,SHOW_LEARNED_RECIPE_TOASTS,Mostrar avisos de recetas,1
+60004,OPTION_TOOLTIP_SHOW_LEARNED_RECIPE_TOASTS,"Al activar esta opción, se mostrarán avisos cuando aprendas recetas de profesión.",1
 60006,ARE_YOU_SURE_GLOBAL,¿Confirmas la acción?,1
+60014,BULK_PURCHASE_RESULT_FAILURE_MISSING_ACHIEVEMENT,[ph] You have not obtained the required achievement.,3
+60015,SERVER_VALIDATION_PRODUCT_MISSING_ACHIEVEMENT,[ph] Requires Achievement: '%s',3
+60016,TALE_PARTY_MEMBER_INELIGIBLE_FOR_TIER_TOOLTIP,%s no ha desbloqueado este nivel,1
+60017,TALE_GROUP_DIFFICULTY_DISABLED_TOOLTIP,La dificultad no se puede cambiar con un relato en curso.,1
+60025,GENERIC_TRAIT_FRAME_WOWHACK_OUTFITTER_TITLE,Proveedor,1
+60026,GENERIC_TRAIT_FRAME_WOWHACK_ANTIQUARIAN_TITLE,Anticuaria,1
 60031,SPELL_FAILED_CUSTOM_ERROR_2710,Nalorakk no te permite el paso. Primero debes ganarte su confianza mediante el avance en la travesía El Laberinto de Kindo'jan.,1
 60032,SPELL_FAILED_CUSTOM_ERROR_2713,Akil'zon no te permite el paso. Primero debes ganarte su confianza mediante el avance en la travesía El Laberinto de Kindo'jan.,1
 60033,SPELL_FAILED_CUSTOM_ERROR_2712,Jan'alai no te permite el paso. Primero debes ganarte su confianza mediante el avance en la travesía El Laberinto de Kindo'jan.,1
 60034,SPELL_FAILED_CUSTOM_ERROR_2711,Halazzi no te permite el paso. Primero debes ganarte su confianza mediante el avance en la travesía El Laberinto de Kindo'jan.,1
+60035,WOWHACK_CHARACTER_PANEL_TITLE,Personaje,1
+60036,WOWHACK_CHARACTER_SECTION_STATS,Estadísticas,1
+60037,WOWHACK_CHARACTER_SECTION_PROGRESSION,Progreso en Tumbapluma,1
+60038,WOWHACK_CHARACTER_SECTION_CURRENCY,Recursos,1
+60039,WOWHACK_CHARACTER_PROGRESSION_BAR_FORMAT,%d / %d,1
+60040,WOWHACK_CHARACTER_PROGRESSION_ARCANIST,Arcanista,1
+60041,WOWHACK_CHARACTER_PROGRESSION_ANTIQUARIAN,Anticuaria,1
+60042,WOWHACK_CHARACTER_PROGRESSION_OUTFITTER,Proveedor,1
+60043,WOWHACK_CHARACTER_PROGRESSION_SCRIBE,Escriba,1
 60076,LAIR,Guarida,1
 60081,SPELL_FAILED_CUSTOM_ERROR_2714,Aún no eres $gdigno:digna; de enfrentarte a Kindo'Jan. Debes completar todas las cámaras.,1
 60082,SPELL_FAILED_CUSTOM_ERROR_2715,Uno o más miembros del grupo aún no son dignos de enfrentarse a Kindo'jan. Deben completar todas las cámaras.,1
 60089,AURA_CAST_BY,Lanzado por %s,1
+60097,SETTINGS_SIMPLE_KEYBINDS,Atajos simples,3
+60098,SETTINGS_SIMPLE_KEYBINDS_TOOLTIP,"Desactiva los atajos de modificadores como Ctrl+1, pero permite la vinculación de Ctrl, Shift y Alt como teclas separadas. Advertencia: Vincular algunos modificadores con atajos puede entrar en conflicto con la funcionalidad principal.",3
+60099,SETTINGS_SIMPLE_KEYBIND_WARNING,Vincular esta tecla entrará en conflicto con ciertas acciones de la interfaz como interactuar con enlaces compartidos en el chat.,3
+60102,LANGUAGES_SETTINGS_LABEL,Idiomas,3
+60108,BINDING_NAME_TOGGLECAMERA,Bloquear/desbloquear cámara,1
 60132,ERR_HOUSING_RESULT_BLUEPRINT_BASE_ROOM,La sala de ingreso no puede exportarse ni importarse.,1
 60133,HOUSING_BLUEPRINT_CHATLINK_INSTRUCTION,<Mantén presionado Mayús y haz clic para enviar un enlace al chat>,1
 60136,HOUSING_BLUEPRINT_EXPORT_CLIPBOARD_TOOLTIP,Copiar al portapapeles |cnNORMAL_FONT_COLOR:(para compartir en internet)|r,1
 60139,HOUSING_BLUEPRINT_COLLECTION_COPY_VERBOSE,Copiar código para compartir |cnNORMAL_FONT_COLOR:(para compartir en internet)|r,1
+60142,ACTION_CAMERA_ON,Cámara de acción activada,1
+60143,ACTION_CAMERA_OFF,Cámara de acción desactivada,1
+60157,SETTINGS_CENTER_RETICLE,Retícula central,1
+60158,SETTINGS_CENTER_RETICLE_COLOR,Color de retícula central,1
+60159,SETTINGS_CENTER_RETICLE_TOOLTIP,Mostrar retícula central,1
+60160,SETTINGS_CENTER_RETICLE_COLOR_TOOLTIP,Elige el color de la retícula.,1
+60161,SETTINGS_CENTER_RETICLE_OFFSET,Desplazamiento vertical de retícula central,1
+60162,SETTINGS_CENTER_RETICLE_OFFSET_TOOLTIP,Ajusta el desplazamiento vertical de la retícula central.,1
+60164,TOOLTIP_VIEW_IN_DRESSUP_FRAME,Vista previa,1
 60165,HOUSING_BLUEPRINT_COLLECTION_BACKUP_COUNT_TOOLTIP,Las copias de seguridad más recientes reemplazarán automáticamente a las más antiguas.,1
 60166,HOUSING_BLUEPRINT_COLLECTION_CONTENT_PLACEHOLDER,Elige una casa y un plano para ver la información.,1
+60182,WOWHACK_STAT_LINE_CRITICAL_STRIKE_CHANCE,Probabilidad de golpe crítico,1
+60183,WOWHACK_STAT_LINE_CRITICAL_STRIKE_DAMAGE,Daño de golpe crítico,1
+60184,WOWHACK_STAT_LINE_BLOCK,Guardia,1
+60185,WOWHACK_STAT_LINE_ABSORB,Barrera,1
+60186,WOWHACK_STAT_LINE_DODGE_CHANCE,Probabilidad de esquivar,1
+60187,WOWHACK_STAT_LINE_EVADE_CHARGES,Cargas de evasión,1
 60208,HOUSING_CONTROLS_BLUEPRINT_COLLECTION,Mis planos,1
+60218,BLOOM_MULT,Intensidad de resplandor ,3
+60220,OPTION_TOOLTIP_BLOOM_MULT,Controla la intensidad del efecto de resplandor.,3
+60221,TRANSMOG_OUTFIT_ARMORY_NOTICE_TOOLTIP,Este atuendo se mostrará en el perfil de World of Warcraft,1
 60233,CAA_PULSE_PLAYER_HEALTH_LABEL,Pulsaciones de salud,1
 60234,CAA_PULSE_PLAYER_HEALTH_TOOLTIP,Reproduce un sonido que se repite. Se acelera cuando tu salud disminuye.,1
 60235,CAA_PULSE_PLAYER_HEALTH_VOLUME_TOOLTIP,Ajusta el volumen de las pulsaciones de salud.,1
@@ -26128,10 +26684,36 @@ de misiones:",1
 60244,CAA_SECONDARY_RESOURCE_SOUND_TOOLTIP,Reproduce una progresión de tonos a medida que obtienes y gastas este recurso. Esta configuración se guarda por especialización de talento.,1
 60245,CAA_SECONDARY_RESOURCE_SOUND_MAX_ONLY_LABEL,Solo al máximo,1
 60246,CAA_SECONDARY_RESOURCE_SOUND_MAX_ONLY_TOOLTIP,Solo reproduce un tono cuando el recurso está al máximo,1
+60251,DELVES_DIFFICULTY_PICKER_CONFIRM_START_NEW,¿Confirmas que quieres comenzar una nueva ronda? No podrás regresar a tu onda anterior,1
+60256,DELVES_DIFFICULTY_PICKER_CONTINUE,Continuar,1
+60257,DELVES_DIFFICULTY_PICKER_START_NEW,Comenzar nueva,1
 60264,SPELL_FAILED_CUSTOM_ERROR_2716,Se necesita celda de maná sobrecargada,1
+60286,CATALOG_SHOP_BYOB_PRICE_FORMAT,Selecciona %d por %s,7
+60287,ERR_RAID_GROUP_LEADER_REQUIRED,El líder del grupo debe estar en esta instancia para que puedas entrar en este lugar.,1
+60288,ERR_PARTY_LEADER_LEFT_REMOVE_FROM_TALE,El líder de tu grupo ha abandonado el relato y se te regresará a Tumbapluma. Se ha guardado todo el progreso.,1
 60289,RECENT_ALLIES_CATEGORIES_FILTER_LABEL,Categorías,1
+60292,TIERED_ENTRANCE_TALE,Elige tu relato,1
 60295,SPELL_FAILED_CUSTOM_ERROR_2725,Solo puedes entrar al Retiro del Imperio y desafiar a Kindo'jan en nivel 8 o superior.,1
 60296,CATALOG_SHOP_WOW_FLAVOR_FOREVER,World of Warcraft: Forever,3
+60302,HUD_EDIT_MODE_SETTING_PERSONAL_RESOURCE_DISPLAY_ALLOW_MOUSEOVER_THROUGH,Permitir pasar el mouse por encima,1
+60303,CATALOG_SHOP_BYOB_SECTION_HEADER,Seleccionar %d,7
+60307,WOWHACK_TUTORIAL_SPELLBOOKHEADER,Tutoriales,1
+60309,ERR_MAX_SAVED_PLAYERS_PER_INSTANCE_RUN,Ya hay demasiados jugadores que han guardado este relato. Se te regresará a Tumbapluma.,1
+60347,VOICE_CHAT_SERVICE,Servicio de chat de voz preferido,1
+60348,VOICE_CHAT_SERVICE_DISCORD,Discord,1
+60349,VOICE_CHAT_SERVICE_LEGACY,Legacy,1
+60350,OPTION_TOOLTIP_VOICE_CHAT_SERVICE,,1
+60351,OPTION_TOOLTIP_VOICE_CHAT_SERVICE_DISCORD,"Voz dentro del juego (Discord)\n\nUsa el chat de voz integrado de World of Warcraft con tecnología de Discord cuando eres líder del grupo\n\nPuedes vincular tu cuenta de Discord para importar los atajos de teclado y la configuración de volumen de Discord (opcional, desde la configuración de ""Social"").\n\nNo es necesario que otros jugadores tengan una cuenta de Discord para unirse.\n\nNo es compatible con herramientas de texto a voz o voz a texto.",1
+60352,OPTION_TOOLTIP_VOICE_CHAT_SERVICE_LEGACY,Voz dentro del juego (Legacy)\n\nUsa el sistema de chat de voz antiguo de World of Warcraft cuando eres líder del grupo.\n\nUsa esta opción si necesitas usar herramientas de texto a voz o voz a texto.,1
+60353,VOICE_CHAT_MODE_FORMAT,Chat de voz: |cnHIGHLIGHT_FONT_COLOR:%s|r,1
+60354,VOICE_CHAT_MODE_NONE,Ninguno,1
+60355,VOICE_CHAT_MODE_LEGACY,Voz dentro del juego (Legacy),1
+60356,VOICE_CHAT_MODE_DISCORD,Voz dentro del juego (Discord),1
+60357,VOICE_CHAT_MODE_CUSTOM,Otros,1
+60358,VOICE_CHAT_JOIN_GROUP_TEXT,Este grupo utiliza chat de voz para mejorar la comunicación.,1
+60359,VOICE_CHAT_JOIN_GROUP_DISCORD_TEXT,"Este canal no es compatible con texto a voz o voz a texto, ya que utiliza el servicio de Discord. Si necesitas estas funciones, pídele al líder del grupo que cambie el chat de voz al servicio de Legacy.",1
+60360,VOICE_CHAT_JOIN_GROUP_BUTTON,Unirse al chat de voz,1
+60361,DISCORD_VOICE_TTS_STT_UNSUPPORTED,"Este canal no es compatible con texto a voz o voz a texto, ya que utiliza el servicio de Discord. Si necesitas estas funciones, pídele al líder del grupo que cambie el chat de voz al servicio de Legacy.",1
 60364,SOCIAL_FEATURES_UNAVAILABLE,Funciones sociales no disponibles,3
 60365,SOCIAL_FEATURES_UNAVAILABLE_DESCRIPTION,"World of Warcraft incluye funciones sociales que permiten a los jugadores comunicarse e interactuar entre sí.|n|nEsta cuenta pertenece a un menor de edad. El chat, el chat de voz y otras funciones de comunicación entre jugadores están restringidas debido a las normas de tu país. Un padre o tutor puede modificar ciertos parámetros a través del control parental.",3
 60368,AGE_RESTRICTED_CHAT_MINOR,No puedes enviar ni recibir mensajes de chat porque esta función está restringida debido a las normas de tu país. Un padre o tutor puede modificar ciertos parámetros a través del control parental.,1
@@ -26147,4 +26729,54 @@ de misiones:",1
 60381,AGE_RESTRICTED_VOICE_CHAT_UNVERIFIED_TOOLTIP,El chat de voz y otras funciones sociales están restringidas debido a las normas de tu país. Puedes verificar tu edad en la configuración de cuenta de Battle.net.,1
 60382,AGE_RESTRICTED_VOICE_CHAT_MINOR_TOOLTIP,El chat de voz y otras funciones sociales están restringidas debido a las normas de tu país. Un padre o tutor puede modificar ciertos parámetros a través del control parental.,1
 60383,SPELL_FAILED_CUSTOM_ERROR_667,Te encuentras en una campaña de Cronoviaje. Habla con Cromi para salir.,1
+60391,WOWHACK_STAT_LINE_GUARD,Guardia,1
 60392,VISITABLE_URL68,https://account.battle.net/overview,3
+60396,USES_TEMPORARY_CHARACTERS_WARNING_TEXT,"No puedes utilizar este producto en este modo de juego, pero, si lo compras, se añadirá a tu cuenta.",3
+60397,OPTION_TOOLTIP_NPC_NAMES_DROPDOWN,Selecciona qué nombres de PNJ son visibles.,1
+60398,OPTION_TOOLTIP_ADJUST_MOTION_SICKNESS_SHAKE,"Ajusta cuánto se sacude la pantalla en diversas situaciones, como al lanzar hechizos.",1
+60410,GAME_MODE_INFO_DISPLAY_WOWHACK_TOP_DESCRIPTION,,3
+60411,GAME_MODE_INFO_DISPLAY_WOWHACK_QUESTS_HEADER,Relatos del narrador,3
+60412,GAME_MODE_INFO_DISPLAY_WOWHACK_QUESTS_DESCRIPTION,"Lucha contra vampiros, brujas y horrores ignotos en los mundos macabros del Narrador.",3
+60413,GAME_MODE_INFO_DISPLAY_WOWHACK_ITEMS_HEADER,Nuevas clases y mecánicas,3
+60414,GAME_MODE_INFO_DISPLAY_WOWHACK_ITEMS_DESCRIPTION,"Ponte en la piel de Ocultista, Destripador o Inquisidor en este modo de juego roguelite repleto de acción. Juega por tu cuenta o con dos amigos.",3
+60415,GAME_MODE_INFO_DISPLAY_WOWHACK_REWARDS_HEADER,Recompensas únicas,3
+60416,GAME_MODE_INFO_DISPLAY_WOWHACK_REWARDS_DESCRIPTION,"Derrota enemigos, completa misiones y obtén logros para ganar monturas, mascotas, transfiguraciones y decoraciones de hogar para tu cuenta.",3
+60417,GAME_MODE_INFO_DISPLAY_WOWHACK_PLAY_NOW_BUTTON,Crear un personaje para el modo Relatos,3
+60419,GAME_MODE_INFO_DISPLAY_WOWHACK_REWARDS_BUTTON,N/A Sin uso,3
+60420,PLAYER_NAME_OFFLINE,%s (Desconectado),1
+60431,ADDON_WRONG_LOCALE,Configuración regional incorrecta,3
+60432,ADDON_DEP_WRONG_LOCALE,El archivo necesario tiene una configuración regional incorrecta.,3
+60438,VOICE_CHAT_USE_DISCORD_SETTINGS,Usar tu configuración de Discord,1
+60440,OPTION_TOOLTIP_VOICE_CHAT_USE_DISCORD_SETTINGS,Usa la configuración de tu cuenta de Discord para controlar el volumen y los atajos de teclado para hablar presionando una tecla. Desactiva esto para controlar esta configuración en World of Warcraft.,1
+60445,VISITABLE_URL69,https://support.blizzard.com/help/article/379634,3
+60446,TRADE_RMT_WARNING,"<html><body><p align=""CENTER"">Advertencia: No aceptes oro de fuentes desconocidas o sospechosas. Si quien te lo ofrece te pide dinero real, tu cuenta podría suspenderse. Consulta el siguiente artículo de ayuda para obtener más información: <br/><a href=""urlIndex:69"">https://support.blizzard.com/help/article/379634</a></p></body></html>",1
+60447,VOICE_CHAT_SERVICE_SWITCHING,Cambiando al servicio de chat de voz: %s,1
+60448,VOICE_CHAT_TTS_STT_ENABLED,Texto a voz y voz a texto activados,1
+60449,VOICE_CHAT_TTS_STT_DISABLED,Texto a voz y voz a texto desactivados,1
+60451,WOWHACK_TIERED_ENTRANCE_PROGRESS_TOOLTIP_HEADER,Relatos completados:,1
+60452,SPELL_FAILED_CUSTOM_ERROR_1111,Elige tu relato inicial.,1
+60458,BATTLETAG_DESCRIPTION,Escribe un BattleTag para enviar una invitación y comenzar a hablar durante el juego y en todos los títulos de Blizzard. La persona debe aceptar la solicitud para que sean amigos.,3
+60459,BATTLETAG_LABEL,BattleTag,3
+60460,ENTER_CHARACTER_NAME_OR_BATTLETAG,Escribe el nombre del personaje o el BattleTag,3
+60461,ERR_REAL_ID_FRIEND_REQUESTS_DISABLED,Las solicitudes solo son válidas con BattleTag o el nombre del personaje.,3
+60462,TAKE_MONEY_FROM_STRANGER_WARNING,Este personaje podría ser alguien que no conoces. |n|n ¿De verdad quieres recibir la siguiente cantidad de %s?,1
+60463,CATALOG_SHOP_BYOB_NOT_ELIGIBLE,No cumples con los requisitos para este paquete debido a la cantidad de objetos que ya tienes,7
+60466,CATALOG_SHOP_BYOB_MAX_SELECTED,Se ha alcanzado la cantidad máxima de objetos seleccionados,7
+60483,WOWHACK_GM3_TALEBOUND_VIRTUAL_CURRENCY_NAME,Plata vinculada,3
+60493,DIALOG_CONFIRMATION_PROMPT_MKB,"Escribe \""%s\"" en el cuadro de texto para confirmar.",1
+60494,DIALOG_CONFIRMATION_PROMPT_GAMEPAD,Presiona la secuencia de botones para confirmar.,1
+60495,CONFIRM_DESTROY_COMMUNITY_UNPROMPTED,"¿Quieres eliminar el grupo \""%s\""? Esta acción es irreversible.",1
+60496,CONFIRM_DESTROY_CHARACTER_COMMUNITY_UNPROMPTED,"¿Quieres eliminar la comunidad \""%s\""? Esta acción es irreversible.",1
+60497,COMMUNITIES_INVITE_MANAGER_REVOKE_INVITE,Anular,1
+60501,WOWHACK_REWARDS_DISABLED_TOOLTIP,Crea un personaje para ver las recompensas disponibles en Relatos.,2
+60502,WOWHACK_SCRIBE_TUTORIAL,Aquí puedes ver los detalles de tu clase cuando quieras.,1
+60503,WOWHACK_MICROMENU_TUTORIAL,En estas opciones del menú encontrarás información adicional sobre Relatos y tu personaje.,1
+60523,WOWHACK_TALE_SAVE_TUTORIAL,Puedes salir de los relatos y volver a ingresar cuando quieras. Tu progreso se guarda y puedes continuar en el Libro de las Sombras.,1
+60534,CATALOG_SHOP_BYOB_ALREADY_OWNED,Ya tienes este objeto,3
+60559,SPELL_FAILED_CUSTOM_ERROR_2730,Esta mascota de duelo no puede subirse al Tomo pequeño embrujado.,1
+60587,CATALOG_SHOP_BYOB_MUST_SELECT_REQUIRED_NUMBER,Debes seleccionar la cantidad de objetos necesarios.,3
+60647,ERR_PARTY_INVITE_INCOMPATIBLE_RULE_SET,No puedes invitar a jugadores de otro conjunto de reglas.,3
+60648,SOCIAL_UI_FRIENDS_LIST_CHARACTER_RULE_SET_OR_SERVER_AND_LOCATION_FORMAT,%s || %s,3
+60663,CRAFTING_ORDER_CLASS_TRIAL,No puedes hacer eso en una prueba de clase.,1
+60677,WOWHACK_ULTIMATE_PROGRESS,Progreso de definitiva: %d%%,3
+60684,LOC_OPTION_ON,Sí,1
