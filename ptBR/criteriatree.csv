@@ -5169,7 +5169,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 6315,,6308,100,0,20782,6,2
 6316,,6308,100,0,20783,7,2
 6318,Treinar a perícia de Combate Desarmado até o nível 400.,0,0,4,0,0,0
-6319,Perícia de Combate Desarmado treinada até o nível 400,6318,400,0,167,1,1
+6319,Perícia de Combate Desarmado treinada até o nível 400,6318,400,0,167,0,1
 6321,"Obter as Rédeas do Senhor dos Corvos de Anzu, nos Salões dos Sethekk.",0,1,8,0,0,0
 6322,Senhor dos Corvos,6321,0,0,6164,1,2
 6324,Cumprir cada uma das 5 missões diárias de pesca do Velho Barlo listadas abaixo.,0,0,4,0,0,0
@@ -6331,10 +6331,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 8084,Golpes fatais no Olho da Tormenta,0,0,5,0,0,0
 8085,Golpes fatais no Olho da Tormenta,8084,0,0,5539,0,0
 8087,"Primeiro jogador no reino a se tornar exaltado pela Cruzada Argêntea, pela Aliança do Repouso das Serpes, pelo Kirin Tor e pelos Cavaleiros da Lâmina de Ébano.",0,0,4,0,0,0
-8088,Cavaleiros da Lâmina de Ébano,8087,0,0,2421,4,0
-8089,A Aliança do Repouso das Serpes,8087,0,0,2419,2,0
-8090,Kirin Tor,8087,0,0,2420,3,0
-8091,A Cruzada Argêntea,8087,0,0,2024,1,0
+8088,Cavaleiros da Lâmina de Ébano,8087,0,0,2421,3,0
+8089,A Aliança do Repouso das Serpes,8087,0,0,2419,1,0
+8090,Kirin Tor,8087,0,0,2420,2,0
+8091,A Cruzada Argêntea,8087,0,0,2024,0,0
 8093,Orgulhoso proprietário do Caneco Azul da CervaFest 2008.,0,1,8,0,0,0
 8094,Caneco Azul Cheio da Cervafest,8093,1,0,4079,2,2
 8095,Caneco Azul Cheio da Cervafest,8093,1,0,4081,4,2
@@ -15883,7 +15883,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 22526,Pandaren Tushui,22516,42000,0,19736,8,0
 22527,Tornar-se exaltado por 55 facções.,0,0,4,0,0,0
 22528,,22527,55,0,982,0,1
-22529,Primeirão! Embaixador Pandaren,0,1,8,0,0,0
+22529,Primeirão! Embaixador Pandaren,0,1,4,0,0,0
 22530,Embaixador Pandaren (H),22529,1,0,19737,0,2
 22531,Embaixador Pandaren (A),22529,1,0,19738,1,2
 22532,"Alcançar 75 pontos de perícia em uma categoria ""Pandária"" de uma profissão.",0,1,8,0,0,0
@@ -122798,3 +122798,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237855,,233450,1,0,119970,9,0
 237856,,233450,1,0,119971,10,0
 237857,,233450,1,0,119972,11,0
+238229,Perícia de Combate Desarmado treinada até o nível 400,6318,400,1,167,1,0
+238232,Embaixador Pandaren (H),22529,1,1,19737,2,2
+238233,Embaixador Pandaren (A),22529,1,1,19738,3,2
+238234,A Aliança do Repouso das Serpes,8087,0,1,2419,4,2
+238235,O Kirin Tor,8087,0,1,2420,5,2
+238236,Cavaleiros da Lâmina de Ébano,8087,0,1,2421,6,2
+238237,A Cruzada Argêntea,8087,0,1,2024,7,2

@@ -405953,6 +405953,7 @@ Verringert außerdem die Bewegungsgeschwindigkeit von Nahkampfangreifern $232559
 1217054,,,
 1217055,,$@spelldesc1215732,"Hat eine |cFFFFFFFFSiegesserie!|r geopfert, um die kritische Trefferchance um $w1% zu erhöhen."
 1217068,,,
+1217070,,,
 1217078,,$@spelldesc1215720,Schaden von 'Tötung' während einer|cFFFFFFFF Siegesserie!|r um $w1% erhöht.
 1217079,,,
 1217083,,"Lockenstock wirft mehrere Landminen in den Raum. Der Kontakt mit einem Fußblaster löst eine '$@spellname1216406' aus und lässt ein '$@spellname1218342' in den auslösenden Spielercharakter eindringen. Darüber hinaus explodieren diese reaktiven Minen bei Kontakt mit anderen Erfindungen oder per '$@spellname466235', was eine '$@spellname1216406' auslöst.",
@@ -427454,7 +427455,9 @@ Erhöht den Schaden Eures nächsten Einsatzes von 'Arkanbeschuss' um $1242974s1%
 1244070,,Das Wirken von 'Schild des Rächers' lässt 'Weihe' seinen Schaden und seine Heilung sofort mit einer Effektivität von $s1% wiederholen.,
 1244071,,"Durchwühlt die Kiste, um Eure Zolllampe aus Tazavesh zu finden.
 ",Hält eine Lampe.
-1244072,,Sammelt $s1 Stoff.,
+1244072,,"Ihr könnt keine weiteren identifizierten Tränke tragen.
+
+Sammelt $s1 $@spellname1263882.",
 1244073,,"Durchwühlt die Kiste, um etwas zu finden, das Ihr nicht finden sollt.
 ",Wie ist das denn hierher gekommen?
 1244074,,"Durchwühlt die Kiste, um ein Artefakt mit geheimnisvollen Kräften zu finden.",Denkt über den Würfel nach.
@@ -429317,9 +429320,9 @@ Drückt den Knopf noch mal."
 
 Wenn Ihr darüber lauft, werdet Ihr geheilt und erleidet $1246345d lang $1246345s1% weniger Schaden.","Brann kann einen Phasenbluttrank abwerfen. Wenn Ihr darüber lauft, werdet Ihr geheilt und erleidet $1246345d lang $1246345s1% weniger Schaden."
 1246347,,+$s1 Macht,+$s1 Macht
-1246348,,"When $@spellname1253255 mitigates an attack within $1333222d, you suffer no damage and retaliate with a heavy strike inflicting damage and stunning enemies within $1333224A1 yards for $1333224d.
+1246348,,"Wenn '$@spellname1253255' innerhalb von $1333222d einen Angriff abwehrt, erleidet Ihr keinen Schaden und rächt Euch mit einem schweren Angriff, der Gegnern innerhalb von $1333224A1 Metern Schaden zufügt und sie $1333224d lang betäubt.
 
-May only occur every $1333221d.",
+Kann nur einmal alle $1333221d auftreten.",
 1246349,,"Die durch 'Leerenverbindung' verbundenen Kreaturen teilen sich ihre Lebenskraft. Wenn eine dieser Kreaturen Schaden erleidet, wird er über die Verbindung auf die anderen kopiert.",Alleria und ihr Risssimulakrum kopieren ihren erlittenen Schaden gegenseitig.
 1246350,,"Die durch 'Leerenverbindung' verbundenen Kreaturen teilen sich ihre Lebenskraft. Wenn eine dieser Kreaturen Schaden erleidet, wird er über die Verbindung auf die anderen kopiert.",Alleria und ihr Risssimulakrum kopieren ihren erlittenen Schaden gegenseitig.
 1246351,,"Wenn Ihr einen Gegner angreift, habt Ihr eine Chance, einen Sandsturm zu entfesseln, der Gegnern in der Nähe die Sicht nimmt.","Wenn Ihr einen Gegner angreift, habt Ihr eine Chance, einen Sandsturm zu entfesseln, der Gegnern in der Nähe die Sicht nimmt."
@@ -429579,7 +429582,7 @@ Solange Ihr von einem astralen Werkzeug erfüllt seid, erhaltet Ihr während ein
 1246671,,,
 1246672,,,
 1246673,,Füllt Euren Fokus vollständig wieder auf.,
-1246674,,Kugeln der Lebenskraft gewähren Euch $s1 zusätzliche Gesundheit.,Kugeln der Lebenskraft gewähren Euch $s1 zusätzliche Gesundheit.
+1246674,,Pro $s1 besiegter Silber- oder Goldgegner erscheint eine Fokuskugel in der Nähe.,
 1246675,,,
 1246676,,Kugeln der Lebenskraft gewähren $s1 Fokus.,Kugeln der Lebenskraft gewähren $s1 Fokus.
 1246677,,Kugeln der Lebenskraft gewähren $1240148d lang $1240148s1% mehr Schaden.,Kugeln der Lebenskraft gewähren $1240148d lang $1240148s1% mehr Schaden.
@@ -431854,11 +431857,11 @@ Anschließend strahlt er weiterhin Energie aus und verursacht alle $1259900t1 Se
 1249346,,,
 1249347,,Maximale Energie um $s1 erhöht.,
 1249348,,Maximale Energie um $s1 erhöht.,
-1249349,,Maximaler Fokus um $s1 erhöht.,
-1249350,,Maximaler Fokus um $s1 erhöht.,
-1249351,,Maximaler Fokus um $s1 erhöht.,
-1249352,,Maximaler Fokus um $s1 erhöht.,
-1249353,,Maximaler Fokus um $s1 erhöht.,
+1249349,,Maximaler Fokus um ${$s1/10} erhöht.,
+1249350,,Maximaler Fokus um ${$s1/10} erhöht.,
+1249351,,Maximaler Fokus um ${$s1/10} erhöht.,
+1249352,,Maximaler Fokus um ${$s1/10} erhöht.,
+1249353,,Maximaler Fokus um ${$s1/10} erhöht.,
 1249354,,Macht um $s1 erhöht.,
 1249355,,Macht um $s1 erhöht.,
 1249356,,Macht um $s1 erhöht.,
@@ -431929,8 +431932,8 @@ Anschließend strahlt er weiterhin Energie aus und verursacht alle $1259900t1 Se
 1249431,,"Ihr belebt gefallene Verbündete $s1% schneller wieder, und Eure gesamte Gruppe stellt vollständig Energie und Fokus wieder her, nachdem ein zusätzliches Leben aufgebraucht wurde.",
 1249432,,,
 1249433,,$@spelldesc1249423,
-1249434,,"Während Eure $@spellname1319322 verbraucht ist, wird Eure normale Bewegungsgeschwindigkeit um $1249435s1% erhöht.",
-1249435,,,
+1249434,,"Wenn ihr weniger als $s1% Gesundheit habt, wird Eure Bewegungsgeschwindigkeit um $1249435s1% erhöht und die Abklingzeit von '$@spellname1217201' um ${$1249435s2/-1000}.1 Sek. verringert.",
+1249435,,$@spelldesc1249434,
 1249449,,,
 1249453,,,
 1249454,,"Pargoth entlädt eine Welle überhitzten Sternenstaubs, fügt Spielercharakteren innerhalb von $A1 Metern $s1 kosmischen Schaden zu, verschleudert mehrere Sternensplitter und hinterlässt '$@spellname1237696'.",
@@ -438017,7 +438020,6 @@ Ihr könnt diese Fähigkeit erneut aktivieren, um sie vorzeitig zu beenden.
 1257171,,,
 1257172,,,
 1257173,,,
-1257174,,,
 1257175,,"Ein Schatten wird in die Welt gerufen, der Spielercharakteren innerhalb von $a1 Metern um den Einschlagsort $s1 Schattenschaden zufügt.",
 1257176,,,
 1257177,,Versteckt den Zaubernden. Wird bei Beginn des Kampfes entfernt.,Versteckt sich in den Schatten.
@@ -445175,6 +445177,8 @@ Jeder Segen gewährt $w1% erhöhte Heilung und Schaden. Beim Erreichen von $w6 w
 Jeder Segen gewährt $s1% erhöhte Heilung und Schaden. Beim Erreichen von $s6 wandelt Euer Gefährte $s2% seiner aktuellen Gesundheit in einen Absorptionsschild um, der Segensboni erhöht, während er aktiv ist.","Euer Gefährte hat eine Chance, über den Kampf und das Töten von Gegnern einen Segen des Sanktums zu erhalten. Elitegegner gewähren $w4, normale Gegner $w3.
 
 Jeder Segen gewährt $w1% erhöhte Heilung und Schaden. Beim Erreichen von $w6 wandelt Euer Gefährte $w2% seiner aktuellen Gesundheit in einen Absorptionsschild um, der Segensboni erhöht, während er aktiv ist."
+1265920,,$@spelldesc1256150,
+1265921,,$@spelldesc1256150,
 1265923,,,
 1265924,,"Der Einsatz von 'Seelenbombe' hüllt Euch für $263648d in einen Schild, der ${$MHP*$s1/100} Schaden absorbiert, plus ${$MHP*$s2/100} für jedes verbrauchte Seelenfragment",
 1265925,,,
@@ -445182,6 +445186,7 @@ Jeder Segen gewährt $w1% erhöhte Heilung und Schaden. Beim Erreichen von $w6 w
 1265927,,$@spelldesc321708,
 1265928,,"Ihr fordert Euren Geist zurück und seid von Entschlossenheit erfüllt, was Euren verursachten Schaden $d lang um $s1% erhöht. Dieser Effekt ist bis zu 3-mal stapelbar. ",Schaden um $s1% erhöht.
 1265929,,$@spelldesc1264990,
+1265930,,$@spelldesc1256150,
 1265931,,$@spelldesc1265863,"$w2 $LGeschoss:Geschosse; im Ärmel. Wenn Ihr $1265863s2 Geschosse versteckt habt, werden diese bei Eurem nächsten Einsatz von 'Zwischen die Augen' verbraucht. Dieser kostet keine Energie, erzeugt $1279356s1 Combopunkte und schließt sofort die eigene Abklingzeit ab."
 1265932,,"$?c2[Erhöht den Schaden von 'Froststoß' um $s1% und den Schaden von 'Unaufhaltbarer Gletscher' um $s2%.
 
@@ -445281,6 +445286,12 @@ Heilt den Zaubernden um $s3% seiner maximalen Gesundheit.
 1266026,,,
 1266027,,$@spelldesc1265958,
 1266028,,,
+1266029,,$@spelldesc1256150,
+1266030,,$@spelldesc1256150,
+1266031,,$@spelldesc1256150,
+1266032,,$@spelldesc1256150,
+1266033,,$@spelldesc1256150,
+1266034,,$@spelldesc1256150,
 1266035,,$@spelldesc1256150,
 1266036,,$@spelldesc1256150,
 1266037,,$@spelldesc1256150,
@@ -451002,6 +451013,9 @@ Verursacht alle $T2 Sek. $s2 Arkanschaden."
 1276487,,Ein letzter Funke brennt in der dunkelsten Nacht.,Ermutigt.
 1276488,,$@spelldesc1264809,
 1276489,,Fügt diese Dekoration zu Eurer Haustruhe hinzu.,
+1276492,,Fügt diese Dekoration zu Eurer Haustruhe hinzu.,
+1276493,,Fügt diese Dekoration zu Eurer Haustruhe hinzu.,
+1276494,,Fügt diese Dekoration zu Eurer Haustruhe hinzu.,
 1276495,,,
 1276497,,,
 1276498,,,
@@ -470462,7 +470476,7 @@ Verursacht alle $t2 Sek. $s2 Naturschaden."
 1308116,,$@spelldesc1308113,
 1308119,,,
 1308120,,,
-1308121,,,
+1308121,,Inflicts $s1 damage to all players.,
 1308122,,$@spelldesc1291404,
 1308123,,$@spelldesc1291404,
 1308124,,,
@@ -471857,9 +471871,6 @@ Möchtet Ihr wirklich fortfahren?",
 ",
 1311846,,,
 1311847,,,
-1311848,,,
-1311849,,,
-1311850,,,
 1311852,,,
 1311853,,,
 1311854,,,
@@ -472616,7 +472627,6 @@ Bewegungsgeschwindigkeit um $s3% erhöht."
 1314353,,"Richtet Gegner, bei denen es sich nicht um Bosse handelt, mit weniger als 20% Gesundheit hin.","Richtet Gegner, bei denen es sich nicht um Bosse handelt, mit weniger als 20% Gesundheit hin."
 1314355,,$@spelldesc1291580,
 1314357,,,
-1314358,,,
 1314360,,,
 1314361,,Fügt diese Dekoration zu Eurer Haustruhe hinzu.,
 1314363,,,
@@ -472812,6 +472822,7 @@ Immun gegen Kontrollverlusteffekte."
 1314884,,$@spelldesc269231,
 1314885,,$@spelldesc269231,
 1314903,,,
+1314905,,,
 1314906,,,
 1314909,,,
 1314910,,"Im Labyrinth lassen sich vier Loageistleitungen finden. Interagiert Ihr mit einer davon, erhalten alle Gruppenmitglieder einen mächtigen, temporären Bonus.",
@@ -473380,7 +473391,7 @@ Durch '$@spellname1315732' erlittener Schaden um $s2% erhöht."
 
 Dieser Angriff bevorzugt Silbergegner mit der höchsten verbleibenden Gesundheit.",
 1316411,,,
-1316412,,$@spelldesc443471,Critical Strike chance increased by $w1%.
+1316412,,$@spelldesc443471,Kritische Trefferchance um $w1% erhöht.
 1316413,,$@spelldesc443471,Verursacht alle $t1 Sek. $w1 Naturschaden.
 1316415,,"Der zweite Angriff von '$@spellname1289204' belegt eines Eurer Ziele mit '$@spellname1316415', was $1316413d lang Schaden zufügt. 
 
@@ -473404,9 +473415,6 @@ Meisterschaft um $w3 erhöht."
 1316440,,$@spelldesc1316444,
 1316441,,,
 1316444,,"Eure '$@spellname1283305', die auf einen Gegner treffen, entfesseln einen Hagel über diesem, der in einem kleinen Bereich Schaden verursacht. Der Schaden wird auf Basis der Distanz erhöht, die die Spinne vor ihrer Explosion zurückgelegt hat.",
-1316445,,$@spelldesc436573,Absorbiert $w1 Schaden.
-1316446,,,
-1316447,,,
 1316448,,'$@spellname1283305' reduziert den von Gegnern verursachten Schaden um $1332196s2% und reduziert deren Bewegungsgeschwindigkeit $1332196d lang deutlich.,
 1316449,,$@spelldesc432442,
 1316450,,$@spelldesc432442,"Angreifer erleiden Feuerschaden.
@@ -473415,9 +473423,6 @@ Tempo um $w3 erhöht."
 1316451,,"Eure Fähigkeiten haben eine Chance, Euch einen feurigen Schild zu gewähren, der $s2 Schaden absorbiert. Solange der Schild besteht, erleiden Angreifer $s1 Feuerschaden und Euer Tempo ist um $s3 erhöht.",
 1316452,,$@spelldesc1316453,
 1316453,,"Wenn 'Euphorie' einen Gegner tötet, bricht dieser in Flammen aus, was Gegnern in der Nähe Schaden zufügt und Verbündeten innerhalb von $1328135A1 Metern eine Barriere in Höhe von $1328135s1% gewährt.",
-1316454,,$@spelldesc1316457,
-1316455,,,
-1316456,,$@spelldesc1316457,
 1316458,,$@spelldesc1316460,
 1316459,,$@spelldesc1316460,"Gegner innerhalb von $1316458A1 Metern erleiden $w3 Feuerschaden, wenn dieser Gegner getötet wird."
 1316460,,"'$@spellname1290151' belegt Gegner mit '$@spellname1249270', wodurch $1316459s1% des von Euch verursachten Schadens und $1316459s2% des von Euren Verbündeten verursachten Schadens angehäuft werden.
@@ -473992,9 +473997,9 @@ Ihr solltet umkehren, bevor noch etwas Schlimmes passiert."
 
 When you strike enemies with Bubbling Cauldron, Winter Spiders, or Moonlight Ravens, your Coven will attack those enemies with a similar spell.
 ",
-1318892,,"Channel Divine Punishment against the nearest enemy for $d, becoming immune to damage, and inflicting damage to them every $1318940t1 sec.
+1318892,,"Kanalisiert $d lang 'Göttliche Bestrafung' auf den nächsten Gegner, werdet immun gegen Schaden und fügt ihm alle $1318940t1 Sek. Schaden zu.
 
-When the duration ends, you leap at the targeted enemy and inflict heavy damage against all enemies within $1285189A1 yards.",
+Nach Ende der Dauer springt Ihr auf einen anvisierten Gegner und fügt allen Gegnern innerhalb von $1285189A1 Metern schweren Schaden zu.",
 1318893,,,
 1318896,,,
 1318898,,,
@@ -474086,7 +474091,7 @@ Erlittener Schaden durch '$@spellname1297338' um $s2% erhöht."
 1319312,,,
 1319315,,,
 1319318,,$@spelldesc1290336,Betäubt.
-1319322,,Absorbs damage. Refreshes after combat.,
+1319322,,Absorbiert Schaden. Wird nach dem Kampf zurückgesetzt.,
 1319337,,Schutzwert um $s1 erhöht.,
 1319338,,,
 1319346,,Sammelt die Vorlagen des gewöhnlichen Samtgewands des Reisenden.,
@@ -474297,7 +474302,7 @@ In Tintengrab ausgewählte Ermächtigungen bleiben zwischen Durchläufen erhalte
 1320550,,$@spelldesc1307490,Anvisiert!
 1320553,,,
 1320566,,,
-1320570,,Ihr habt das letzte Kapitel erreicht.,
+1320570,,Letzte Gelegenheit.,
 1320584,,$@spelldesc1299249,
 1320585,,,
 1320592,,"Aktualisiert Euren Tiefenbot 7001, wodurch das Labyrinth von Kindo'jan zu dessen Reisematrix hinzugefügt wird.",
@@ -474901,7 +474906,7 @@ $s2% erhöht."
 1326512,,$@spelldesc1249281,
 1326518,,,
 1326525,,$@spelldesc1223012,
-1326529,,"When you $@spellname1217201, your next $@spellname1295429 within $1326511d inflicts $1326512s1% increased damage and generates $1326512s2 energy.",
+1326529,,"Wenn Ihr '$@spellname1217201' einsetzt, verursacht Euer nächster Einsatz von '$@spellname1295429' innerhalb von $1326511d $1326512s1% mehr Schaden und erzeugt $1326512s2 Energie.",
 1326531,,$@spelldesc1223012,
 1326537,,,
 1326542,,,
@@ -474913,12 +474918,12 @@ $s2% erhöht."
 1326602,,$@spelldesc1276377,Anvisiert!
 1326630,,Sammelt die Vorlagen dieses Rüstungssets.,
 1326631,,,
-1326683,,Spending focus causes your next $@spellname1295429 to drop $s1 mines along your path that last for $1283529d. Mines inflict damage and reduce enemy movement speed for $1283552d.,
+1326683,,"Das Verbrauchen von Fokus sorgt dafür, dass durch Euren nächsten Einsatz von '$@spellname1295429' entlang Eures Weges $s1 Minen fallen gelassen werden, die $1283529d lang bestehen bleiben. Minen fügen Gegnern Schaden zu und verringern $1283552d lang ihre Bewegungsgeschwindigkeit.",
 1326688,,$@spelldesc1326683,Euer nächster Einsatz von '$@spellname1295429' lässt Minen entlang Eures Weges fallen.
 1326721,,$@spelldesc1326683,
-1326743,,"$@spellname1224105 costs $s2 less energy and now fires a single shot in a line, piercing enemies for heavy damage.
+1326743,,"'$@spellname1224105' kostet $s2 Energie weniger und verschießt nun einen einzelnen Schuss in einer Linie, der Gegner durchbohrt und ihnen schweren Schaden zufügt.
 
-$@spellname1224105 stuns the nearest enemy for $1326925d, preferring silver enemies.",
+'$@spellname1224105' betäubt den nächsten Gegner für $1326925d, wobei silberne Gegner bevorzugt werden.",
 1326755,,"|CFFFFFFFF$A1 Meter Rechteck|r
 
 Verschießt $s1 $lGeschoss:Geschosse;, was Gegner vor dem Spielercharakter durchbohrt und ihnen $1326861s1 Schaden zufügt.
@@ -474988,7 +474993,6 @@ Geschwächte Gegner haben eine um $1326942s1% erhöhte Chance, einen kritischen 
 1327008,,"Minenexplosionen sind $s1% größer und entkräften Gegner, was ihre Bewegungsgeschwindigkeit beträchtlich verringert.",
 1327024,,Nach $s2 Sek. tauchen Eure Minen aus dem Boden auf und verfolgen den nächsten Gegner innerhalb von $s3 Metern.,
 1327110,,,
-1327112,,,
 1327113,,,
 1327117,,"Ylska beschwört die Kräfte der wilden Wälder herauf.
 
@@ -475057,7 +475061,7 @@ Verwendet Ihr feindselige Aktionen oder Gestaltwandel, während Ihr Jan'alais Tr
 1327749,,$@spelldesc1316487,
 1327760,,'$@spellname1256367' hält ${$s1/1000} Sek. länger an und verursacht für jede aktive Sonne $1327761s2% mehr Schaden.,
 1327761,,$@spelldesc1327760,Erhöht den Schaden von 'Zorn des Lichts' um $w1%.
-1327766,,"$@spellname1290151 consumes up to $s1 more energy to inflict up to $s2% more damage, and knocks enemies away.",
+1327766,,"'$@spellname1290151' verbraucht bis zu $s1 mehr Energie, um bis zu $s2% mehr Schaden zu verursachen, und stößt Gegner weg.",
 1327776,,$@spelldesc1327766,
 1327777,,$@spelldesc1310712,Ziel von '$@spellname1310712'!
 1327779,,$@spelldesc1327766,
@@ -475204,7 +475208,7 @@ Kröten bevorzugen Silbergegner mit der höchsten verbleibenden Gesundheit.",
 1329491,,$@spelldesc1329461,
 1329562,,,
 1329570,,,
-1329613,,"Wirkt automatisch '$@spellname1296120' auf einen Gegner, der Euch trifft, während '$@spellname1253255' auf Euch aktiv ist. Kann nur einmal alle $proccooldown Sek. auftreten.",
+1329613,,"Wirkt automatisch '$@spellname1296120' auf einen Gegner, der Euch trifft, während '$@spellname1253255' auf Euch aktiv ist.",
 1329626,,"Wenn Ihr die Kanalisierung von '$@spellname1283965' abschließt, wird der Zauber zu '$@spellname1329629' aufgewertet, wenn Ihr einem Gegner Schaden zugefügt.
 
 $@spellicon1329629 $@spellname1329629
@@ -475238,7 +475242,7 @@ Erlittener Schaden um $s2% erhöht."
 1330014,,,
 1330019,,,
 1330028,,Das Trinken eines Tranks lädt Eure ultimative Fähigkeit $?c1[($@spellname1318891) ]?c2[($@spellname1327914) ]?c3[($@spellname1318892) ][]um $s1% auf.,
-1330031,,Jeder in diesem Durchlauf getrunkene Trank erhöht Eure maximale Barriere um $s2 und Eure maximale Gesundheit um $s4.,
+1330031,,Jeder in diesem Durchlauf getrunkene Trank erhöht Eure maximale Barriere um $s2 und Eure maximale Gesundheit um $s4. Bis zu $s5-mal stapelbar.,
 1330057,,,
 1330061,,,
 1330064,,,
@@ -475328,9 +475332,7 @@ $@spelldesc1331313",
 
 $@spellicon1331579$@spellname1331579
 $@spelldesc1331579",
-1331597,,"Pro $s1 Energie, die von Schaden verursachenden Fähigkeiten verbraucht wird, erscheint für kurze Zeit eine Fokuskugel. Durch das Aufsammeln dieser Kugel wird ${$s3/10} Fokus wiederhergestellt.
-
-Dieser Effekt tritt nur im Kampf auf.",
+1331597,,"Pro $s1 Energie, die im Kampf verbraucht wird, erscheint für kurze Zeit eine Fokuskugel. Durch das Aufsammeln dieser Kugel wird ${$s3/10} Fokus wiederhergestellt.",
 1331600,,$@spelldesc1331597,
 1331603,,$@spelldesc1331597,
 1331604,,,
@@ -475433,28 +475435,28 @@ Eine Reihe von 3 Angriffen, die Gegnern vor dem Spielercharakter Schaden zufügt
 Der letzte Angriff verursacht |CFF00CC24höheren Schaden.|r
 
 |CFFe6cc80""Die Klinge eines Retters gehärtet im Blut von Alpträumen.""|r",
-1332605,,"$@spellname1254039's range is extended by $s2 yards, and it staggers enemies for longer.",
+1332605,,Die Reichweite von '$@spellname1254039' ist um $s2 Meter erhöht und es bringt Gegner länger ins Taumeln.,
 1332607,,,
 1332627,,,
-1332628,,"If an enemy strikes where you were within $1332630d after using $@spellname1283542, inflict $1332640s10% additional damage and gain immunity for $1332640d. ",
+1332628,,"Wenn ein Gegner innerhalb von $1332630d nach Einsatz von '$@spellname1283542' dort angreift, wo Ihr Euch befunden habt, verursacht Ihr $1332640s10% zusätzlichen Schaden und erhaltet für $1332640d Immunität. ",
 1332630,,$@spelldesc1332628,
 1332631,,$@spelldesc1332628,
-1332640,,$@spelldesc1332628,Immune. Damage inflicted increased by $s10%.
+1332640,,$@spelldesc1332628,Immun. Verursachter Schaden um $s10% erhöht.
 1332652,,,
 1332654,,,
-1332903,,"$@spellname1253574 rounds ricochet to $s1 additional targets, dealing less damage with each bounce.",
-1332952,,"The primary target of $@spellname1328661 suffers damage every $1332954t1 sec until they die. The longer you empowered $@spellname1328661, the stronger this effect is.",
+1332903,,"Die Geschosse von '$@spellname1253574' prallen auf $s1 zusätzliche Ziele ab, wobei sie mit jedem Sprung weniger Schaden verursachen.",
+1332952,,"Das Primärziel von '$@spellname1328661' erleidet alle $1332954t1 Sek. Schaden, bis es stirbt. Je länger Ihr '$@spellname1328661' ermächtigt, desto stärker ist dieser Effekt.",
 1332954,,$@spelldesc1332952,
 1332968,,,
 1333093,,,
 1333146,,$@spelldesc1333161,
-1333161,,"Collecting Ducats, Vitality Orbs, or Focus Orbs causes your next $@spellname1296328 to flare, striking the primary target again for $s1% damage.",
-1333164,,$@spelldesc1333161,Your next $@spellname1296328 deals additional damage to the primary target.
+1333161,,"Das Sammeln von Dukaten, Kugeln der Lebenskraft und Fokuskugeln lässt Euren nächsten Einsatz von '$@spellname1296328' aufflammen, wodurch das Primärziel erneut $s1% Schaden erleidet.",
+1333164,,$@spelldesc1333161,Euer nächster Einsatz von '$@spellname1296328' fügt dem Primärziel zusätzlichen Schaden zu.
 1333172,,$@spelldesc1333161,
 1333182,,,
-1333209,,"Your |CFF00cc24movement speed is increased|r by $s2%, and your |CFF00cc24damage inflicted is increased|r by $s3%, but your |CFFffb2b2maximum Barrier is reduced|r by $s1.",
-1333213,,"When your Barrier breaks, your abilities that cost focus are free for $1333217d.",
-1333217,,$@spelldesc1333213,Spells that cost focus are free.
+1333209,,"Eure |CFF00cc24Bewegungsgeschwindigkeit|r ist um $s2% und der |CFF00cc24von Euch verursachte Schaden|r ist um $s3% erhöht, doch Eure |CFFffb2b2maximale Barriere|r ist um $s1 verringert.",
+1333213,,"Wenn Eure Barriere bricht, sind Eure Fähigkeiten, die Fokus kosten, $1333217d lang kostenlos.",
+1333217,,$@spelldesc1333213,"Zauber, die Fokus kosten, sind kostenlos."
 1333221,,$@spelldesc1246348,
 1333222,,$@spelldesc1246348,
 1333224,,$@spelldesc1246348,
@@ -475465,3 +475467,56 @@ Zudem beginnt Ihr die Erzählungen des Geschichtenerzählers nun mit einer zusä
 1333369,,,
 1333371,,,
 1333376,,,
+1333720,,$@spelldesc1249434,
+1333724,,,
+1333725,,,
+1333728,,,
+1333729,,,
+1333737,,,
+1333738,,,
+1333739,,,
+1333740,,,
+1333743,,Aktivieren von '$@spellname1224039' macht Euch kurzfristig immun gegen |CFF00cc24.|r,
+1333744,,,
+1333745,,,
+1333746,,$@spelldesc1333743,
+1333748,,,
+1333749,,Absorbieren von Schaden oder Verhindern von Schaden mit 'Schutz' lässt den Angreifer $s1% des verhinderten Schadens erleiden.,
+1333750,,,
+1333751,,$@spelldesc1333749,
+1333786,,Unheimliche Dornenranken graben sich durch die Erde und fügen Spielercharakteren innerhalb von $1258177a1 Metern um den Effektbereich $1258177s1 Schaden zu und stößt sie zurück.,
+1333787,,,
+1333788,,$@spelldesc1258180,
+1333789,,"$@spelldesc1258180
+",
+1333790,,"$@spelldesc1258180
+",
+1333823,,,
+1333893,,Stachelige Dornen durchbrechen den Boden unter Spielercharakteren und bleiben $1271161d lang bestehen. Spielercharaktere darin erleiden alle $1271161t1 Sek. $1271161s1 Schaden und haben eine um $1271161s2% verringerte Bewegungsgeschwindigkeit.,
+1333894,,,
+1333895,,$@spelldesc1301318,Fixiert!
+1333896,,$@spelldesc1283542,
+1334167,,,
+1334491,,,
+1334492,,,
+1334496,,,Von einer ungesehenen Hand beschützt.
+1334503,,,
+1334504,,,
+1334567,,,
+1334647,,,
+1334650,,,
+1334659,,,
+1334660,,,
+1334883,,,
+1334884,,,
+1334885,,,
+1334886,,,
+1334887,,,
+1334888,,,
+1334889,,,
+1334890,,,
+1334891,,,
+1334892,,,
+1334893,,,
+1334894,,,
+1334895,,,

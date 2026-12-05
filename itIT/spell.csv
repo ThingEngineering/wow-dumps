@@ -405913,6 +405913,7 @@ Inoltre, le spine riducono la velocità di movimento degli attaccanti del $23255
 1217054,,,
 1217055,,$@spelldesc1215732,|cFFFFFFFFSerie Vincente!|r sacrificata per aumentare la probabilità di critico del $w1%.
 1217068,,,
+1217070,,,
 1217078,,$@spelldesc1215720,|cFFFFFFFFSerie Vincente!|r in corso. Danni inflitti da Eliminazione aumentati del $w1%.
 1217079,,,
 1217083,,"Lockenstock lancia diverse mine di terra nella stanza. Calpestare una Saltapiedi attiva un'$@spellname1216406 e fa incastrare una $@spellname1218342 nel personaggio. Inoltre, le mine reattive denotano al contatto con altre Invenzioni o con un $@spellname466235, attivando un'$@spellname1216406.",
@@ -427423,7 +427424,9 @@ Aumenta i danni inflitti dal successivo Sbarramento Arcano del $1242974s1%.",
 1244070,,Lanciare Scudo del Vendicatore fa sì che Consacrazione infligga danni e fornisca cura istantaneamente al $s1% dell'efficacia.,
 1244071,,"Frugando nella cassa è possibile trovare la lampada doganale di Tazavesh.
 ",In possesso di una lampada.
-1244072,,Raccogli $s1 pezzi di stoffa.,
+1244072,,"Non è possibile tenere altre pozioni identificate.
+
+Ottieni $s1 $@spellname1263882.",
 1244073,,"Frugando nella cassa è possibile trovare qualcosa che non si dovrebbe.
 ",Come ha fatto ad arrivare fin qui?
 1244074,,Frugando nella cassa è possibile trovare un manufatto dal potere misterioso.,Esame del cubo.
@@ -429299,9 +429302,9 @@ Premi il pulsante di nuovo."
 
 Correre sopra la pozione rigenera salute e riduce i danni subiti del $1246345s1% per $1246345d.",Brann lancia una Pozione Sangue di Fase. Correre sopra la pozione rigenera salute e riduce i danni subiti del $1246345s1% per $1246345d.
 1246347,,+ $s1 potenza.,+ $s1 potenza.
-1246348,,"When $@spellname1253255 mitigates an attack within $1333222d, you suffer no damage and retaliate with a heavy strike inflicting damage and stunning enemies within $1333224A1 yards for $1333224d.
+1246348,,"Quando $@spellname1253255 mitiga i danni inflitti da un attacco entro $1333222d, non si subiscono danni e si risponde con un colpo pesante, che infligge danni e stordisce i nemici entro $1333224A1 m per $1333224d.
 
-May only occur every $1333221d.",
+Può verificarsi solo una volta ogni $1333221d.",
 1246349,,Le creature collegate dal Vincolo del Vuoto condividono la salute. I danni subiti da una di queste creature vengono copiati sulle altre creature collegate.,Danni subiti copiati tra Alleria e il suo Simulacro della Fenditura.
 1246350,,Le creature collegate dal Vincolo del Vuoto condividono la salute. I danni subiti da una di queste creature vengono copiati sulle altre creature collegate.,Danni subiti copiati tra Alleria e il suo Simulacro della Fenditura.
 1246351,,Attaccare un nemico fornisce una probabilità di scatenare una tempesta di sabbia che acceca i nemici vicini.,Attaccare un nemico fornisce una probabilità di scatenare una tempesta di sabbia che acceca i nemici vicini.
@@ -429561,7 +429564,7 @@ Venire infusi da un Attrezzo Etereo fornisce Bassa Gravità durante Disgregazion
 1246671,,,
 1246672,,,
 1246673,,Ripristina completamente il focus.,
-1246674,,I Globi della Vitalità rigenerano $s1 salute aggiuntiva.,I Globi della Vitalità rigenerano $s1 salute aggiuntiva.
+1246674,,Fa apparire un Globo del Focus ogni $s1 nemici Argento o Oro eliminati.,
 1246675,,,
 1246676,,I globi della vitalità forniscono $s1 focus.,$s1 focus ottenuto dai Globi della Vitalità.
 1246677,,I globi della vitalità aumentano i danni inflitti del $1240148s1% per $1240148d.,Danni inflitti aumentati del $1240148s1% per $1240148d dai globi della vitalità.
@@ -431838,11 +431841,11 @@ Quindi, continua a irradiare energia, infliggendo $1259903s1 danni da ombra aggi
 1249346,,,
 1249347,,Aumenta l'energia massima di $s1.,
 1249348,,Aumenta l'energia massima di $s1.,
-1249349,,Aumenta il focus massimo di $s1.,
-1249350,,Aumenta il focus massimo di $s1.,
-1249351,,Aumenta il focus massimo di $s1.,
-1249352,,Aumenta il focus massimo di $s1.,
-1249353,,Aumenta il focus massimo di $s1.,
+1249349,,Aumenta il focus massimo di ${$s1/10}.,
+1249350,,Aumenta il focus massimo di ${$s1/10}.,
+1249351,,Aumenta il focus massimo di ${$s1/10}.,
+1249352,,Aumenta il focus massimo di ${$s1/10}.,
+1249353,,Aumenta il focus massimo di ${$s1/10}.,
 1249354,,Potenza aumentata di $s1.,
 1249355,,Potenza aumentata di $s1.,
 1249356,,Potenza aumentata di $s1.,
@@ -431913,8 +431916,8 @@ Quindi, continua a irradiare energia, infliggendo $1259903s1 danni da ombra aggi
 1249431,,"Riporta in vita gli alleati caduti il $s1% più velocemente. Inoltre, Tutto il gruppo rigenera interamente energia e focus dopo aver consumato una vita aggiuntiva.",
 1249432,,,
 1249433,,$@spelldesc1249423,
-1249434,,"Quando $@spellname1319322 si esaurisce, la velocità di movimento aumenta del $1249435s1%.",
-1249435,,,
+1249434,,"Quando si ha meno del $s1% della salute massima, aumenta la velocità di movimento del $1249435s1% e riduce il tempo di recupero di $@spellname1217201 del ${$1249435s2/-1000}.1%.",
+1249435,,$@spelldesc1249434,
 1249449,,,
 1249453,,,
 1249454,,"Pargoth rilascia un'esplosione di polvere di stelle surriscaldata, infliggendo $s1 danni cosmici ai personaggi entro $A1 m, lanciando diverse Schegge Stellari e lasciando dietro di sé un $@spellname1237696.",
@@ -438004,7 +438007,6 @@ Attivare nuovamente l'abilità le mette fine in anticipo.
 1257171,,,
 1257172,,,
 1257173,,,
-1257174,,,
 1257175,,"Evoca un'ombra nel mondo, infliggendo $s1 danni da ombra ai personaggi entro $a1 m dal punto d'impatto.",
 1257176,,,
 1257177,,Nasconde l'incantatore alla vista. Si dissolve quando si entra in combattimento.,Nascosto nell'ombra.
@@ -445162,6 +445164,8 @@ Ogni Benedizione aumenta le cure fornite e i danni inflitti del $w1%. Al raggiun
 Ogni Benedizione aumenta le cure fornite e i danni inflitti del $s1%. Al raggiungimento di $s6 Benedizioni, il tuo compagno converte il $s2% della sua salute attuale in uno scudo che assorbe i danni subiti e aumenta i bonus forniti dalle Benedizioni finché è attivo.","Durante il combattimento o quando uccide i nemici, il tuo compagno ha una probabilità di ottenere delle Benedizioni del Santuario. I nemici d'élite ne forniscono $w4 mentre i nemici normali ne forniscono $w3.
 
 Ogni Benedizione aumenta le cure fornite e i danni inflitti del $w1%. Al raggiungimento di $w6 Benedizioni, il tuo compagno converte il $w2% della sua salute attuale in uno scudo che assorbe i danni subiti e aumenta i bonus forniti dalle Benedizioni finché è attivo."
+1265920,,$@spelldesc1256150,
+1265921,,$@spelldesc1256150,
 1265923,,,
 1265924,,"Bomba Spirituale protegge per $263648d con uno scudo che assorbe ${$MHP*$s1/100} danni subiti, aumentati di ${$MHP*$s2/100} per ogni Frammento dell'Anima consumato.",
 1265925,,,
@@ -445169,6 +445173,7 @@ Ogni Benedizione aumenta le cure fornite e i danni inflitti del $w1%. Al raggiun
 1265927,,$@spelldesc321708,
 1265928,,"Reclamare il proprio spirito riempie di determinazione, aumentando i danni inflitti del $s1% per $d. Si accumula fino a 3 volte. ",Danni inflitti aumentati del $s1%.
 1265929,,$@spelldesc1264990,
+1265930,,$@spelldesc1256150,
 1265931,,$@spelldesc1265863,"$w2 $Lproiettile nascosto:proiettili nascosti; nella manica. Dopo aver nascosto $1265863s2 proiettili, il successivo lancio di In Mezzo agli Occhi li consuma, azzerando il proprio costo in energia, fornendo $1279356s1 $lpunto:punti; combo e azzerando immediatamente il proprio tempo di recupero."
 1265932,,"$?c2[Aumenta i danni inflitti da Assalto del Gelo del $s1% e i danni inflitti da Avanzata Glaciale del $s2%.
 
@@ -445268,6 +445273,12 @@ Rigenera il $s3% della salute massima dell'incantatore.
 1266026,,,
 1266027,,$@spelldesc1265958,
 1266028,,,
+1266029,,$@spelldesc1256150,
+1266030,,$@spelldesc1256150,
+1266031,,$@spelldesc1256150,
+1266032,,$@spelldesc1256150,
+1266033,,$@spelldesc1256150,
+1266034,,$@spelldesc1256150,
 1266035,,$@spelldesc1256150,
 1266036,,$@spelldesc1256150,
 1266037,,$@spelldesc1256150,
@@ -450989,6 +451000,9 @@ $s2 danni da arcano inflitti ogni $T2 s."
 1276487,,Un'ultima scintilla brilla nella notte più buia.,Incoraggiato.
 1276488,,$@spelldesc1264809,
 1276489,,Aggiunge questa decorazione al tuo Forziere della Casa.,
+1276492,,Aggiunge questa decorazione al tuo Forziere della Casa.,
+1276493,,Aggiunge questa decorazione al tuo Forziere della Casa.,
+1276494,,Aggiunge questa decorazione al tuo Forziere della Casa.,
 1276495,,,
 1276497,,,
 1276498,,,
@@ -468778,7 +468792,7 @@ Danni da ombra subiti aumentati del $s1%."
 1305066,,L'incantatore scaglia verso una posizione casuale del veleno che persiste per $1305068d e infligge $1305067s1 danni da natura ogni $1305067t1 s ai nemici nell'area d'effetto.,
 1305067,,$@spelldesc1305066,$s1 danni da natura inflitti ogni $t1 s.
 1305068,,,
-1305069,,Evoca membri della Corte Fatata.,
+1305069,,Evoca dei membri della Corte Fatata.,
 1305071,,Permette di scegliere tra le abilità Esperto di Scariche e Successione Spirituale presso l'Altare della Corrosione.,Scelta possibile tra le abilità Esperto di Scariche e Successione Spirituale presso l'Altare della Corrosione.
 1305073,,,
 1305074,,$@spelldesc1308712,
@@ -470447,7 +470461,7 @@ $s2 danni da natura inflitti ogni $t2 s."
 1308116,,$@spelldesc1308113,
 1308119,,,
 1308120,,,
-1308121,,,
+1308121,,Inflicts $s1 damage to all players.,
 1308122,,$@spelldesc1291404,
 1308123,,$@spelldesc1291404,
 1308124,,,
@@ -471842,9 +471856,6 @@ Vuoi davvero continuare?",
 ",
 1311846,,,
 1311847,,,
-1311848,,,
-1311849,,,
-1311850,,,
 1311852,,,
 1311853,,,
 1311854,,,
@@ -472601,7 +472612,6 @@ Velocità di movimento aumentata del $s3%."
 1314353,,Giustizia i nemici che non sono boss con meno del 20% di salute.,Nemici che non sono boss con meno del 20% di salute giustiziati.
 1314355,,$@spelldesc1291580,
 1314357,,,
-1314358,,,
 1314360,,,
 1314361,,Aggiunge questa decorazione al tuo Forziere della Casa.,
 1314363,,,
@@ -472797,6 +472807,7 @@ Immune a effetti di controllo delle creature."
 1314884,,$@spelldesc269231,
 1314885,,$@spelldesc269231,
 1314903,,,
+1314905,,,
 1314906,,,
 1314909,,,
 1314910,,"È possibile trovare quattro Condotti dello Spirito Loa nel Labirinto. Interagirci fornisce a tutti i membri del gruppo benefici potenti, ma temporanei.",
@@ -473365,7 +473376,7 @@ $@spellname1316405 infligge danni a tutti i nemici affetti da un tuo effetto dan
 
 Questo attacco preferisce i nemici argentati con la maggior quantità di salute restante.",
 1316411,,,
-1316412,,$@spelldesc443471,Critical Strike chance increased by $w1%.
+1316412,,$@spelldesc443471,Probabilità di critico aumentata del $w1%.
 1316413,,$@spelldesc443471,$w1 danni da natura inflitti ogni $t1 s.
 1316415,,"Il secondo attacco in $@spellname1289204 applica $@spellname1316415 a uno dei bersagli, infliggendo danni per $1316413d.
 
@@ -473389,9 +473400,6 @@ Indice di maestria aumentato di $w3."
 1316440,,$@spelldesc1316444,
 1316441,,,
 1316444,,"Quando $@spellname1283305 si scontra con un nemico, gli scatena contro della grandine, infliggendo danni in una piccola area. Aumenta i danni inflitti in base alla distanza percorsa dal ragno prima dell'esplosione.",
-1316445,,$@spelldesc436573,$w1 danni subiti assorbiti.
-1316446,,,
-1316447,,,
 1316448,,$@spellname1283305 riduce i danni inflitti dai nemici del $1332196s2% e ne riduce la velocità di movimento per $1332196d.,
 1316449,,$@spelldesc432442,
 1316450,,$@spelldesc432442,"Danni da fuoco inflitti agli attaccanti.
@@ -473400,9 +473408,6 @@ Indice di celerità aumentato di $w3."
 1316451,,"Le abilità hanno una probabilità di attivare uno scudo infuocato che assorbe $s2 danni subiti. Finché lo scudo persiste, gli attaccanti subiscono $s1 danni da fuoco e l'indice di celerità aumenta di $s3.",
 1316452,,$@spelldesc1316453,
 1316453,,"Quando Estasi uccide un nemico, questo erompe in fiamme, infliggendo danni ai nemici vicini e fornendo una barriera che assorbe il $1328135s1% dei danni subiti agli alleati entro $1328135A1 m.",
-1316454,,$@spelldesc1316457,
-1316455,,,
-1316456,,$@spelldesc1316457,
 1316458,,$@spelldesc1316460,
 1316459,,$@spelldesc1316460,"Alla morte, $w3 danni da fuoco inflitti ai nemici entro $1316458A1 m."
 1316460,,"$@spellname1290151 applica $@spellname1249270 ai nemici, accumulando il $1316459s1% dei danni inflitti da te e il $1316459s2% dei danni inflitti dai tuoi alleati.
@@ -473977,9 +473982,9 @@ Meglio tornare indietro prima che accada qualcosa di brutto."
 
 When you strike enemies with Bubbling Cauldron, Winter Spiders, or Moonlight Ravens, your Coven will attack those enemies with a similar spell.
 ",
-1318892,,"Channel Divine Punishment against the nearest enemy for $d, becoming immune to damage, and inflicting damage to them every $1318940t1 sec.
+1318892,,"Canalizza Punizione Divina contro il bersaglio più vicino per $d, diventando immune ai danni e infliggendogli danni ogni $1318940t1 s.
 
-When the duration ends, you leap at the targeted enemy and inflict heavy damage against all enemies within $1285189A1 yards.",
+Al termine, balza verso il nemico bersaglio e infligge ingenti danni a tutti i nemici entro $1285189A1 m.",
 1318893,,,
 1318896,,,
 1318898,,,
@@ -474071,7 +474076,7 @@ Danni inflitti da $@spellname1297338 aumentati del $s2%."
 1319312,,,
 1319315,,,
 1319318,,$@spelldesc1290336,Stordito.
-1319322,,Absorbs damage. Refreshes after combat.,
+1319322,,Assorbe danni subiti. Si rinnova dopo il combattimento.,
 1319337,,Aumenta il valore di Guardia di $s1.,
 1319338,,,
 1319346,,Ottieni gli aspetti dell'equipaggiamento del set Abiti Comuni di Velluto del Viaggiatore.,
@@ -474282,7 +474287,7 @@ I potenziamenti scelti a Fossalieve persistono tra le sessioni.",
 1320550,,$@spelldesc1307490,Selezionato come bersaglio!
 1320553,,,
 1320566,,,
-1320570,,Sei al tuo ultimo capitolo.,
+1320570,,Ultima possibilità.,
 1320584,,$@spelldesc1299249,
 1320585,,,
 1320592,,"Aggiorna il tuo Scorribot 7001, aggiungendo il Labirinto di Kindo'jan alla sua matrice di destinazione.",
@@ -474885,7 +474890,7 @@ $s2%."
 1326512,,$@spelldesc1249281,
 1326518,,,
 1326525,,$@spelldesc1223012,
-1326529,,"When you $@spellname1217201, your next $@spellname1295429 within $1326511d inflicts $1326512s1% increased damage and generates $1326512s2 energy.",
+1326529,,"Quando si è sotto l'effetto di $@spellname1217201, il successivo lancio di $@spellname1295429 entro $1326511d infligge il $1326512s1% di danni aggiuntivi e genera $1326512s2 energia.",
 1326531,,$@spelldesc1223012,
 1326537,,,
 1326542,,,
@@ -474897,12 +474902,12 @@ $s2%."
 1326602,,$@spelldesc1276377,Selezionato come bersaglio!
 1326630,,Ottieni gli aspetti dell'equipaggiamento di questo set.,
 1326631,,,
-1326683,,Spending focus causes your next $@spellname1295429 to drop $s1 mines along your path that last for $1283529d. Mines inflict damage and reduce enemy movement speed for $1283552d.,
+1326683,,Il consumo di focus fa sì che il successivo lancio di $@spellname1295429 rilasci $s1 mine lungo la traiettoria che durano $1283529d. Le mine infliggono danni e riducono la velocità di movimento del nemico per $1283552d.,
 1326688,,$@spelldesc1326683,Rilascio di mine lungo la traiettoria del successivo lancio di $@spellname1295429.
 1326721,,$@spelldesc1326683,
-1326743,,"$@spellname1224105 costs $s2 less energy and now fires a single shot in a line, piercing enemies for heavy damage.
+1326743,,"$@spellname1224105 costa $s2 energia in meno e ora spara un colpo solo lungo una linea, attraversando i nemici e infliggendo ingenti danni.
 
-$@spellname1224105 stuns the nearest enemy for $1326925d, preferring silver enemies.",
+$@spellname1224105 stordisce il nemico più vicino per $1326925d, preferendo i nemici argentati.",
 1326755,,"|CFFFFFFFFRettangolo di $A1 m|r
 
 Spara $s1 $lproiettile:proiettili;, trapassando i nemici frontali e infliggendo $1326861s1 danni.
@@ -474972,7 +474977,6 @@ I nemici indeboliti hanno una probabilità aggiuntiva del $1326942s1% di subire 
 1327008,,"Le detonazioni delle mine sono il $s1% più grandi e debilitano i nemici, riducendone significativamente la velocità di movimento.",
 1327024,,"Dopo $s2 s, le mine emergono dal terreno e seguono il nemico più vicino entro $s3 m.",
 1327110,,,
-1327112,,,
 1327113,,,
 1327117,,"Ylska invoca il potere dei boschi selvaggi.
 
@@ -475041,7 +475045,7 @@ Rilascio della Lacrima di Jan'alai in caso di azioni ostili o mutamento di forma
 1327749,,$@spelldesc1316487,
 1327760,,$@spellname1256367 dura ${$s1/1000} s in più e infligge il $1327761s2% di danni in più per ogni sole attivo.,
 1327761,,$@spelldesc1327760,Danni inflitti da Ira della Luce aumentati del $w1%.
-1327766,,"$@spellname1290151 consumes up to $s1 more energy to inflict up to $s2% more damage, and knocks enemies away.",
+1327766,,"$@spellname1290151 consuma fino a $s1 energia in più per infliggere fino al $s2% di danni in più, e respinge i nemici.",
 1327776,,$@spelldesc1327766,
 1327777,,$@spelldesc1310712,Bersaglio di $@spellname1310712!
 1327779,,$@spelldesc1327766,
@@ -475188,7 +475192,7 @@ Le rane preferiscono i nemici argentati con la maggiore quantità di salute rest
 1329491,,$@spelldesc1329461,
 1329562,,,
 1329570,,,
-1329613,,"Durante $@spellname1253255, subire un attacco da un nemico gli lancia automaticamente $@spellname1296120 contro. Può attivarsi solo una volta ogni $proccooldown s.",
+1329613,,"Durante $@spellname1253255, subire un attacco da un nemico gli lancia automaticamente $@spellname1296120 contro.",
 1329626,,"Al termine della canalizzazione di $@spellname1283965, l'abilità si potenzia in $@spellname1329629 se hai inflitto danni a un nemico.
 
 $@spellicon1329629 $@spellname1329629
@@ -475222,7 +475226,7 @@ $s2%."
 1330014,,,
 1330019,,,
 1330028,,Bere una Pozione ricarica l'Abilità Suprema$?c1[($@spellname1318891) ]?c2[($@spellname1327914) ]?c3[($@spellname1318892) ][]del $s1%.,
-1330031,,La Barriera massima aumenta di $s2 e la salute massima aumenta di $s4 per ogni Pozione bevuta in questa sessione.,
+1330031,,"La Barriera massima aumenta di $s2 e la salute massima aumenta di $s4 per ogni Pozione bevuta in questa sessione, fino a un massimo di $s5.",
 1330057,,,
 1330061,,,
 1330064,,,
@@ -475312,9 +475316,7 @@ $@spelldesc1331313",
 
 $@spellicon1331579$@spellname1331579
 $@spelldesc1331579",
-1331597,,"Ogni $s1 energia consumata dalle abilità d'attacco compare un Globo del Focus per breve tempo. Raccogliere il globo ripristina ${$s3/10} focus.
-
-Si verifica solo in combattimento.",
+1331597,,Ogni $s1 energia consumata in combattimento fa apparire un Globo del Focus per un breve periodo. Raccogliere questo Globo ripristina ${$s3/10} focus.,
 1331600,,$@spelldesc1331597,
 1331603,,$@spelldesc1331597,
 1331604,,,
@@ -475417,28 +475419,28 @@ Una sequenza di 3 attacchi che infligge danni ai nemici frontali e |CFFFFb2b2imm
 L'attacco finale infligge |CFF00CC24danni aggiuntivi.|r
 
 |CFFe6cc80""La lama di un salvatore temprata nel sangue degli incubi.""|r",
-1332605,,"$@spellname1254039's range is extended by $s2 yards, and it staggers enemies for longer.",
+1332605,,Estende la portata di $@spellname1254039 di $s2 m e fa barcollare più a lungo i nemici.,
 1332607,,,
 1332627,,,
-1332628,,"If an enemy strikes where you were within $1332630d after using $@spellname1283542, inflict $1332640s10% additional damage and gain immunity for $1332640d. ",
+1332628,,"Se un nemico colpisce la posizione in cui ti trovavi entro $1332630d dall'uso di $@spellname1283542, i danni inflitti aumentano del $1332640s10% e ottieni immunità per $1332640d. ",
 1332630,,$@spelldesc1332628,
 1332631,,$@spelldesc1332628,
-1332640,,$@spelldesc1332628,Immune. Damage inflicted increased by $s10%.
+1332640,,$@spelldesc1332628,Immune. Danni inflitti aumentati del $s10%.
 1332652,,,
 1332654,,,
-1332903,,"$@spellname1253574 rounds ricochet to $s1 additional targets, dealing less damage with each bounce.",
-1332952,,"The primary target of $@spellname1328661 suffers damage every $1332954t1 sec until they die. The longer you empowered $@spellname1328661, the stronger this effect is.",
+1332903,,"I proiettili di $@spellname1253574 rimbalzano su $s1 bersagli aggiuntivi, infliggendo danni ridotti a ogni rimbalzo.",
+1332952,,"Infligge danni al bersaglio primario di $@spellname1328661 ogni $1332954t1 s fino alla morte. Più a lungo $@spellname1328661 è potenziato, più potente è l'effetto.",
 1332954,,$@spelldesc1332952,
 1332968,,,
 1333093,,,
 1333146,,$@spelldesc1333161,
-1333161,,"Collecting Ducats, Vitality Orbs, or Focus Orbs causes your next $@spellname1296328 to flare, striking the primary target again for $s1% damage.",
-1333164,,$@spelldesc1333161,Your next $@spellname1296328 deals additional damage to the primary target.
+1333161,,"Raccogliere Ducati, Globi della Vitalità o Globi del Focus fa sì che il lancio successivo di $@spellname1296328 esploda, colpendo nuovamente il bersaglio primario e infliggendo il $s1% dei danni.",
+1333164,,$@spelldesc1333161,Danni aggiuntivi inflitti al bersaglio primario con il lancio successivo di $@spellname1296328.
 1333172,,$@spelldesc1333161,
 1333182,,,
-1333209,,"Your |CFF00cc24movement speed is increased|r by $s2%, and your |CFF00cc24damage inflicted is increased|r by $s3%, but your |CFFffb2b2maximum Barrier is reduced|r by $s1.",
-1333213,,"When your Barrier breaks, your abilities that cost focus are free for $1333217d.",
-1333217,,$@spelldesc1333213,Spells that cost focus are free.
+1333209,,"|CFF00cc24Aumenta la velocità di movimento del $s2%|r e i |CFF00cc24danni inflitti del $s3%|r, ma |CFFffb2b2riduce la Barriera massima di $s1|r.",
+1333213,,"Alla rottura della Barriera, le abilità che hanno un costo in focus sono prive di costo per $1333217d.",
+1333217,,$@spelldesc1333213,Le abilità con costo in focus sono prive di costo.
 1333221,,$@spelldesc1246348,
 1333222,,$@spelldesc1246348,
 1333224,,$@spelldesc1246348,
@@ -475449,3 +475451,56 @@ Inoltre, permette di iniziare i Racconti del Cantastorie con un potere aggiuntiv
 1333369,,,
 1333371,,,
 1333376,,,
+1333720,,$@spelldesc1249434,
+1333724,,,
+1333725,,,
+1333728,,,
+1333729,,,
+1333737,,,
+1333738,,,
+1333739,,,
+1333740,,,
+1333743,,Attivare $@spellname1224039 fornisce un'|CFF00cc24immunità|r temporanea.,
+1333744,,,
+1333745,,,
+1333746,,$@spelldesc1333743,
+1333748,,,
+1333749,,Assorbire danni o prevenire danni con Guardia infligge danni agli attaccanti pari al $s1% dei danni prevenuti.,
+1333750,,,
+1333751,,$@spelldesc1333749,
+1333786,,"Rovi oscuri emergono dalla terra, infliggendo $1258177s1 danni ai personaggi entro $1258177a1 m dal punto d'impatto e respingendoli indietro.",
+1333787,,,
+1333788,,$@spelldesc1258180,
+1333789,,"$@spelldesc1258180
+",
+1333790,,"$@spelldesc1258180
+",
+1333823,,,
+1333893,,Rovi spinati erompono da sotto i personaggi e durano per $1271161d. Infliggono $1271161s1 danni ai personaggi nell'area d'effetto ogni $1271161t1 s e ne riducono la velocità di movimento del $1271161s2%.,
+1333894,,,
+1333895,,$@spelldesc1301318,Preso di mira!
+1333896,,$@spelldesc1283542,
+1334167,,,
+1334491,,,
+1334492,,,
+1334496,,,Protetto da una mano invisibile.
+1334503,,,
+1334504,,,
+1334567,,,
+1334647,,,
+1334650,,,
+1334659,,,
+1334660,,,
+1334883,,,
+1334884,,,
+1334885,,,
+1334886,,,
+1334887,,,
+1334888,,,
+1334889,,,
+1334890,,,
+1334891,,,
+1334892,,,
+1334893,,,
+1334894,,,
+1334895,,,

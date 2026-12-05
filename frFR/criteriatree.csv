@@ -5169,7 +5169,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 6315,,6308,100,0,20782,6,2
 6316,,6308,100,0,20783,7,2
 6318,Obtenir un score de 400 avec la compétence Mains nues.,0,0,4,0,0,0
-6319,400 en compétence Mains nues,6318,400,0,167,1,1
+6319,400 en compétence Mains nues,6318,400,0,167,0,1
 6321,Obtenir les rênes du seigneur corbeau sur Anzu dans les salles des Sethekk.,0,1,8,0,0,0
 6322,Seigneur corbeau,6321,0,0,6164,1,2
 6324,Achever chacune des 5 quêtes journalières de pêche du vieux Barlo listées ci-dessous.,0,0,4,0,0,0
@@ -6331,10 +6331,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 8084,Coups fatals dans l’Œil du cyclone,0,0,5,0,0,0
 8085,Coups fatals dans l’Œil du cyclone,8084,0,0,5539,0,0
 8087,"Première personne du royaume à être exaltée auprès de la Croisade d’argent, de l’Accord du Repos du ver, du Kirin Tor et des chevaliers de la Lame d’ébène.",0,0,4,0,0,0
-8088,Chevaliers de la Lame d’ébène,8087,0,0,2421,4,0
-8089,L’Accord du Repos du ver,8087,0,0,2419,2,0
-8090,Le Kirin Tor,8087,0,0,2420,3,0
-8091,La Croisade d’argent,8087,0,0,2024,1,0
+8088,Chevaliers de la Lame d’ébène,8087,0,0,2421,3,0
+8089,L’Accord du Repos du ver,8087,0,0,2419,1,0
+8090,Le Kirin Tor,8087,0,0,2420,2,0
+8091,La Croisade d’argent,8087,0,0,2024,0,0
 8093,Être l’heureux propriétaire du bock de collection de la fête des Brasseurs bleu (2008).,0,1,8,0,0,0
 8094,Bock de la fête des Brasseurs bleu plein,8093,1,0,4079,2,2
 8095,Bock de la fête des Brasseurs bleu plein,8093,1,0,4081,4,2
@@ -15883,7 +15883,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 22526,Les Pandarens tushui,22516,42000,0,19736,8,0
 22527,Être exalté auprès de 55 factions.,0,0,4,0,0,0
 22528,,22527,55,0,982,0,1
-22529,Ambassadeur des Pandarens « Prem’s » du royaume,0,1,8,0,0,0
+22529,Ambassadeur des Pandarens « Prem’s » du royaume,0,1,4,0,0,0
 22530,Ambassadeur des Pandarens (H),22529,1,0,19737,0,2
 22531,Ambassadeur des Pandarens (A),22529,1,0,19738,1,2
 22532,Obtenir 75 points de compétence dans la catégorie « Pandarie » d’un métier,0,1,8,0,0,0
@@ -122800,3 +122800,10 @@ de singularité (facultatif)",219220,1,0,109159,0,0
 237855,,233450,1,0,119970,9,0
 237856,,233450,1,0,119971,10,0
 237857,,233450,1,0,119972,11,0
+238229,400 en compétence Mains nues,6318,400,1,167,1,0
+238232,Ambassadeur des Pandarens (H),22529,1,1,19737,2,2
+238233,Ambassadeur des Pandarens (A),22529,1,1,19738,3,2
+238234,Accord du Repos du ver,8087,0,1,2419,4,2
+238235,Le Kirin Tor,8087,0,1,2420,5,2
+238236,Chevaliers de la Lame d’ébène,8087,0,1,2421,6,2
+238237,Croisade d'argent,8087,0,1,2024,7,2

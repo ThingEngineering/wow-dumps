@@ -31647,3 +31647,28 @@ transFront = radius * math.cos(angle)
 transRight = radius * math.sin(angle)
 transUp = height
 ",0,3
+5256,12.1.7 GM3 - Mortar Arc - 2.0s,"-- MORTAR ARC
+
+local duration = 2.0  -- must match missile duration set on the spell
+
+-- referenceSpeed is the speed (in yards/sec) we want the missile to
+-- feel like it's traveling at, and what long-range casts will already
+-- be close to on their own since they have little/no shortfall to fill.
+local referenceSpeed = 20
+
+local targetPathLength = referenceSpeed * duration
+
+local minHeight = 15  -- floor, keeps even long shots slightly arced
+local maxHeight = 25  -- cap, prevents extreme height on very close casts
+
+-- how much extra travel distance is needed to hit the target path length
+local shortfall = math.max(0, targetPathLength - startDistance)
+
+-- each unit of height adds roughly 2 units of path length (up + back down),
+-- so divide the shortfall by 2 to get the needed height
+local height = math.min(maxHeight, math.max(minHeight, shortfall / 2))
+
+-- standard parabolic arc using that height
+transUp = 4 * height * progress * (1 - progress)
+
+faceImpactPos = 1",0,0

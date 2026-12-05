@@ -405709,6 +405709,7 @@ Attackers also have their movement speed reduced by $232559s1% for $232559d.",
 1217054,,,
 1217055,,$@spelldesc1215732,Sacrificed a |cFFFFFFFFWinning Streak!|r to increase critical strike chance by $w1%.
 1217068,,,
+1217070,,,
 1217078,,$@spelldesc1215720,On a|cFFFFFFFF Winning Streak!|r Dispatch damage increased by $w1%.
 1217079,,,
 1217083,,"Lockenstock launches several land mines into the room. Stepping on a Foot-Blaster triggers an $@spellname1216406 and embeds $@spellname1218342 into the triggering player. In addition, these reactive mines detonate on contact with other Inventions or $@spellname466235, triggering an $@spellname1216406.",
@@ -427228,7 +427229,9 @@ Increases the damage of your next Arcane Barrage by $1242974s1%.",
 1244070,,Casting Avenger's Shield causes Consecration to deal its damage and healing again immediately at $s1% effectiveness.,
 1244071,,"Rummage through the crate to find your Tazaveshi customs lamp.
 ",Holding a lamp.
-1244072,,Collect $s1 cloth.,
+1244072,,"You cannot hold any more of the identified potions.
+
+Collect $s1 $@spellname1263882.",
 1244073,,"Rummage through the crate to find something you shouldn't.
 ",How did this get here?
 1244074,,Rummage through the crate to find an artifact of mysterious power.,Ponder the cube.
@@ -429366,7 +429369,7 @@ Being imbued by an Ethereal Tool will grant Low Gravity during Ethereal Disrupti
 1246671,,,
 1246672,,,
 1246673,,Completely refills your focus.,
-1246674,,Vitality orbs grant $s1 additional health.,Vitality orbs grant $s1 additional health.
+1246674,,Every $s1 Silver or Gold enemies you defeat causes a Focus Orb to appear nearby.,
 1246675,,,
 1246676,,Vitality orbs grant $s1 focus.,Vitality orbs grant $s1 focus.
 1246677,,Vitality orbs grant $1240148s1% increased damage for $1240148d.,Vitality orbs grant $1240148s1% increased damage for $1240148d.
@@ -431643,11 +431646,11 @@ He then continues to radiate energy, inflicting $1259903s1 Shadow damage every $
 1249346,,,
 1249347,,Maximum energy is increased by $s1.,
 1249348,,Maximum energy is increased by $s1.,
-1249349,,Maximum focus is increased by $s1.,
-1249350,,Maximum focus is increased by $s1.,
-1249351,,Maximum focus is increased by $s1.,
-1249352,,Maximum focus is increased by $s1.,
-1249353,,Maximum focus is increased by $s1.,
+1249349,,Maximum focus is increased by ${$s1/10}.,
+1249350,,Maximum focus is increased by ${$s1/10}.,
+1249351,,Maximum focus is increased by ${$s1/10}.,
+1249352,,Maximum focus is increased by ${$s1/10}.,
+1249353,,Maximum focus is increased by ${$s1/10}.,
 1249354,,Power increased by $s1.,
 1249355,,Power increased by $s1.,
 1249356,,Power increased by $s1.,
@@ -431718,8 +431721,8 @@ He then continues to radiate energy, inflicting $1259903s1 Shadow damage every $
 1249431,,"You resurrect fallen allies $s1% more quickly, and your whole party fully recovers energy and focus after expending an extra life.",
 1249432,,,
 1249433,,$@spelldesc1249423,
-1249434,,"While your $@spellname1319322 is depleted, your normal movement speed is increased by $1249435s1%.",
-1249435,,,
+1249434,,"While you are below $s1% health, your movement speed is increased by $1249435s1% and $@spellname1217201's cooldown is reduced by ${$1249435s2/-1000}.1 sec.",
+1249435,,$@spelldesc1249434,
 1249449,,,
 1249453,,,
 1249454,,"Pargoth releases a burst of superheated stardust, inflicting $s1 Cosmic damage to players within $A1 yards, launching several Starshards, and leaving behind a $@spellname1237696.",
@@ -437802,7 +437805,6 @@ You can activate this ability again to end it early.
 1257171,,,
 1257172,,,
 1257173,,,
-1257174,,,
 1257175,,"A shade is summoned into the world, inflicting $s1 Shadow damage to players within $a1 yards of the impact location.",
 1257176,,,
 1257177,,Conceals the caster from sight. Removed upon entering combat.,Hiding in shadows.
@@ -444949,6 +444951,8 @@ Each blessing grants $w1% increased healing and damage. Upon reaching $w6, your 
 Each blessing grants $s1% increased healing and damage. Upon reaching $s6, your companion converts $s2% of their current health into an absorb shield that increases blessing bonuses while active.","Your companion has a chance to gain Sanctum's Blessings through combat, as well as by slaying foes. Elite enemies grant $w4, while normal foes yield $w3.
 
 Each blessing grants $w1% increased healing and damage. Upon reaching $w6, your companion converts $w2% of their current health into an absorb shield that increases blessing bonuses while active."
+1265920,,$@spelldesc1256150,
+1265921,,$@spelldesc1256150,
 1265923,,,
 1265924,,"Spirit Bomb shields you for $263648d, absorbing ${$MHP*$s1/100} damage plus ${$MHP*$s2/100} for each Soul Fragment consumed.",
 1265925,,,
@@ -444956,6 +444960,7 @@ Each blessing grants $w1% increased healing and damage. Upon reaching $w6, your 
 1265927,,$@spelldesc321708,
 1265928,,"Reclaiming your spirit fills you with determination, granting you $s1% increased damage done for $d. This effect stack 3 times. ",Damage increased by $s1%.
 1265929,,$@spelldesc1264990,
+1265930,,$@spelldesc1256150,
 1265931,,$@spelldesc1265863,"$w2 $Lbullet:bullets; hidden up your sleeve. When you've hidden $1265863s2 bullets, your next Between the Eyes consumes them and costs no Energy, generates $1279356s1 combo points, and immediately resets its own cooldown."
 1265932,,"$?c2[Frost Strike damage is increased by $s1% and Glacial Advance damage is increased by $s2%.
 
@@ -445055,6 +445060,12 @@ Heals the caster for $s3% of their maximum health.
 1266026,,,
 1266027,,$@spelldesc1265958,
 1266028,,,
+1266029,,$@spelldesc1256150,
+1266030,,$@spelldesc1256150,
+1266031,,$@spelldesc1256150,
+1266032,,$@spelldesc1256150,
+1266033,,$@spelldesc1256150,
+1266034,,$@spelldesc1256150,
 1266035,,$@spelldesc1256150,
 1266036,,$@spelldesc1256150,
 1266037,,$@spelldesc1256150,
@@ -450776,6 +450787,9 @@ $s2 Arcane damage every $T2 sec."
 1276487,,A final spark burns in the darkest night.,Emboldened.
 1276488,,$@spelldesc1264809,
 1276489,,Add this Decor to your House Chest.,
+1276492,,Add this Decor to your House Chest.,
+1276493,,Add this Decor to your House Chest.,
+1276494,,Add this Decor to your House Chest.,
 1276495,,,
 1276497,,,
 1276498,,,
@@ -468550,7 +468564,7 @@ Shadow damage taken increased by $s1%."
 1305066,,"The caster lobs poison in a random location that persists for $1305068d, inflicting $1305067s1 Nature damage every $1305067t1 sec to enemies standing within.",
 1305067,,$@spelldesc1305066,Inflicting $s1 Nature damage every $t1 sec.
 1305068,,,
-1305069,,Summons memebers of the Fairy Court.,
+1305069,,Summons members of the Fairy Court.,
 1305071,,You may choose between the Surge Seniority and Spiritual Succession traits at the Altar of Corrosion.,You may choose between the Surge Seniority and Spiritual Succession traits at the Altar of Corrosion.
 1305073,,,
 1305074,,$@spelldesc1308712,
@@ -470207,7 +470221,7 @@ Inflicts $s2 Nature damage every $t2 sec."
 1308116,,$@spelldesc1308113,
 1308119,,,
 1308120,,,
-1308121,,,
+1308121,,Inflicts $s1 damage to all players.,
 1308122,,$@spelldesc1291404,
 1308123,,$@spelldesc1291404,
 1308124,,,
@@ -471602,9 +471616,6 @@ Are you sure you want to continue?",
 ",
 1311846,,,
 1311847,,,
-1311848,,,
-1311849,,,
-1311850,,,
 1311852,,,
 1311853,,,
 1311854,,,
@@ -472352,7 +472363,6 @@ Movement speed increased by $s3%."
 1314353,,Execute non-boss enemies below 20% health.,Execute non-boss enemies below 20% health.
 1314355,,$@spelldesc1291580,
 1314357,,,
-1314358,,,
 1314360,,,
 1314361,,Add this Decor to your House Chest.,
 1314363,,,
@@ -472548,6 +472558,7 @@ Immune to crowd control effects."
 1314884,,$@spelldesc269231,
 1314885,,$@spelldesc269231,
 1314903,,,
+1314905,,,
 1314906,,,
 1314909,,,
 1314910,,Four Loa-Spirit Conduits can be found within the Labyrinth. Interacting with one grants all party members a powerful but temporary boon.,
@@ -473140,9 +473151,6 @@ Mastery increased by $w3."
 1316440,,$@spelldesc1316444,
 1316441,,,
 1316444,,"Your $@spellname1283305 that encounter an enemy unleash hail on them, inflicting damage in a small area. The damage is increased based on how far the spider traveled before exploding.",
-1316445,,$@spelldesc436573,Absorbing $w1 damage.
-1316446,,,
-1316447,,,
 1316448,,$@spellname1283305 reduce enemies' damage done by $1332196s2% and significantly reduce their movement speed for $1332196d.,
 1316449,,$@spelldesc432442,
 1316450,,$@spelldesc432442,"Attackers suffer Fire damage.
@@ -473151,9 +473159,6 @@ Haste increased by $w3."
 1316451,,"Your abilities have a chance to grant you a fiery shield absorbing $s2 damage. While this shield persists, attackers suffer $s1 Fire damage and your Haste is increased by $s3.",
 1316452,,$@spelldesc1316453,
 1316453,,"When Rapture slays an enemy they erupt in flame, damaging nearby enemies and granting $1328135s1% Barrier to allies within $1328135A1 yards.",
-1316454,,$@spelldesc1316457,
-1316455,,,
-1316456,,$@spelldesc1316457,
 1316458,,$@spelldesc1316460,
 1316459,,$@spelldesc1316460,$w3 Fire damage will be inflicted on enemies within $1316458A1 yards when this enemy is slain.
 1316460,,"$@spellname1290151 applies $@spellname1249270 to enemies, accruing $1316459s1% of damage you deal to them, and $1316459s2% of damage your allies deal.
@@ -474033,7 +474038,7 @@ Empowerments chosen in Quillgrave exist between runs.",
 1320550,,$@spelldesc1307490,Targeted!
 1320553,,,
 1320566,,,
-1320570,,You've reached your final chapter.,
+1320570,,Last chance.,
 1320584,,$@spelldesc1299249,
 1320585,,,
 1320592,,"Update your Delve-O-Bot 7001, adding The Labyrinth of Kindo'jan to its destination matrix.",
@@ -474724,7 +474729,6 @@ Weakened enemies have a $1326942s1% increased chance to be critically struck.",
 1327008,,"Mine detonations are $s1% larger and debilitate enemies, reducing their movement speed significantly.",
 1327024,,"After $s2 sec, your mines emerge from the ground and chase the nearest enemy within $s3 yards.",
 1327110,,,
-1327112,,,
 1327113,,,
 1327117,,"Ylska invokes the power of the wild woods.
 
@@ -474938,7 +474942,7 @@ Toads prefer silver enemies with the highest remaining health.",
 1329491,,$@spelldesc1329461,
 1329562,,,
 1329570,,,
-1329613,,Automatically cast a $@spellname1296120 at an enemy who strikes you while you have $@spellname1253255 active. May only occur every $proccooldown sec.,
+1329613,,Automatically cast a $@spellname1296120 at an enemy who strikes you while you have $@spellname1253255 active.,
 1329626,,"When you finish channeling $@spellname1283965 it upgrades to $@spellname1329629 if you damaged an enemy.
 
 $@spellicon1329629 $@spellname1329629
@@ -474972,7 +474976,7 @@ $s2% increased damage taken."
 1330014,,,
 1330019,,,
 1330028,,Drinking a Potion charges your Ultimate Ability $?c1[($@spellname1318891) ]?c2[($@spellname1327914) ]?c3[($@spellname1318892) ][]by $s1%.,
-1330031,,Your maximum Barrier is increased by $s2 and your maximum Health by $s4 for each Potion you drink this run.,
+1330031,,"Your maximum Barrier is increased by $s2 and your maximum Health by $s4 for each Potion you drink this run, up to $s5.",
 1330057,,,
 1330061,,,
 1330064,,,
@@ -475062,9 +475066,7 @@ $@spelldesc1331313",
 
 $@spellicon1331579$@spellname1331579
 $@spelldesc1331579",
-1331597,,"Every $s1 energy spent by damaging abilities causes a Focus Orb to appear for a short time. Collecting this orb restores ${$s3/10} focus.
-
-This effect only occurs in combat.",
+1331597,,Every $s1 energy spent while in combat causes a Focus Orb to appear for a short time. Collecting this orb restores ${$s3/10} focus.,
 1331600,,$@spelldesc1331597,
 1331603,,$@spelldesc1331597,
 1331604,,,
@@ -475199,3 +475201,56 @@ Additionally, you begin the Tales of the Storyteller with an extra power.",
 1333369,,,
 1333371,,,
 1333376,,,
+1333720,,$@spelldesc1249434,
+1333724,,,
+1333725,,,
+1333728,,,
+1333729,,,
+1333737,,,
+1333738,,,
+1333739,,,
+1333740,,,
+1333743,,Activating $@spellname1224039 grants you a moment of temporary |CFF00cc24immunity.|r,
+1333744,,,
+1333745,,,
+1333746,,$@spelldesc1333743,
+1333748,,,
+1333749,,"Absorbing damage, or preventing damage with Guard, causes your attacker to suffer $s1% of the damage prevented.",
+1333750,,,
+1333751,,$@spelldesc1333749,
+1333786,,"Eldritch brambles burrow through the earth, inflicting $1258177s1 damage to players within $1258177a1 yards of the impact locations and knocking them away.",
+1333787,,,
+1333788,,$@spelldesc1258180,
+1333789,,"$@spelldesc1258180
+",
+1333790,,"$@spelldesc1258180
+",
+1333823,,,
+1333893,,Thorny briars erupt beneath players and last $1271161d. Players within suffer $1271161s1 damage every $1271161t1 sec and have reduced movement speed by $1271161s2%.,
+1333894,,,
+1333895,,,
+1333896,,$@spelldesc1283542,
+1334167,,,
+1334491,,,
+1334492,,,
+1334496,,,Protected by an unseen hand.
+1334503,,,
+1334504,,,
+1334567,,,
+1334647,,,
+1334650,,,
+1334659,,,
+1334660,,,
+1334883,,,
+1334884,,,
+1334885,,,
+1334886,,,
+1334887,,,
+1334888,,,
+1334889,,,
+1334890,,,
+1334891,,,
+1334892,,,
+1334893,,,
+1334894,,,
+1334895,,,

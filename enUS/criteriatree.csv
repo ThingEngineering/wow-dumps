@@ -5169,7 +5169,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 6315,,6308,100,0,20782,6,2
 6316,,6308,100,0,20783,7,2
 6318,Raise your unarmed skill to 400.,0,0,4,0,0,0
-6319,Unarmed skill raised to 400,6318,400,0,167,1,1
+6319,Unarmed skill raised to 400,6318,400,0,167,0,1
 6321,Obtain the Reins of the Raven Lord from Anzu in Sethekk Halls.,0,1,8,0,0,0
 6322,Raven Lord,6321,0,0,6164,1,2
 6324,Complete each of Old Man Barlo's 5 fishing daily quests listed below.,0,0,4,0,0,0
@@ -6331,10 +6331,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 8084,Eye of the Storm Killing Blows,0,0,5,0,0,0
 8085,Eye of the Storm Killing Blows,8084,0,0,5539,0,0
 8087,"First player on the realm to gain exalted reputation with the Argent Crusade, Wyrmrest Accord, Kirin Tor and Knights of the Ebon Blade.",0,0,4,0,0,0
-8088,Knights of the Ebon Blade,8087,0,0,2421,4,0
-8089,The Wyrmrest Accord,8087,0,0,2419,2,0
-8090,The Kirin Tor,8087,0,0,2420,3,0
-8091,The Argent Crusade,8087,0,0,2024,1,0
+8088,Knights of the Ebon Blade,8087,0,0,2421,3,0
+8089,The Wyrmrest Accord,8087,0,0,2419,1,0
+8090,The Kirin Tor,8087,0,0,2420,2,0
+8091,The Argent Crusade,8087,0,0,2024,0,0
 8093,Proud owner of the 2008 Vintage Blue Brewfest Stein.,0,1,8,0,0,0
 8094,Filled Blue Brewfest Stein,8093,1,0,4079,2,2
 8095,Filled Blue Brewfest Stein,8093,1,0,4081,4,2
@@ -15883,7 +15883,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 22526,Tushui Pandaren,22516,42000,0,19736,8,0
 22527,Raise 55 reputations to Exalted.,0,0,4,0,0,0
 22528,,22527,55,0,982,0,1
-22529,Realm First! Pandaren Ambassador,0,1,8,0,0,0
+22529,Realm First! Pandaren Ambassador,0,1,4,0,0,0
 22530,Pandaren Ambassador (H),22529,1,0,19737,0,2
 22531,Pandaren Ambassador (A),22529,1,0,19738,1,2
 22532,"Obtain 75 skill points in a ""Pandaria"" category of a profession.",0,1,8,0,0,0
@@ -122798,3 +122798,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237855,,233450,1,0,119970,9,0
 237856,,233450,1,0,119971,10,0
 237857,,233450,1,0,119972,11,0
+238229,Unarmed skill raised to 400,6318,400,1,167,1,0
+238232,Pandaren Ambassador (H),22529,1,1,19737,2,2
+238233,Pandaren Ambassador (A),22529,1,1,19738,3,2
+238234,The Wyrmrest Accord,8087,0,1,2419,4,2
+238235,The Kirin Tor,8087,0,1,2420,5,2
+238236,Knights of the Ebon Blade,8087,0,1,2421,6,2
+238237,The Argent Crusade,8087,0,1,2024,7,2

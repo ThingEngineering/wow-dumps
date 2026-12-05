@@ -405926,6 +405926,7 @@ Leur vitesse de déplacement est également réduite de $232559s1 % pendant $23
 1217054,,,
 1217055,,$@spelldesc1215732,A sacrifié une |cFFFFFFFFSéquence victorieuse !|r pour augmenter les chances de coup critique de $w1 %.
 1217068,,,
+1217070,,,
 1217078,,$@spelldesc1215720,"Lors d’une|cFFFFFFFF Séquence victorieuse !|r, dégâts de Couperet augmentés de $w1 %."
 1217079,,,
 1217083,,"Crosseplatine lance plusieurs mines terrestres dans la pièce. Marcher sur un pulvéropied déclenche $@spellname1216406 et lance $@spellname1218342 au personnage-joueur fautif. De plus, ces mines très réactives explosent au moindre contact avec d’autres inventions ou $@spellname466235, déclenchant $@spellname1216406.",
@@ -427441,7 +427442,9 @@ Dégâts du prochain Barrage des Arcanes augmentés de $1242974s1 %.",
 1244070,,L’utilisation de Bouclier du vengeur permet à Consécration d’infliger des dégâts et de prodiguer des soins instantanément à $s1 % d’efficacité.,
 1244071,,"Vous fouillez dans la caisse à la recherche de votre lampe des douanes de Tazavesh.
 ",Tient une lampe.
-1244072,,Vous collectez $s1 $lmorceau:morceaux; de tissu.,
+1244072,,"Vous ne pouvez pas posséder davantage des potions indiquées.
+
+Récupérez $s1 $@spellname1263882.",
 1244073,,"Vous fouillez dans la caisse à la recherche de quelque chose qui devrait rester à sa place.
 ",Comment ça s’est retrouvé ici ?
 1244074,,Vous fouillez dans la caisse à la recherche d’un artéfact au pouvoir mystérieux.,Réflexion sur le cube.
@@ -429317,9 +429320,9 @@ Appuyez de nouveau sur le bouton."
 
 Lorsque vous marchez dessus, vous recevez des soins et réduisez les dégâts subis de $1246345s1 % pendant $1246345d.",Brann lance une potion de sang de phase. Marcher dessus confère des soins et réduit les dégâts subis de $1246345s1 % pendant $1246345d.
 1246347,,+$s1 de puissance,+$s1 de puissance
-1246348,,"When $@spellname1253255 mitigates an attack within $1333222d, you suffer no damage and retaliate with a heavy strike inflicting damage and stunning enemies within $1333224A1 yards for $1333224d.
+1246348,,"Lorsque $@spellname1253255 réduit les dégâts d’une attaque en moins de $1333222d, vous ne subissez aucun dégât et ripostez avec une frappe lourde qui inflige des dégâts et étourdit les cibles adverses à moins de $1333224A1 m pendant $1333224d.
 
-May only occur every $1333221d.",
+Ne peut se produire qu’une fois toutes les $1333221d.",
 1246349,,Les créatures unies par une liaison du Vide partagent leur force vitale. Les dégâts reçus par l’une de ces créatures se répercutent sur les autres.,Les dégâts subis par Alleria ou son simulacre de faille se répercutent sur l’autre.
 1246350,,Les créatures unies par une liaison du Vide partagent leur force vitale. Les dégâts reçus par l’une de ces créatures se répercutent sur les autres.,Les dégâts subis par Alleria ou son simulacre de faille se répercutent sur l’autre.
 1246351,,Les attaques ont une chance de déclencher une tempête de sable qui aveugle les personnages adverses proches.,Les attaques ont une chance de déclencher une tempête de sable qui aveugle les personnages adverses proches.
@@ -429579,7 +429582,7 @@ Les effets d’un outil éthérien confère Gravité réduite pendant une Pertur
 1246671,,,
 1246672,,,
 1246673,,Recharge entièrement votre concentration.,
-1246674,,Les orbes de vitalité octroient $s1 points de vie supplémentaires.,Les orbes de vitalité octroient $s1 points de vie supplémentaires.
+1246674,,"Toutes les $s1 cibles adverses argent ou or vaincues, un orbe de concentration apparaît à proximité.",
 1246675,,,
 1246676,,Les orbes de vitalité octroient $s1 $lpoint:points; de concentration.,Les orbes de vitalité octroient $s1 $lpoint:points; de concentration.
 1246677,,Les orbes de vitalité augmentent vos dégâts de $1240148s1 % pendant $1240148d.,Les orbes de vitalité augmentent vos dégâts de $1240148s1 % pendant $1240148d.
@@ -431856,11 +431859,11 @@ Il dégage ensuite une énergie qui inflige $1259903s1 $lpoint:points; de dég�
 1249346,,,
 1249347,,Maximum de points d’énergie augmenté de $s1.,
 1249348,,Maximum de points d’énergie augmenté de $s1.,
-1249349,,Maximum de points de concentration augmenté de $s1.,
-1249350,,Maximum de points de concentration augmenté de $s1.,
-1249351,,Maximum de points de concentration augmenté de $s1.,
-1249352,,Maximum de points de concentration augmenté de $s1.,
-1249353,,Maximum de points de concentration augmenté de $s1.,
+1249349,,Maximum de points de concentration augmenté de ${$s1/10}.,
+1249350,,Maximum de points de concentration augmenté de ${$s1/10}.,
+1249351,,Maximum de points de concentration augmenté de ${$s1/10}.,
+1249352,,Maximum de points de concentration augmenté de ${$s1/10}.,
+1249353,,Maximum de points de concentration augmenté de ${$s1/10}.,
 1249354,,Puissance augmentée de $s1.,
 1249355,,Puissance augmentée de $s1.,
 1249356,,Puissance augmentée de $s1.,
@@ -431931,8 +431934,8 @@ Il dégage ensuite une énergie qui inflige $1259903s1 $lpoint:points; de dég�
 1249431,,"Vous réanimez les personnages alliés tombés au combat $s1 % plus rapidement, et tout votre groupe récupère la totalité de son énergie et de sa concentration après avoir utilisé une vie supplémentaire.",
 1249432,,,
 1249433,,$@spelldesc1249423,
-1249434,,"Quand votre $@spellname1319322 est épuisée, votre vitesse de déplacement normale augmente de $1249435s1 %.",
-1249435,,,
+1249434,,"Lorsque vos points de vie sont inférieurs à $s1 %, votre vitesse de déplacement augmente de $1249435s1 % et le temps de recharge |2$@spellname1217201 est réduit de ${$1249435s2/-1000}.1 s.",
+1249435,,$@spelldesc1249434,
 1249449,,,
 1249453,,,
 1249454,,"Pargoth déchaîne une explosion de poussière d’étoiles brûlante qui inflige $s1 $lpoint:points; de dégâts cosmiques aux personnages-joueurs à moins de $A1 m, projette des éclats stellaires dans toutes les directions et laisse un $@spellname1237696.",
@@ -438022,7 +438025,6 @@ Vous pouvez de nouveau activer cette technique pour y mettre fin plus tôt.
 1257171,,,
 1257172,,,
 1257173,,,
-1257174,,,
 1257175,,"Une ombre est invoquée dans le monde, infligeant $s1 $lpoint:points; de dégâts d’ombre aux personnages-joueurs à moins de $a1 m du point d’impact.",
 1257176,,,
 1257177,,Dissimule le lanceur ou la lanceuse. Cet effet est dissipé au début du combat.,Se cache dans les ombres.
@@ -445179,6 +445181,8 @@ Chaque bénédiction augmente les soins prodigués et les dégâts infligés de 
 Chaque bénédiction augmente les soins prodigués et les dégâts infligés de $s1 %. Après avoir gagné $s6 $lbénédiction:bénédictions;, le personnage compagnon convertit $s2 % de ses points de vie actuels en bouclier d’absorption qui augmente les effets des bénédictions du sanctum jusqu’à son expiration.","Le personnage compagnon a une chance de gagner des bénédictions du sanctum en combattant ou en éliminant des adversaires. Les personnages adverses élites octroient $w4 $lbénédiction:bénédictions; du sanctum, et les personnages adverses normaux en octroient $w3.
 
 Chaque bénédiction augmente les soins prodigués et les dégâts infligés de $w1 %. Après avoir gagné $w6 $lbénédiction:bénédictions;, le personnage compagnon convertit $w2 % de ses points de vie actuels en bouclier d’absorption qui augmente les effets des bénédictions du sanctum jusqu’à son expiration."
+1265920,,$@spelldesc1256150,
+1265921,,$@spelldesc1256150,
 1265923,,,
 1265924,,Bombe spirituelle vous protège pendant $263648d en absorbant ${$MHP*$s1/100} $lpoint:points; de dégâts plus ${$MHP*$s2/100} par fragment d’âme consommé.,
 1265925,,,
@@ -445186,6 +445190,7 @@ Chaque bénédiction augmente les soins prodigués et les dégâts infligés de 
 1265927,,$@spelldesc321708,
 1265928,,"La réappropriation de votre esprit ravive votre détermination, ce qui augmente les dégâts que vous infligez de $s1 % pendant $d. Cet effet est cumulable 3 fois. ",Dégâts augmentés de $s1 %.
 1265929,,$@spelldesc1264990,
+1265930,,$@spelldesc1256150,
 1265931,,$@spelldesc1265863,"Vous avez $w2 $Lballe dissimulée:balles dissimulées; dans votre manche. Au bout de $1265863s2, votre prochaine utilisation d’Entre les deux yeux les consomme, ne coûte pas d’énergie, génère $1279356s1 $lpoint:points; de combo et met immédiatement fin à son propre temps de recharge."
 1265932,,"$?c2[Les dégâts de Frappe de givre sont augmentés de $s1 % et ceux d’Avancée glaciale sont augmentés de $s2 %.
 
@@ -445285,6 +445290,12 @@ Rend $s3 % de son maximum de points de vie au lanceur ou à la lanceuse.
 1266026,,,
 1266027,,$@spelldesc1265958,
 1266028,,,
+1266029,,$@spelldesc1256150,
+1266030,,$@spelldesc1256150,
+1266031,,$@spelldesc1256150,
+1266032,,$@spelldesc1256150,
+1266033,,$@spelldesc1256150,
+1266034,,$@spelldesc1256150,
 1266035,,$@spelldesc1256150,
 1266036,,$@spelldesc1256150,
 1266037,,$@spelldesc1256150,
@@ -451006,6 +451017,9 @@ Inflige $s2 $lpoint:points; de dégâts des arcanes toutes les $T2 s."
 1276487,,Une dernière étincelle se consume dans la nuit noire.,Hardiesse.
 1276488,,$@spelldesc1264809,
 1276489,,Placez cet élément de décoration dans votre coffre de maison.,
+1276492,,Placez cet élément de décoration dans votre coffre de maison.,
+1276493,,Placez cet élément de décoration dans votre coffre de maison.,
+1276494,,Placez cet élément de décoration dans votre coffre de maison.,
 1276495,,,
 1276497,,,
 1276498,,,
@@ -470468,7 +470482,7 @@ Inflige $s2 $lpoint:points; de dégâts de nature toutes les $t2 s."
 1308116,,$@spelldesc1308113,
 1308119,,,
 1308120,,,
-1308121,,,
+1308121,,Inflicts $s1 damage to all players.,
 1308122,,$@spelldesc1291404,
 1308123,,$@spelldesc1291404,
 1308124,,,
@@ -471863,9 +471877,6 @@ Voulez-vous vraiment continuer ?",
 ",
 1311846,,,
 1311847,,,
-1311848,,,
-1311849,,,
-1311850,,,
 1311852,,,
 1311853,,,
 1311854,,,
@@ -472622,7 +472633,6 @@ Vitesse de déplacement augmentée de $s3 %."
 1314353,,Exécute les adversaires hors boss qui disposent de moins de 20 % de leurs points de vie.,Exécute les adversaires hors boss qui disposent de moins de 20 % de leurs points de vie.
 1314355,,$@spelldesc1291580,
 1314357,,,
-1314358,,,
 1314360,,,
 1314361,,Placez cet élément de décoration dans votre coffre de maison.,
 1314363,,,
@@ -472818,6 +472828,7 @@ Insensible aux effets de contrôle."
 1314884,,$@spelldesc269231,
 1314885,,$@spelldesc269231,
 1314903,,,
+1314905,,,
 1314906,,,
 1314909,,,
 1314910,,"Le labyrinthe contient quatre conduits spirituels de Loa. En interagissant avec eux, les membres du groupe obtiennent un bonus puissant mais temporaire.",
@@ -473386,7 +473397,7 @@ $@spellname1316405 inflige des dégâts aux adversaires victimes de l’un de vo
 
 Cette attaque accorde la priorité aux adversaires argent possédant le plus de points de vie restants.",
 1316411,,,
-1316412,,$@spelldesc443471,Critical Strike chance increased by $w1%.
+1316412,,$@spelldesc443471,Chances de coup critique augmentées de $w1 %.
 1316413,,$@spelldesc443471,$w1 $lpoint de dégâts de nature infligé:points de dégâts de nature infligés; toutes les $t1 s.
 1316415,,"La deuxième attaque |2$@spellname1289204 applique $@spellname1316415 à l’une de vos cibles, ce qui lui inflige des dégâts pendant $1316413d.
 
@@ -473410,9 +473421,6 @@ Maîtrise augmentée de $w3."
 1316440,,$@spelldesc1316444,
 1316441,,,
 1316444,,"Vos $@spellname1283305 projettent de la grêle sur un personnage adverse croisé, ce qui inflige des dégâts dans une zone restreinte. Ces dégâts augmentent en fonction de la distance parcourue par l’araignée avant son explosion.",
-1316445,,$@spelldesc436573,Absorbe $w1 $lpoint:points; de dégâts.
-1316446,,,
-1316447,,,
 1316448,,$@spellname1283305 réduit les dégâts infligés par les adversaires de $1332196s2 % et diminuent considérablement leur vitesse de déplacement pendant $1332196d.,
 1316449,,$@spelldesc432442,
 1316450,,$@spelldesc432442,"Dégâts de feu infligés aux personnages assaillants.
@@ -473421,9 +473429,6 @@ Hâte augmentée de $w3."
 1316451,,"Vos techniques ont une chance de vous conférer un bouclier ardent qui absorbe $s2 $lpoint:points; de dégâts. Tant que ce dernier persiste, les personnages qui vous attaquent subissent $s1 $lpoint:points; de dégâts de feu et votre Hâte est augmentée de $s3.",
 1316452,,$@spelldesc1316453,
 1316453,,"Lorsqu’Enlèvement tue une cible adverse, cette dernière explose dans un jaillissement de flammes qui inflige des dégâts aux adversaires proches et octroie une barrière d’un montant égal à $1328135s1 % aux personnages alliés à moins de $1328135A1 m.",
-1316454,,$@spelldesc1316457,
-1316455,,,
-1316456,,$@spelldesc1316457,
 1316458,,$@spelldesc1316460,
 1316459,,$@spelldesc1316460,Inflige $w3 $lpoint:points; de dégâts de feu aux adversaires à moins de $1316458A1 m à la mort de l’adversaire.
 1316460,,"$@spellname1290151 applique $@spellname1249270 aux adversaires, ce qui augmente de $1316459s1 % les dégâts que vous leur infligez et de $1316459s2 % les dégâts que vos personnages alliés leur infligent.
@@ -473998,9 +474003,9 @@ Vous devriez rebrousser chemin avant qu’il ne vous arrive malheur."
 
 When you strike enemies with Bubbling Cauldron, Winter Spiders, or Moonlight Ravens, your Coven will attack those enemies with a similar spell.
 ",
-1318892,,"Channel Divine Punishment against the nearest enemy for $d, becoming immune to damage, and inflicting damage to them every $1318940t1 sec.
+1318892,,"Vous canalisez une punition divine contre le personnage adverse le plus proche pendant $d, ce qui vous rend insensible aux dégâts et lui inflige des dégâts toutes les $1318940t1 s.
 
-When the duration ends, you leap at the targeted enemy and inflict heavy damage against all enemies within $1285189A1 yards.",
+Quand la durée de l’effet prend fin, vous bondissez sur la cible adverse et infligez d’importants dégâts aux adversaires à moins de $1285189A1 m.",
 1318893,,,
 1318896,,,
 1318898,,,
@@ -474092,7 +474097,7 @@ Dégâts subis |2$@spellname1297338 augmentés de $s2 %."
 1319312,,,
 1319315,,,
 1319318,,$@spelldesc1290336,Étourdissement.
-1319322,,Absorbs damage. Refreshes after combat.,
+1319322,,Absorbe des dégâts. L’effet est réinitialisé après le combat.,
 1319337,,Garde augmentée de $s1.,
 1319338,,,
 1319346,,Vous collectionnez les apparences de la tenue de voyage banale en velours.,
@@ -474303,7 +474308,7 @@ Les renforcements choisis à Plumetombe sont conservés d’une tentative à l�
 1320550,,$@spelldesc1307490,Ciblage !
 1320553,,,
 1320566,,,
-1320570,,Vous avez atteint le dernier chapitre.,
+1320570,,Dernière chance.,
 1320584,,$@spelldesc1299249,
 1320585,,,
 1320592,,"Vous effectuez une mise à jour de votre Méca-Gouffre 7001, ce qui ajoutera le labyrinthe de Kindo’jan à sa matrice de destinations.",
@@ -474907,7 +474912,7 @@ Dégâts subis augmentés de $s2 %."
 1326512,,$@spelldesc1249281,
 1326518,,,
 1326525,,$@spelldesc1223012,
-1326529,,"When you $@spellname1217201, your next $@spellname1295429 within $1326511d inflicts $1326512s1% increased damage and generates $1326512s2 energy.",
+1326529,,"Lorsque vous utilisez $@spellname1217201, votre prochaine utilisation |2$@spellname1295429 dans un délai de $1326511d inflige $1326512s1 % de dégâts supplémentaires et génère $1326512s2 $lpoint:points; d’énergie.",
 1326531,,$@spelldesc1223012,
 1326537,,,
 1326542,,,
@@ -474919,12 +474924,12 @@ Dégâts subis augmentés de $s2 %."
 1326602,,$@spelldesc1276377,Ciblage !
 1326630,,Vous collectionnez les apparences de cet ensemble d’armure.,
 1326631,,,
-1326683,,Spending focus causes your next $@spellname1295429 to drop $s1 mines along your path that last for $1283529d. Mines inflict damage and reduce enemy movement speed for $1283552d.,
+1326683,,Le fait de dépenser des points de focalisation permet à votre prochaine utilisation |2$@spellname1295429 de déposer $s1 mines sur votre trajectoire qui durent $1283529d. Les mines infligent des dégâts et réduisent la vitesse de déplacement des adversaires pendant $1283552d.,
 1326688,,$@spelldesc1326683,La prochaine utilisation |2$@spellname1295429 dépose des mines sur la trajectoire.
 1326721,,$@spelldesc1326683,
-1326743,,"$@spellname1224105 costs $s2 less energy and now fires a single shot in a line, piercing enemies for heavy damage.
+1326743,,"$@spellname1224105 coûte $s2 $lpoint:points; d’énergie en moins et tire désormais un seul projectile en ligne droite qui transperce les adversaires en leur infligeant d’importants dégâts.
 
-$@spellname1224105 stuns the nearest enemy for $1326925d, preferring silver enemies.",
+$@spellname1224105 étourdit la cible adverse la plus proche pendant $1326925d. Cet effet s’applique en priorité aux adversaires argent.",
 1326755,,"|CFFFFFFFFRectangle de $A1 m|r
 
 Tire $s1 $lprojectile qui transperce:projectiles qui transpercent; les adversaires devant le personnage-joueur en leur infligeant $1326861s1 $lpoint:points; de dégâts.
@@ -474994,7 +474999,6 @@ Les cibles affaiblies ont $1326942s1 % de chances supplémentaires de subir un 
 1327008,,La zone d’effet de détonation des mines est augmentée de $s1 % et affaiblit les adversaires en réduisant grandement leur vitesse de déplacement.,
 1327024,,"Au bout de $s2 s, vos mines émergent du sol et poursuivent la cible adverse à moins de $s3 m la plus proche.",
 1327110,,,
-1327112,,,
 1327113,,,
 1327117,,"Ylska invoque la puissance des bois sauvages.
 
@@ -475063,7 +475067,7 @@ Toute action hostile ou changement de forme pendant que vous transportez la larm
 1327749,,$@spelldesc1316487,
 1327760,,$@spellname1256367 dure ${$s1/1000} s de plus et inflige $1327761s2 % de dégâts supplémentaires pour chaque soleil actif.,
 1327761,,$@spelldesc1327760,Dégâts de Courroux-de-Lumière augmentés de $w1 %.
-1327766,,"$@spellname1290151 consumes up to $s1 more energy to inflict up to $s2% more damage, and knocks enemies away.",
+1327766,,$@spellname1290151 consomme jusqu’à $s1 $lpoint d’énergie supplémentaire:points d’énergie supplémentaires; pour infliger jusqu’à $s2 % de dégâts supplémentaires et repousser les adversaires.,
 1327776,,$@spelldesc1327766,
 1327777,,$@spelldesc1310712,Cible |2$@spellname1310712 !
 1327779,,$@spelldesc1327766,
@@ -475208,7 +475212,7 @@ Les crapauds préfèrent les adversaires argent disposant du plus grand nombre d
 1329491,,$@spelldesc1329461,
 1329562,,,
 1329570,,,
-1329613,,Lance automatiquement $@spellname1296120 sur un personnage adverse qui vous touche alors que votre $@spellname1253255 est active. Cet effet ne peut se produire plus d’une fois toutes les $proccooldown s.,
+1329613,,Lance automatiquement $@spellname1296120 sur un personnage adverse qui vous touche alors que votre $@spellname1253255 est active.,
 1329626,,"À la fin de la canalisation |2$@spellname1283965, ce sort se transforme en $@spellname1329629 si vous avez infligé des dégâts à une cible adverse.
 
 $@spellicon1329629 $@spellname1329629
@@ -475242,7 +475246,7 @@ Dégâts subis augmentés de $s2 %."
 1330014,,,
 1330019,,,
 1330028,,Vous chargez votre technique ultime $?c1[($@spellname1318891) ]?c2[($@spellname1327914) ]?c3[($@spellname1318892) ][]de $s1 % quand vous buvez une potion.,
-1330031,,Votre maximum de points de barrière est augmenté de $s2 et votre maximum de points de vie de $s4 pour chaque potion que vous buvez pendant la tentative en cours.,
+1330031,,"Votre maximum de points de barrière est augmenté de $s2 et votre maximum de points de vie de $s4 pour chaque potion que vous buvez pendant la tentative en cours, jusqu’à $s5.",
 1330057,,,
 1330061,,,
 1330064,,,
@@ -475332,9 +475336,7 @@ $@spelldesc1331313",
 
 $@spellicon1331579$@spellname1331579
 $@spelldesc1331579",
-1331597,,"Chaque tranche de $s1 $lpoint d’énergie dépensé:points d’énergie dépensés; par des techniques infligeant des dégâts fait apparaître brièvement un orbe de concentration. Le fait de ramasser cet orbe restaure ${$s3/10} $lpoint:points; de concentration.
-
-Cet effet se déclenche uniquement en combat.",
+1331597,,Chaque tranche de $s1 $lpoint d’énergie dépensé:points d’énergie dépensés; en combat fait apparaître brièvement un orbe de concentration. Le fait de ramasser cet orbe restaure ${$s3/10} $lpoint:points; de concentration.,
 1331600,,$@spelldesc1331597,
 1331603,,$@spelldesc1331597,
 1331604,,,
@@ -475437,28 +475439,28 @@ Une séquence de 3 attaques qui inflige des dégâts aux personnages adverses q
 La dernière attaque inflige des |CFF00CC24dégâts plus élevés.|r
 
 |CFFe6cc80« Une lame salvatrice forgée dans un sang cauchemardesque. »|r",
-1332605,,"$@spellname1254039's range is extended by $s2 yards, and it staggers enemies for longer.",
+1332605,,La portée |2$@spellname1254039 est augmentée de $s2 m et cette technique étourdit les adversaires plus longtemps.,
 1332607,,,
 1332627,,,
-1332628,,"If an enemy strikes where you were within $1332630d after using $@spellname1283542, inflict $1332640s10% additional damage and gain immunity for $1332640d. ",
+1332628,,"Si un personnage adverse vous touche moins de $1332630d après avoir utilisé $@spellname1283542, vous lui infligez $1332640s1 % de dégâts supplémentaires et devenez insensible pendant $1332640d. ",
 1332630,,$@spelldesc1332628,
 1332631,,$@spelldesc1332628,
-1332640,,$@spelldesc1332628,Immune. Damage inflicted increased by $s10%.
+1332640,,$@spelldesc1332628,Insensible. Dégâts infligés augmentés de $s10 %.
 1332652,,,
 1332654,,,
-1332903,,"$@spellname1253574 rounds ricochet to $s1 additional targets, dealing less damage with each bounce.",
-1332952,,"The primary target of $@spellname1328661 suffers damage every $1332954t1 sec until they die. The longer you empowered $@spellname1328661, the stronger this effect is.",
+1332903,,"Les projectiles |2$@spellname1253574 ricochent sur $s1 cibles supplémentaires, ce qui inflige des dégâts réduits à chaque rebond.",
+1332952,,"La cible principale |2$@spellname1328661 subit des dégâts toutes les $1332954t1 s jusqu’à sa mort. Plus vous avez renforcé $@spellname1328661, plus cet effet est puissant.",
 1332954,,$@spelldesc1332952,
 1332968,,,
 1333093,,,
 1333146,,$@spelldesc1333161,
-1333161,,"Collecting Ducats, Vitality Orbs, or Focus Orbs causes your next $@spellname1296328 to flare, striking the primary target again for $s1% damage.",
-1333164,,$@spelldesc1333161,Your next $@spellname1296328 deals additional damage to the primary target.
+1333161,,"Le fait de ramasser des ducats, des orbes de vitalité ou des orbes de concentration renforce votre prochaine $@spellname1296328, qui frappe à nouveau la cible principale en lui infligeant $s1 % de dégâts.",
+1333164,,$@spelldesc1333161,Votre prochaine $@spellname1296328 inflige des dégâts supplémentaires à la cible principale.
 1333172,,$@spelldesc1333161,
 1333182,,,
-1333209,,"Your |CFF00cc24movement speed is increased|r by $s2%, and your |CFF00cc24damage inflicted is increased|r by $s3%, but your |CFFffb2b2maximum Barrier is reduced|r by $s1.",
-1333213,,"When your Barrier breaks, your abilities that cost focus are free for $1333217d.",
-1333217,,$@spelldesc1333213,Spells that cost focus are free.
+1333209,,"Votre |CFF00cc24vitesse de déplacement est augmentée|r de $s2 % et les |CFF00cc24dégâts que vous infligez sont augmentés|r de $s3 %, mais la |CFFffb2b2résistance maximale de vos barrières est réduite|r de $s1.",
+1333213,,"Lorsque votre barrière se brise, vos techniques qui coûtent de la focalisation deviennent gratuites pendant $1333217d.",
+1333217,,$@spelldesc1333213,Les sorts qui coûtent des points de focalisation sont gratuits.
 1333221,,$@spelldesc1246348,
 1333222,,$@spelldesc1246348,
 1333224,,$@spelldesc1246348,
@@ -475469,3 +475471,56 @@ De plus, vous commencez les récits du Conteur avec un pouvoir supplémentaire."
 1333369,,,
 1333371,,,
 1333376,,,
+1333720,,$@spelldesc1249434,
+1333724,,,
+1333725,,,
+1333728,,,
+1333729,,,
+1333737,,,
+1333738,,,
+1333739,,,
+1333740,,,
+1333743,,Le fait d’activer $@spellname1224039 vous rend temporairement |CFF00cc24insensible|r.,
+1333744,,,
+1333745,,,
+1333746,,$@spelldesc1333743,
+1333748,,,
+1333749,,Le fait d’absorber des dégâts ou les empêcher grâce à Garde inflige à la cible assaillante $s1 % des dégâts évités.,
+1333750,,,
+1333751,,$@spelldesc1333749,
+1333786,,"Des ronces surnaturelles s’enfouissent dans le sol, ce qui inflige $1258177s1 $lpoint:points; de dégâts aux personnages-joueurs à moins de $1258177a1 m des points d’impact et les repousse.",
+1333787,,,
+1333788,,$@spelldesc1258180,
+1333789,,"$@spelldesc1258180
+",
+1333790,,"$@spelldesc1258180
+",
+1333823,,,
+1333893,,Des ronces épineuses jaillissent sous les personnages-joueurs et durent $1271161d. Les personnages-joueurs qui se trouvent dans la zone subissent $1271161s1 $lpoint:points; de dégâts toutes les $1271161t1 s et leur vitesse de déplacement est réduite de $1271161s2 %.,
+1333894,,,
+1333895,,$@spelldesc1301318,Fixation !
+1333896,,$@spelldesc1283542,
+1334167,,,
+1334491,,,
+1334492,,,
+1334496,,,Vous êtes sous la protection d’une main invisible.
+1334503,,,
+1334504,,,
+1334567,,,
+1334647,,,
+1334650,,,
+1334659,,,
+1334660,,,
+1334883,,,
+1334884,,,
+1334885,,,
+1334886,,,
+1334887,,,
+1334888,,,
+1334889,,,
+1334890,,,
+1334891,,,
+1334892,,,
+1334893,,,
+1334894,,,
+1334895,,,
